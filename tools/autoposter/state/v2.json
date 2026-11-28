@@ -119,7 +119,8 @@
     "guide:rto-calculator",
     "b6c02d4c5b25",
     "9ea53e552d42",
-    "a10f5d8676cb"
+    "a10f5d8676cb",
+    "c50ff18126ed"
   ],
   "renders": [
     {
@@ -953,6 +954,13 @@
       "slug": "sinotruk-stal-liderom-po-prodazham-tyazhelyh-gruzovikov-2026-goda-vypusk-a10f5d86",
       "title": "SINOTRUK лидирует по продажам тяжелых грузовиков 2026 года выпуска",
       "created_at": "2026-11-28T16:11:31.882154+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "c50ff18126ed",
+      "slug": "kitayskie-proizvoditeli-usilivayut-pozitsii-na-rynke-inostrannyh-avtobus-c50ff181",
+      "title": "Китайские бренды усиливают позиции на рынке иностранных автобусов",
+      "created_at": "2026-11-28T22:17:20.349298+00:00",
       "format": "social-v2"
     }
   ]
