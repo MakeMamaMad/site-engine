@@ -3772,6 +3772,32 @@
         }
       },
       "updated_at": "2026-11-28T22:17:20.345867+00:00"
+    },
+    "guide:karta-voditelya": {
+      "title": "Карта водителя для тахографа: какая нужна и что будет без неё",
+      "created_at": "2026-11-29T22:18:59.096174+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "oSj_e0ssbeE",
+          "url": "https://www.youtube.com/shorts/oSj_e0ssbeE",
+          "updated_at": "2026-11-29T22:18:59.096196+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "error",
+          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
+          "updated_at": "2026-11-29T22:18:59.383114+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "error",
+          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
+          "updated_at": "2026-11-29T22:18:59.490185+00:00"
+        }
+      },
+      "updated_at": "2026-11-29T22:18:59.490183+00:00"
     }
   }
 }

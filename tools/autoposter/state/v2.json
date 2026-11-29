@@ -121,7 +121,8 @@
     "9ea53e552d42",
     "a10f5d8676cb",
     "c50ff18126ed",
-    "f81b200099ac"
+    "f81b200099ac",
+    "guide:karta-voditelya"
   ],
   "renders": [
     {
@@ -969,6 +970,13 @@
       "slug": "elektrifikatsiya-pod-rukovodstvom-treylera-f81b2000",
       "title": "Когда электрификацию ведёт прицеп",
       "created_at": "2026-11-29T07:08:10.117741+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "guide:karta-voditelya",
+      "slug": "",
+      "title": "Карта водителя для тахографа: какая нужна и что будет без неё",
+      "created_at": "2026-11-29T22:18:59.493228+00:00",
       "format": "social-v2"
     }
   ]
