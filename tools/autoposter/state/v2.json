@@ -120,7 +120,8 @@
     "b6c02d4c5b25",
     "9ea53e552d42",
     "a10f5d8676cb",
-    "c50ff18126ed"
+    "c50ff18126ed",
+    "f81b200099ac"
   ],
   "renders": [
     {
@@ -961,6 +962,13 @@
       "slug": "kitayskie-proizvoditeli-usilivayut-pozitsii-na-rynke-inostrannyh-avtobus-c50ff181",
       "title": "Китайские бренды усиливают позиции на рынке иностранных автобусов",
       "created_at": "2026-11-28T22:17:20.349298+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "f81b200099ac",
+      "slug": "elektrifikatsiya-pod-rukovodstvom-treylera-f81b2000",
+      "title": "Когда электрификацию ведёт прицеп",
+      "created_at": "2026-11-29T07:08:10.117741+00:00",
       "format": "social-v2"
     }
   ]
