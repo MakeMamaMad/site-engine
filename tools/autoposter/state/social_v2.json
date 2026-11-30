@@ -3756,10 +3756,13 @@
           "updated_at": "2026-11-28T16:11:31.466907+00:00"
         },
         "tiktok": {
+          "provider": "buffer",
+          "post_id": "6b0d0ddb3e3c7401221e2e31",
+          "buffer_status": "sent",
+          "url": "https://tiktok.com/@specavtoportal/video/7713836981859847444",
           "platform": "tiktok",
-          "status": "error",
-          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
-          "updated_at": "2026-11-28T16:11:31.715957+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:51:53.414845+00:00"
         },
         "instagram": {
           "provider": "buffer",
@@ -3770,7 +3773,7 @@
           "updated_at": "2026-11-30T05:50:55.513219+00:00"
         }
       },
-      "updated_at": "2026-11-30T05:50:55.513219+00:00"
+      "updated_at": "2026-11-30T05:51:53.414845+00:00"
     },
     "c50ff18126ed": {
       "title": "Китайские бренды усиливают позиции на рынке иностранных автобусов",
