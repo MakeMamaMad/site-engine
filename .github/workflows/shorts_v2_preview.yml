@@ -1,120 +1,120 @@
-name: Video — Preview Generator
-
-on:
-  workflow_dispatch:
-    inputs:
-      ai_script:
-        description: "Use OpenAI for storyboard (requires OPENAI_API_KEY)"
-        required: true
-        type: choice
-        options: ["1", "0"]
-        default: "1"
-      ai_images:
-        description: "Use OpenAI for scene images (requires OPENAI_API_KEY)"
-        required: true
-        type: choice
-        options: ["1", "0"]
-        default: "1"
-      image_quality:
-        description: "AI image quality"
-        required: true
-        type: choice
-        options: ["low", "medium", "high"]
-        default: "medium"
-      force_slug:
-        description: "Optional news slug to render"
-        required: false
-        type: string
-      growth_agent:
-        description: "Enable source-grounded Growth Agent v1"
-        required: true
-        type: choice
-        options: ["0", "1"]
-        default: "0"
-  push:
-    branches: [main]
-    paths:
-      - "tools/autoposter/src/ai/**"
-      - "tools/autoposter/src/render/short_v2.py"
-      - "tools/autoposter/src/v2_main.py"
-      - "tools/autoposter/requirements.txt"
-      - ".github/workflows/shorts_v2_preview.yml"
-
+name: Video — Publish approved pallet checklist
+on: workflow_dispatch
 permissions:
-  contents: read
-
+  contents: write
+  actions: read
 concurrency:
-  group: shorts-v2-preview
-  cancel-in-progress: true
-
+  group: social-shorts-v2
+  cancel-in-progress: false
 jobs:
-  preview:
+  publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 18
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-          cache: "pip"
-          cache-dependency-path: tools/autoposter/requirements.txt
-
-      - name: Install ffmpeg and fonts
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
-
-      - name: Install autoposter deps
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r tools/autoposter/requirements.txt
-
-      - name: Run v2 self-test
-        run: |
-          cd tools/autoposter
-          python -m src.v2_main --self-test
-
-      - name: Run Growth Agent tests
-        run: python -m unittest tools.autoposter.tests.test_growth_agent
-
-      - name: Render Short v2 preview
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          AI_SCRIPT: ${{ github.event_name == 'workflow_dispatch' && inputs.ai_script || '0' }}
-          AI_IMAGES: ${{ github.event_name == 'workflow_dispatch' && inputs.ai_images || '0' }}
-          OPENAI_TEXT_MODEL: "gpt-5.6-luna"
-          OPENAI_IMAGE_MODEL: "gpt-image-2.5-sunburst"
-          OPENAI_IMAGE_QUALITY: ${{ github.event_name == 'workflow_dispatch' && inputs.image_quality || 'low' }}
-          OPENAI_TTS: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
-          OPENAI_TTS_MODEL: "gpt-4o-mini-tts"
-          OPENAI_TTS_VOICE: "cedar"
-          V2_FORCE_SLUG: ${{ github.event_name == 'workflow_dispatch' && inputs.force_slug || '' }}
-          V2_MARK_USED: "0"
-          GROWTH_AGENT_ENABLED: ${{ github.event_name == 'workflow_dispatch' && inputs.growth_agent || '0' }}
-          SITE_URL: "https://spec-avtoportal.ru/"
-          CONTENT_JSON_PATH: ${{ github.workspace }}/frontend/data/news.json
-          VOICE: "ru-RU-DmitryNeural"
-          TTS_RATE: "+8%"
-        run: |
-          cd tools/autoposter
-          python -m src.v2_main
-
-      - name: Inspect result
-        run: |
-          ffprobe -v error -show_entries stream=width,height -show_entries format=duration \
-            -of default=noprint_wrappers=1 tools/autoposter/out_v2/master.mp4
-          ls -lh tools/autoposter/out_v2/
-          test -s tools/autoposter/out_v2/scene_plan.json
-          test -s tools/autoposter/out_v2/master.mp4
-          test -s tools/autoposter/out_v2/thumbnail.png
-
-      - name: Upload preview
-        uses: actions/upload-artifact@v4
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
         with:
+          repository: MakeMamaMad/site-engine
+          run-id: 46368708681
+          github-token: ${{ github.token }}
           name: shorts-v2-preview
-          path: tools/autoposter/out_v2/*
-          if-no-files-found: error
+          path: tools/autoposter/out_v2
+      - name: Validate pallet checklist preview
+        working-directory: tools/autoposter
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path("out_v2")
+          m=json.loads((p/"manifest.json").read_text())
+          assert m["content_key"]=="guide:pallet-tg-checklist-20261130"
+          assert m["title"]=="33 европаллеты в фуре: что проверить перед загрузкой"
+          for service in ("youtube","tiktok","instagram"):
+              caption=(p/f"caption_{service}.txt").read_text()
+              assert "specavtoportal" in caption.lower() and "https://t.me/+" in caption
+          for file in ("master.mp4","tiktok.mp4"):
+              assert (p/file).stat().st_size > 10000
+          PY
+      - run: pip install -r tools/autoposter/requirements.txt
+      - name: Verify the two Buffer destinations
+        working-directory: tools/autoposter
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          from src.publish.buffer import list_channels
+          channels=list_channels(os.environ["BUFFER_API_KEY"])
+          for service in ("tiktok","instagram"):
+              matches=[c for c in channels if c.get("service")==service and
+                  "specavtoportal" in {str(c.get(k,"")).lower() for k in ("name","displayName")}]
+              assert len(matches)==1 and matches[0].get("isQueuePaused") is False, service
+              print(f"Verified SpecAvtoPortal {service}")
+          PY
+      - name: Provide the approved media to the existing Buffer release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release view buffer-media >/dev/null
+          cp tools/autoposter/out_v2/tiktok.mp4 "/tmp/tiktok-${GITHUB_RUN_ID}.mp4"
+          cp tools/autoposter/out_v2/master.mp4 "/tmp/instagram-${GITHUB_RUN_ID}.mp4"
+          gh release upload buffer-media "/tmp/tiktok-${GITHUB_RUN_ID}.mp4" "/tmp/instagram-${GITHUB_RUN_ID}.mp4"
+          echo "BUFFER_TIKTOK_VIDEO_URL=https://github.com/MakeMamaMad/site-engine/releases/download/buffer-media/tiktok-${GITHUB_RUN_ID}.mp4" >> "$GITHUB_ENV"
+          echo "BUFFER_INSTAGRAM_VIDEO_URL=https://github.com/MakeMamaMad/site-engine/releases/download/buffer-media/instagram-${GITHUB_RUN_ID}.mp4" >> "$GITHUB_ENV"
+      - name: Publish the single approved video
+        working-directory: tools/autoposter
+        env:
+          SITE_URL: https://spec-avtoportal.ru/
+          SOCIAL_PLATFORMS: youtube,tiktok,instagram
+          SOCIAL_STRICT: "1"
+          YOUTUBE_TOKEN_FILE: youtube_token.json
+          YOUTUBE_PRIVACY: public
+          YT_TOKEN_B64: ${{ secrets.YOUTUBE_TOKEN_B64 }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_TIKTOK_CHANNEL_NAME: specavtoportal
+          BUFFER_INSTAGRAM_CHANNEL_NAME: specavtoportal
+          BUFFER_PUBLISH_WAIT_SECONDS: "180"
+        run: |
+          set -euo pipefail
+          printf '%s' "$YT_TOKEN_B64" | base64 -d > youtube_token.json
+          test -s youtube_token.json
+          python -m src.publish.social_v2
+      - name: Read final video links
+        if: always()
+        working-directory: tools/autoposter
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json,os,time
+          from src.publish.buffer import _graphql
+          key="guide:pallet-tg-checklist-20261130"
+          entry=json.load(open("state/social_v2.json",encoding="utf-8")).get("content",{}).get(key,{})
+          results=entry.get("platforms",{})
+          if not results:
+              raise SystemExit("No publication record")
+          q="""query PublishedVideo($id: PostId!) {
+            post(input:{id:$id}) { id status externalLink schedulingType notificationStatus error { message } }
+          }"""
+          for platform in ("youtube","tiktok","instagram"):
+              row=results.get(platform,{})
+              if platform=="youtube" or not row.get("post_id"):
+                  print(json.dumps({"platform":platform,"status":row.get("status"),"url":row.get("url"),"error":row.get("error")},ensure_ascii=False))
+                  continue
+              for attempt in range(18):
+                  post=_graphql(os.environ["BUFFER_API_KEY"],q,{"id":row["post_id"]})["post"]
+                  if post.get("status") in {"sent","published","error","failed"} or post.get("error") or attempt==17:
+                      print(json.dumps({"platform":platform,**post},ensure_ascii=False),flush=True)
+                      break
+                  time.sleep(10)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: approved-pallet-publication-state
+          path: tools/autoposter/state/social_v2.json
           retention-days: 7
