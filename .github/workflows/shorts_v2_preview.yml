@@ -38,6 +38,22 @@ jobs:
           for file in ("master.mp4","tiktok.mp4"):
               assert (p/file).stat().st_size > 10000
           PY
+      - name: Apply verified Telegram closing card
+        working-directory: tools/autoposter/out_v2
+        run: |
+          set -euo pipefail
+          cp /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf font.ttf
+          cat > /tmp/specavto-pallet-end-filter <<'FILTER'
+          drawbox=x=0:y=0:w=iw:h=ih:color=0x101820:t=fill:enable='gte(t,28.31)',drawbox=x=100:y=710:w=120:h=12:color=0xFF7800:t=fill:enable='gte(t,28.31)',drawtext=fontfile=font.ttf:text='ПАМЯТКА В TELEGRAM':fontsize=65:fontcolor=white:x=(w-tw)/2:y=815:enable='gte(t,28.31)',drawtext=fontfile=font.ttf:text='@specavtoportal':fontsize=85:fontcolor=0xFF7800:x=(w-tw)/2:y=943:enable='gte(t,28.31)',drawtext=fontfile=font.ttf:text='33 европаллеты и три проверки':fontsize=41:fontcolor=white:x=(w-tw)/2:y=1110:enable='gte(t,28.31)'
+          FILTER
+          for name in master tiktok; do
+            ffmpeg -nostdin -hide_banner -loglevel error -i "$name.mp4" \
+              -vf "$(cat /tmp/specavto-pallet-end-filter)" -c:v libx264 -crf 18 \
+              -pix_fmt yuv420p -c:a copy -movflags +faststart "$name-final.mp4"
+            test "$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0 "$name-final.mp4")" = "1080,1920"
+            test -n "$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 "$name-final.mp4")"
+            mv "$name-final.mp4" "$name.mp4"
+          done
       - run: pip install -r tools/autoposter/requirements.txt
       - name: Verify the two Buffer destinations
         working-directory: tools/autoposter
