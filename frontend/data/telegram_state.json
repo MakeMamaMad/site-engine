@@ -4079,20 +4079,30 @@
       "sent_at": "2026-11-30T06:45:50+00:00",
       "title": "«НЕФАЗ» досрочно выполнил план производства электробусов",
       "slug": "nefaz-dosrochno-vypolnil-plan-proizvodstva-elektrobusov-69a336e2"
+    },
+    "https://www.globaltrailermag.com/mammoet-ferry-transport-invests-in-100-trailers/": {
+      "digest_id": "2026-11-30:pm",
+      "message_id": 1869,
+      "sent_at": "2026-11-30T19:35:37+00:00",
+      "title": "Mammoet Ferry Transport инвестирует в 100 трейлеров",
+      "slug": "mammoet-ferry-transport-investiruet-v-100-treylerov-24800503"
+    },
+    "https://tonar.info/news/mashinostroitelnomu-zavodu-tonar-36-let": {
+      "digest_id": "2026-11-30:pm",
+      "message_id": 1869,
+      "sent_at": "2026-11-30T19:35:37+00:00",
+      "title": "Машиностроительному заводу «Тонар» — 36 лет!",
+      "slug": "mashinostroitelnomu-zavodu-tonar-36-let-f5bbd073"
+    },
+    "https://www.globaltrailermag.com/linfox-expands-new-zealand-dairy-freight-operations/": {
+      "digest_id": "2026-11-30:pm",
+      "message_id": 1869,
+      "sent_at": "2026-11-30T19:35:37+00:00",
+      "title": "Linfox расширяет перевозки молочных продуктов из Новой Зеландии",
+      "slug": "linfox-rasshiryaet-perevozki-molochnyh-produktov-iz-novoy-zelandii-4247731b"
     }
   },
   "digests": {
-    "2026-11-12:am": {
-      "message_id": 1766,
-      "sent_at": "2026-11-12T07:11:39+00:00",
-      "slot": "am",
-      "items": [
-        "https://nefaz.ru/news/zaschita-na-kazhdyy-den",
-        "http://gruzovoy.ru/news/industry/3435_s_nachala_goda_rosstandart_otozval_bolee_16_tis_gryzovikov.html",
-        "http://gruzovoy.ru/news/industry/3434_rossiya_kazahstan_i_kirgizstan_provedyt_eksperiment_s_navigacionnimi_plombami.html"
-      ],
-      "visual": "visual"
-    },
     "2026-11-12:pm": {
       "message_id": 1770,
       "sent_at": "2026-11-12T15:28:40+00:00",
@@ -4409,6 +4419,17 @@
         "https://www.globaltrailermag.com/intelligent-cold-chains/",
         "https://www.globaltrailermag.com/value-engineered/",
         "https://nefaz.ru/news/nefaz-dosrochno-vypolnil-plan-proizvodstva-elektrobusov"
+      ],
+      "visual": "visual"
+    },
+    "2026-11-30:pm": {
+      "message_id": 1869,
+      "sent_at": "2026-11-30T19:35:37+00:00",
+      "slot": "pm",
+      "items": [
+        "https://www.globaltrailermag.com/mammoet-ferry-transport-invests-in-100-trailers/",
+        "https://tonar.info/news/mashinostroitelnomu-zavodu-tonar-36-let",
+        "https://www.globaltrailermag.com/linfox-expands-new-zealand-dairy-freight-operations/"
       ],
       "visual": "visual"
     }
