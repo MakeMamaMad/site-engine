@@ -4049,20 +4049,30 @@
       "sent_at": "2026-11-29T07:04:26+00:00",
       "title": "В регионах создадут центры управления дорожным движением и общественным транспортом",
       "slug": "v-regionah-sozdadut-tsentry-upravleniya-dorozhnym-dvizheniem-i-obschestv-49b955ae"
+    },
+    "https://www.globaltrailermag.com/intelligent-cold-chains/": {
+      "digest_id": "2026-11-30:am",
+      "message_id": 1867,
+      "sent_at": "2026-11-30T06:45:50+00:00",
+      "title": "Умные холодные цепи",
+      "slug": "umnye-holodnye-tsepi-b26e075d"
+    },
+    "https://www.globaltrailermag.com/value-engineered/": {
+      "digest_id": "2026-11-30:am",
+      "message_id": 1867,
+      "sent_at": "2026-11-30T06:45:50+00:00",
+      "title": "Ценностная инженерия",
+      "slug": "tsennostnaya-inzheneriya-b5035316"
+    },
+    "https://nefaz.ru/news/nefaz-dosrochno-vypolnil-plan-proizvodstva-elektrobusov": {
+      "digest_id": "2026-11-30:am",
+      "message_id": 1867,
+      "sent_at": "2026-11-30T06:45:50+00:00",
+      "title": "«НЕФАЗ» досрочно выполнил план производства электробусов",
+      "slug": "nefaz-dosrochno-vypolnil-plan-proizvodstva-elektrobusov-69a336e2"
     }
   },
   "digests": {
-    "2026-11-11:pm": {
-      "message_id": 1763,
-      "sent_at": "2026-11-11T14:37:02+00:00",
-      "slot": "pm",
-      "items": [
-        "https://truckmix.ru/news/naddips-bet-trevogy-shokovoe-povishenie-ytilsbora-na-ekskavatori-grozit-ydorojaniem-dobichi-poleznih-iskopaemih",
-        "https://www.globaltrailermag.com/l-i-t-moves-to-acquire-duvenbeck-group/",
-        "https://www.globaltrailermag.com/autonomous-electric-freight-platform-secures-e44m/"
-      ],
-      "visual": "visual"
-    },
     "2026-11-12:am": {
       "message_id": 1766,
       "sent_at": "2026-11-12T07:11:39+00:00",
@@ -4379,6 +4389,17 @@
         "https://truckmix.ru/news/trasko-obnovlyaet-avtopark-v-kompaniu-postypili-25-novih-tyagachei-i-25-polypricepov",
         "http://gruzovoy.ru/news/industry/3456_v_regionah_sozdadyt_centri_ypravleniya_dorojnim_dvijeniem_i_obshestvennim_transportom.html",
         "https://truckmix.ru/news/sinotruk-stal-liderom-po-prodajam-tyajelih-gryzovikov-2026-goda-vipyska-v-rossii-sredi-kitaiskih-proizvoditelei"
+      ],
+      "visual": "visual"
+    },
+    "2026-11-30:am": {
+      "message_id": 1867,
+      "sent_at": "2026-11-30T06:45:50+00:00",
+      "slot": "am",
+      "items": [
+        "https://www.globaltrailermag.com/intelligent-cold-chains/",
+        "https://www.globaltrailermag.com/value-engineered/",
+        "https://nefaz.ru/news/nefaz-dosrochno-vypolnil-plan-proizvodstva-elektrobusov"
       ],
       "visual": "visual"
     }
