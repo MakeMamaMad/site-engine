@@ -3577,19 +3577,22 @@
           "updated_at": "2026-11-24T02:30:41.057640+00:00"
         },
         "tiktok": {
+          "provider": "native",
+          "url": "https://www.tiktok.com/@specavtoportal/video/7711559806699572488",
           "platform": "tiktok",
-          "status": "error",
-          "error": "Buffer API HTTP 429: {'errors': [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade', 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d'}}]}",
-          "updated_at": "2026-11-26T17:43:21.528209+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         },
         "instagram": {
+          "provider": "buffer",
+          "post_id": "6ae91973e697cf47b83dd66d",
+          "buffer_status": "sent",
           "platform": "instagram",
-          "status": "error",
-          "error": "Buffer API HTTP 429: {'errors': [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade', 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d'}}]}",
-          "updated_at": "2026-11-26T17:43:21.658518+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         }
       },
-      "updated_at": "2026-11-26T17:43:21.658517+00:00"
+      "updated_at": "2026-11-30T05:50:55.513219+00:00"
     },
     "2a761257c9d1": {
       "title": "Лёгкий полуприцеп для электрических грузовиков",
@@ -3603,19 +3606,23 @@
           "updated_at": "2026-11-24T08:11:44.120832+00:00"
         },
         "tiktok": {
+          "provider": "buffer",
+          "post_id": "6b0d0d0cf861a56d875daee8",
+          "buffer_status": "sent",
           "platform": "tiktok",
-          "status": "error",
-          "error": "Buffer API HTTP 429: {'errors': [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade', 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d'}}]}",
-          "updated_at": "2026-11-24T08:11:44.304051+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         },
         "instagram": {
+          "provider": "buffer",
+          "post_id": "6b0d0d18f861a56d875db0e3",
+          "buffer_status": "sent",
           "platform": "instagram",
-          "status": "error",
-          "error": "Buffer API HTTP 429: {'errors': [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade', 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d'}}]}",
-          "updated_at": "2026-11-24T08:11:44.577791+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         }
       },
-      "updated_at": "2026-11-24T08:11:44.577788+00:00"
+      "updated_at": "2026-11-30T05:50:55.513219+00:00"
     },
     "c3372408c898": {
       "title": "SINOTRUK обновил HOWO T5G 2026 года",
@@ -3629,19 +3636,23 @@
           "updated_at": "2026-11-24T19:06:40.258684+00:00"
         },
         "tiktok": {
+          "provider": "buffer",
+          "post_id": "6b0d0d753e3c7401221e0e0d",
+          "buffer_status": "sent",
           "platform": "tiktok",
-          "status": "error",
-          "error": "Buffer API HTTP 429: {'errors': [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade', 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d'}}]}",
-          "updated_at": "2026-11-24T19:06:40.413987+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         },
         "instagram": {
+          "provider": "buffer",
+          "post_id": "6b0d0d823e3c7401221e13c5",
+          "buffer_status": "sent",
           "platform": "instagram",
-          "status": "error",
-          "error": "Buffer API HTTP 429: {'errors': [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade', 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d'}}]}",
-          "updated_at": "2026-11-24T19:06:40.529425+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         }
       },
-      "updated_at": "2026-11-24T19:06:40.529423+00:00"
+      "updated_at": "2026-11-30T05:50:55.513219+00:00"
     },
     "df4fdca54a97": {
       "title": "NVO Transport расширила парк десятью прицепами Schmitz Cargobull",
@@ -3655,19 +3666,23 @@
           "updated_at": "2026-11-25T00:04:15.339923+00:00"
         },
         "tiktok": {
+          "provider": "buffer",
+          "post_id": "6b0d0d8efdca5b489438ce2b",
+          "buffer_status": "sent",
           "platform": "tiktok",
-          "status": "error",
-          "error": "Buffer API HTTP 429: {'errors': [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade', 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d'}}]}",
-          "updated_at": "2026-11-25T19:14:10.961375+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         },
         "instagram": {
+          "provider": "buffer",
+          "post_id": "6b0d0d9b3e3c7401221e1a35",
+          "buffer_status": "sent",
           "platform": "instagram",
-          "status": "error",
-          "error": "Buffer API HTTP 429: {'errors': [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade', 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d'}}]}",
-          "updated_at": "2026-11-25T19:14:11.054704+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         }
       },
-      "updated_at": "2026-11-25T19:14:11.054702+00:00"
+      "updated_at": "2026-11-30T05:50:55.513219+00:00"
     },
     "f81b200099ac": {
       "title": "Когда электрификацию ведёт прицеп",
@@ -3681,19 +3696,23 @@
           "updated_at": "2026-11-26T08:11:52.227802+00:00"
         },
         "tiktok": {
+          "provider": "buffer",
+          "post_id": "6b0d0da8f861a56d875de5dc",
+          "buffer_status": "sent",
           "platform": "tiktok",
-          "status": "error",
-          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
-          "updated_at": "2026-11-29T07:08:10.030819+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         },
         "instagram": {
+          "provider": "buffer",
+          "post_id": "6b0d0db5ccd886702864578d",
+          "buffer_status": "sent",
           "platform": "instagram",
-          "status": "error",
-          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
-          "updated_at": "2026-11-29T07:08:10.114273+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         }
       },
-      "updated_at": "2026-11-29T07:08:10.114271+00:00"
+      "updated_at": "2026-11-30T05:50:55.513219+00:00"
     },
     "9ea53e552d42": {
       "title": "«ТРАСКО» получила 25 новых тягачей и 25 полуприцепов",
@@ -3707,19 +3726,23 @@
           "updated_at": "2026-11-27T16:12:03.703319+00:00"
         },
         "tiktok": {
+          "provider": "buffer",
+          "post_id": "6b0d0dc23e3c7401221e2384",
+          "buffer_status": "sent",
           "platform": "tiktok",
-          "status": "error",
-          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
-          "updated_at": "2026-11-28T07:36:19.485620+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         },
         "instagram": {
+          "provider": "buffer",
+          "post_id": "6b0d0dce29c771e7200fa87a",
+          "buffer_status": "sent",
           "platform": "instagram",
-          "status": "error",
-          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
-          "updated_at": "2026-11-28T07:36:19.617803+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         }
       },
-      "updated_at": "2026-11-28T07:36:19.617801+00:00"
+      "updated_at": "2026-11-30T05:50:55.513219+00:00"
     },
     "a10f5d8676cb": {
       "title": "SINOTRUK лидирует по продажам тяжелых грузовиков 2026 года выпуска",
@@ -3739,13 +3762,15 @@
           "updated_at": "2026-11-28T16:11:31.715957+00:00"
         },
         "instagram": {
+          "provider": "buffer",
+          "post_id": "6b0d0de8f3fb620256a04e62",
+          "buffer_status": "sent",
           "platform": "instagram",
-          "status": "error",
-          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
-          "updated_at": "2026-11-28T16:11:31.878712+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         }
       },
-      "updated_at": "2026-11-28T16:11:31.878710+00:00"
+      "updated_at": "2026-11-30T05:50:55.513219+00:00"
     },
     "c50ff18126ed": {
       "title": "Китайские бренды усиливают позиции на рынке иностранных автобусов",
@@ -3759,19 +3784,23 @@
           "updated_at": "2026-11-28T22:17:19.912261+00:00"
         },
         "tiktok": {
+          "provider": "buffer",
+          "post_id": "6b0d0df5f861a56d875e0764",
+          "buffer_status": "sent",
           "platform": "tiktok",
-          "status": "error",
-          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
-          "updated_at": "2026-11-28T22:17:20.230724+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         },
         "instagram": {
+          "provider": "buffer",
+          "post_id": "6b0d0e0229c771e7200fb722",
+          "buffer_status": "sent",
           "platform": "instagram",
-          "status": "error",
-          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
-          "updated_at": "2026-11-28T22:17:20.345869+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         }
       },
-      "updated_at": "2026-11-28T22:17:20.345867+00:00"
+      "updated_at": "2026-11-30T05:50:55.513219+00:00"
     },
     "guide:karta-voditelya": {
       "title": "Карта водителя для тахографа: какая нужна и что будет без неё",
@@ -3785,19 +3814,23 @@
           "updated_at": "2026-11-29T22:18:59.096196+00:00"
         },
         "tiktok": {
+          "provider": "buffer",
+          "post_id": "6b0d0e0ff861a56d875e118c",
+          "buffer_status": "sent",
           "platform": "tiktok",
-          "status": "error",
-          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
-          "updated_at": "2026-11-29T22:18:59.383114+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         },
         "instagram": {
+          "provider": "buffer",
+          "post_id": "6b0d0e1bfdca5b489438fcf5",
+          "buffer_status": "sent",
           "platform": "instagram",
-          "status": "error",
-          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
-          "updated_at": "2026-11-29T22:18:59.490185+00:00"
+          "status": "published",
+          "updated_at": "2026-11-30T05:50:55.513219+00:00"
         }
       },
-      "updated_at": "2026-11-29T22:18:59.490183+00:00"
+      "updated_at": "2026-11-30T05:50:55.513219+00:00"
     }
   }
 }
