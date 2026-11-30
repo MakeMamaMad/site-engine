@@ -19,7 +19,7 @@ import sys
 import tempfile
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any
@@ -412,6 +412,22 @@ def main() -> int:
 
     state = load_state()
     slot = digest_slot()
+    pilot_day = datetime.now(timezone(timedelta(hours=3))).date().isoformat()
+    pilot_posts = load_json(Path(__file__).with_name("practical_pilot.json"), {})
+    if pilot_day in pilot_posts:
+        if slot == "am":
+            print(f"Telegram pilot: practical post replaces the morning digest on {pilot_day}.")
+            return 0
+        pilot_state = state.setdefault("practical_pilot", {})
+        if pilot_day in pilot_state:
+            print(f"Telegram practical post already sent on {pilot_day}.")
+            return 0
+        item = pilot_posts[pilot_day]
+        message_id = send_message(token, chat_id, item["text"], item["url"])
+        pilot_state[pilot_day] = {"message_id": message_id, "sent_at": utc_now()}
+        save_state(state)
+        print(f"Telegram practical post sent: {pilot_day}, message_id={message_id}")
+        return 0
     current_digest_id = digest_id(slot)
     if current_digest_id in state["digests"]:
         print(f"Digest already sent: {current_digest_id}")

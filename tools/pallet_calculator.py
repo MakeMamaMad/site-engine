@@ -278,7 +278,13 @@ def render_pallet_calculator_page(base_url: str, telegram_cta: str) -> str:
           <p class="calc-note">Один ярус, без учёта массы. Посчитано тем же калькулятором.</p>
         </section>
 
-        {telegram_cta}
+        <section class="regulation-section" aria-label="Памятка по загрузке в Telegram">
+          <p class="section-kicker">Telegram · СпецАвтоПортал</p>
+          <h2>Сохраните памятку по загрузке</h2>
+          <p>Пример на 33 европаллеты и три проверки перед погрузкой. Перешлите водителю или диспетчеру.</p>
+          <p><a href="https://t.me/specavtoportal/1864" target="_blank" rel="noopener">Открыть памятку ↗</a> ·
+          <a href="https://t.me/+BBilnSm7xqdlYjYy" target="_blank" rel="noopener">Подписаться на новые памятки ↗</a></p>
+        </section>
 
         <section class="regulation-section regulation-faq">
           <p class="section-kicker">Вопросы и ответы</p>
