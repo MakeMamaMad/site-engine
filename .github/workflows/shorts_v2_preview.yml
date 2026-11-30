@@ -92,6 +92,7 @@ jobs:
           OPENAI_TTS_MODEL: "gpt-4o-mini-tts"
           OPENAI_TTS_VOICE: "cedar"
           V2_FORCE_SLUG: ${{ github.event_name == 'workflow_dispatch' && inputs.force_slug || '' }}
+          V2_CONTENT: "guide"
           V2_MARK_USED: "0"
           GROWTH_AGENT_ENABLED: ${{ github.event_name == 'workflow_dispatch' && inputs.growth_agent || '0' }}
           SITE_URL: "https://spec-avtoportal.ru/"

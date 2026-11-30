@@ -58,8 +58,8 @@ def build_storyboard(config: dict[str, Any], episode: dict[str, Any]) -> Storybo
     scenes.append(Scene(
         id="cta",
         seconds=4.5,
-        overlay="ПОДРОБНЕЕ НА САЙТЕ",
-        narration="Полный разбор — на сайте СпецАвтоПортал, ссылка в описании. Подписывайтесь, чтобы не пропустить главное.",
+        overlay="ПАМЯТКА В TELEGRAM: @SPECAVTOPORTAL",
+        narration="Сохраните памятку в Телеграм-канале СпецАвтоПортал. Там пример расчёта и три проверки перед погрузкой.",
         visual_prompt=_scene_prompt(visual, "clean closing hero shot with dark negative space"),
     ))
     body = "\n".join(f"— {s.overlay}" for s in scenes[:-1])
@@ -70,10 +70,10 @@ def build_storyboard(config: dict[str, Any], episode: dict[str, Any]) -> Storybo
         title=title,
         hook=scenes[0].overlay,
         voiceover=" ".join(s.narration for s in scenes),
-        instagram_caption=description,
-        tiktok_caption=f"{title}. {' '.join(hashtags[:4])}",
+        instagram_caption=description + "\n\nПамятка: @specavtoportal в Telegram. https://t.me/+NogdTudOCsUxYmQy",
+        tiktok_caption=f"{title}. Памятка: @specavtoportal в Telegram. https://t.me/+j8pKWYiBLuE5N2M6 {' '.join(hashtags[:4])}",
         youtube_title=title[:100],
-        youtube_description=description,
+        youtube_description=description + "\n\nПамятка: @specavtoportal в Telegram. https://t.me/+lpYyXJl0bqIxMDBi",
         hashtags=hashtags,
         source_urls=[url],
         scenes=scenes,
