@@ -6,7 +6,7 @@ on:
         type: choice
         required: true
         default: audit
-        options: [audit, pilot, all]
+        options: [audit, pilot, all, verify]
 permissions:
   contents: read
   actions: read

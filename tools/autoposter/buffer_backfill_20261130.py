@@ -29,7 +29,7 @@ TMP.mkdir(exist_ok=True)
 REPORT = TMP / "report.jsonl"
 KEY = os.environ["BUFFER_API_KEY"].strip()
 MODE = os.environ["BACKFILL_MODE"]
-if MODE not in {"audit", "pilot", "all"}:
+if MODE not in {"audit", "pilot", "all", "verify"}:
     raise SystemExit("Unexpected mode")
 
 def record(**fields):
@@ -75,6 +75,28 @@ def prior(posts, caption):
         if post.get("status") not in {"error", "failed", "draft"} and same(norm(post.get("text") or ""), wanted):
             return post
     return None
+
+if MODE == "verify":
+    query = """query Verify($id: PostId!) { post(input:{id:$id}) {
+      id status schedulingType notificationStatus externalLink error { message rawError }
+    } }"""
+    ids = [
+      ("a10f5d8676cb", "tiktok", "6b0d0ddb3e3c7401221e2e31"),
+      ("guide:karta-voditelya", "tiktok", "6b0d0e0ff861a56d875e118c"),
+      ("guide:karta-voditelya", "instagram", "6b0d0e1bfdca5b489438fcf5"),
+    ]
+    for key, service, pid in ids:
+        for attempt in range(16):
+            post = _graphql(KEY, query, {"id": pid})["post"]
+            status = post["status"]
+            if status in {"sent", "published", "error", "failed"} or post.get("error") or attempt == 15:
+                record(key=key, service=service, event="readback", post=pid,
+                       status=status, notificationStatus=post.get("notificationStatus"),
+                       error=post.get("error"), url=post.get("externalLink"))
+                break
+            time.sleep(10)
+    sys.exit(0)
+
 
 channels = {}
 for service in ("tiktok", "instagram"):
