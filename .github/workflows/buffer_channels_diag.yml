@@ -1,48 +1,40 @@
 name: Diagnostics — Buffer Channels
-
 on:
   workflow_dispatch:
-
+    inputs:
+      mode:
+        type: choice
+        required: true
+        default: audit
+        options: [audit, pilot, all]
 permissions:
   contents: read
-
+  actions: read
+concurrency:
+  group: social-shorts-v2
+  cancel-in-progress: false
 jobs:
-  diagnose:
+  backfill:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - name: Query Buffer channels
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install requests
+      - name: Run scoped Buffer backfill
+        working-directory: tools/autoposter
         env:
+          GH_TOKEN: ${{ github.token }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-        run: |
-          python - <<'PY'
-          import json, os, urllib.request
-
-          def gql(query, variables=None):
-              body = json.dumps({"query": query, "variables": variables or {}}).encode()
-              req = urllib.request.Request(
-                  "https://api.buffer.com",
-                  data=body,
-                  headers={
-                      "Authorization": "Bearer " + os.environ["BUFFER_API_KEY"],
-                      "Content-Type": "application/json",
-                  },
-              )
-              with urllib.request.urlopen(req, timeout=30) as r:
-                  return json.loads(r.read().decode())
-
-          orgs = gql("""query { account { organizations { id } } }""")
-          for org in orgs["data"]["account"]["organizations"]:
-              result = gql(
-                  """query GetChannels($organizationId: OrganizationId!) {
-                    channels(input: { organizationId: $organizationId }) {
-                      id
-                      name
-                      displayName
-                      service
-                      isQueuePaused
-                    }
-                  }""",
-                  {"organizationId": org["id"]},
-              )
-              print(json.dumps(result, ensure_ascii=False))
-          PY
+          BACKFILL_MODE: ${{ inputs.mode }}
+          PYTHONPATH: .
+        run: python buffer_backfill_20261130.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: buffer-backfill-report
+          path: ${{ runner.temp }}/spec-backfill-20261130/report.jsonl
+          if-no-files-found: ignore
+          retention-days: 7
