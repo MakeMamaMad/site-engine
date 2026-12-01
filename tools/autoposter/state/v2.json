@@ -125,7 +125,8 @@
     "f81b200099ac",
     "guide:karta-voditelya",
     "69a336e2ff73",
-    "testdrive:compare#2"
+    "testdrive:compare#2",
+    "cc3ff17a2700"
   ],
   "renders": [
     {
@@ -994,6 +995,13 @@
       "slug": "",
       "title": "SAT-500 или SAT-545: что выбрать",
       "created_at": "2026-12-01T06:03:57.382175+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "cc3ff17a2700",
+      "slug": "v-elektrostali-sdelali-multilift-s-gidromanipulyatorom-na-novom-shassi-k-cc3ff17a",
+      "title": "В Электростали выпустили мультилифт на новом КАМАЗ К5",
+      "created_at": "2026-12-01T08:14:31.588761+00:00",
       "format": "social-v2"
     }
   ]
