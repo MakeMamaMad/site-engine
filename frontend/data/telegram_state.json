@@ -4528,5 +4528,11 @@
       ],
       "visual": "visual"
     }
+  },
+  "practical_pilot": {
+    "2026-12-02": {
+      "message_id": 1880,
+      "sent_at": "2026-12-02T14:03:06+00:00"
+    }
   }
 }
