@@ -126,7 +126,8 @@
     "guide:karta-voditelya",
     "69a336e2ff73",
     "testdrive:compare#2",
-    "cc3ff17a2700"
+    "cc3ff17a2700",
+    "b5d79990a112"
   ],
   "renders": [
     {
@@ -1002,6 +1003,13 @@
       "slug": "v-elektrostali-sdelali-multilift-s-gidromanipulyatorom-na-novom-shassi-k-cc3ff17a",
       "title": "В Электростали выпустили мультилифт на новом КАМАЗ К5",
       "created_at": "2026-12-01T08:14:31.588761+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "b5d79990a112",
+      "slug": "sistemnye-preimuschestva-b5d79990",
+      "title": "SAF-Holland: от осей к подключённой экосистеме",
+      "created_at": "2026-12-02T05:01:28.803238+00:00",
       "format": "social-v2"
     }
   ]
