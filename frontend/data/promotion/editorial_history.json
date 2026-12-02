@@ -1006,6 +1006,29 @@
       "status": "email_sent",
       "sent_at": "2026-11-29T15:47:27+00:00",
       "gmail_message_id": "1a227fd6421cd71e"
+    },
+    {
+      "target_id": "truckmix-publishing",
+      "target_name": "TRUCKmix.ru",
+      "item_key": "knowledge:registraciya-polupricepa",
+      "title": "Регистрация полуприцепа в ГИБДД в 2026 году: сроки, документы, порядок",
+      "source_url": "https://spec-avtoportal.ru/knowledge/registraciya-polupricepa/?utm_source=truckmix-publishing&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=registraciya-polupricepa",
+      "result_url": "https://truckmix.ru/publication/update/30713",
+      "submitted_at": "2026-12-02T07:09:33+00:00",
+      "status": "verified_in_author_cabinet"
+    },
+    {
+      "target_id": "asmap-map-editorial",
+      "target_name": "Журнал «Международные автомобильные перевозки» (АСМАП)",
+      "slug": "kreplenie-gruzov",
+      "title": "Крепление грузов в полуприцепе: практический чек-лист",
+      "site_url": "https://spec-avtoportal.ru/knowledge/kreplenie-gruzov/?utm_source=asmap-map-editorial&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=kreplenie-gruzov",
+      "contact": "novichkova@asmap.ru",
+      "item_key": "knowledge:kreplenie-gruzov",
+      "created_at": "2026-12-02T07:09:33+00:00",
+      "status": "email_sent",
+      "sent_at": "2026-12-02T07:09:34+00:00",
+      "gmail_message_id": "1a2359655b94370e"
     }
   ]
 }
