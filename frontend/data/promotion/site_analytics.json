@@ -1,28 +1,36 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T07:49:16+00:00",
+  "updated_at": "2026-12-02T14:32:10+00:00",
   "counter_id": "106240080",
   "metrika": {
     "status": "ok",
     "period_days": 7,
-    "visits": 110,
-    "users": 97,
+    "visits": 99,
+    "users": 85,
     "sources": [
       {
         "id": "direct",
         "name": "Прямые заходы",
-        "visits": 58,
-        "users": 56,
-        "bounce_rate": 96.6,
-        "page_depth": 1.03
+        "visits": 49,
+        "users": 48,
+        "bounce_rate": 93.9,
+        "page_depth": 1.04
       },
       {
         "id": "organic",
         "name": "Переходы из поисковых систем",
-        "visits": 38,
-        "users": 33,
-        "bounce_rate": 21.1,
-        "page_depth": 1.21
+        "visits": 32,
+        "users": 29,
+        "bounce_rate": 28.1,
+        "page_depth": 1.22
+      },
+      {
+        "id": "internal",
+        "name": "Внутренние переходы",
+        "visits": 10,
+        "users": 1,
+        "bounce_rate": 50.0,
+        "page_depth": 1.1
       },
       {
         "id": "ad",
@@ -31,14 +39,6 @@
         "users": 7,
         "bounce_rate": 28.6,
         "page_depth": 1.14
-      },
-      {
-        "id": "internal",
-        "name": "Внутренние переходы",
-        "visits": 6,
-        "users": 1,
-        "bounce_rate": 50.0,
-        "page_depth": 1.17
       },
       {
         "id": "social",
@@ -54,8 +54,8 @@
     "status": "ok",
     "host": "https://spec-avtoportal.ru",
     "index": {
-      "searchable_pages": 55,
-      "excluded_pages": 107,
+      "searchable_pages": 61,
+      "excluded_pages": 145,
       "sqi": 0,
       "problems": {
         "fatal": 0,
@@ -65,9 +65,9 @@
       }
     },
     "search": {
-      "date_from": "2026-11-22",
-      "date_to": "2026-11-28",
-      "shows": 650,
+      "date_from": "2026-11-23",
+      "date_to": "2026-11-29",
+      "shows": 631,
       "clicks": 21,
       "top_queries": []
     },
