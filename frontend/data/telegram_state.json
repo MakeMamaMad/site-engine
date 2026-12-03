@@ -4204,20 +4204,30 @@
       "sent_at": "2026-12-01T07:12:28+00:00",
       "title": "Scully RSV добавляет электрическое охлаждение",
       "slug": "scully-rsv-dobavlyaet-elektricheskoe-ohlazhdenie-813d959b"
+    },
+    "https://nefaz.ru/news/ot-praktiki-k-professii": {
+      "digest_id": "2026-12-03:am",
+      "message_id": 1882,
+      "sent_at": "2026-12-03T07:58:33+00:00",
+      "title": "От практики к профессии",
+      "slug": "ot-praktiki-k-professii-be599fbe"
+    },
+    "https://www.globaltrailermag.com/bailey-international-appoints-ceo/": {
+      "digest_id": "2026-12-03:am",
+      "message_id": 1882,
+      "sent_at": "2026-12-03T07:58:33+00:00",
+      "title": "Bailey International назначен генеральным директором",
+      "slug": "bailey-international-naznachen-generalnym-direktorom-152eb4a3"
+    },
+    "https://sdelanounas.ru/blogs/179770/": {
+      "digest_id": "2026-12-03:am",
+      "message_id": 1882,
+      "sent_at": "2026-12-03T07:58:33+00:00",
+      "title": "Челябинский механический завод совершенствует серийные модели автокранов",
+      "slug": "chelyabinskiy-mehanicheskiy-zavod-sovershenstvuet-seriynye-modeli-avtokr-b6a2c11f"
     }
   },
   "digests": {
-    "2026-11-13:am": {
-      "message_id": 1775,
-      "sent_at": "2026-11-13T06:43:35+00:00",
-      "slot": "am",
-      "items": [
-        "https://sdelanounas.ru/blogs/179332/",
-        "https://nefaz.ru/news/den-ital-yanskoy-kuhni",
-        "http://gruzovoy.ru/news/industry/3436_minpromtorg_rossii_ynificiryet_pravovyu_bazy_regylirovaniya_ytilsbora.html"
-      ],
-      "visual": "visual"
-    },
     "2026-11-13:pm": {
       "message_id": 1779,
       "sent_at": "2026-11-13T14:45:48+00:00",
@@ -4534,6 +4544,17 @@
         "https://sdelanounas.ru/blogs/179745/",
         "https://www.globaltrailermag.com/scully-rsv-adds-battery-electric-refrigeration/",
         "https://www.globaltrailermag.com/value-engineered/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-03:am": {
+      "message_id": 1882,
+      "sent_at": "2026-12-03T07:58:33+00:00",
+      "slot": "am",
+      "items": [
+        "https://nefaz.ru/news/ot-praktiki-k-professii",
+        "https://www.globaltrailermag.com/bailey-international-appoints-ceo/",
+        "https://sdelanounas.ru/blogs/179770/"
       ],
       "visual": "visual"
     }
