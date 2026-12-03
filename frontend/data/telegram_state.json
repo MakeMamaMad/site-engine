@@ -4252,20 +4252,30 @@
       "sent_at": "2026-12-03T07:58:33+00:00",
       "title": "Челябинский механический завод совершенствует серийные модели автокранов",
       "slug": "chelyabinskiy-mehanicheskiy-zavod-sovershenstvuet-seriynye-modeli-avtokr-b6a2c11f"
+    },
+    "https://sdelanounas.ru/blogs/179833/": {
+      "digest_id": "2026-12-03:pm",
+      "message_id": 1886,
+      "sent_at": "2026-12-03T17:18:31+00:00",
+      "title": "Проект завода СПГ \"Пегаз\" в Башкортостане получил поддержку властей",
+      "slug": "proekt-zavoda-spg-pegaz-v-bashkortostane-poluchil-podderzhku-vlastey-ea62ee8f"
+    },
+    "https://www.globaltrailermag.com/cargobull-north-america-appoints-vp/": {
+      "digest_id": "2026-12-03:pm",
+      "message_id": 1886,
+      "sent_at": "2026-12-03T17:18:31+00:00",
+      "title": "Cargobull North America назначил вице-президента",
+      "slug": "cargobull-north-america-naznachil-vitse-prezidenta-f474b807"
+    },
+    "https://sdelanounas.ru/blogs/179839/": {
+      "digest_id": "2026-12-03:pm",
+      "message_id": 1886,
+      "sent_at": "2026-12-03T17:18:31+00:00",
+      "title": "«Кардо» начала серийное производство деталей трансмиссии для грузовиков КАМАЗ",
+      "slug": "kardo-nachala-seriynoe-proizvodstvo-detaley-transmissii-dlya-gruzovikov-a457d4e8"
     }
   },
   "digests": {
-    "2026-11-13:pm": {
-      "message_id": 1779,
-      "sent_at": "2026-11-13T14:45:48+00:00",
-      "slot": "pm",
-      "items": [
-        "http://gruzovoy.ru/news/industry/3440_rossiya_narashivaet_perevozki_po_mejdynarodnim_transportnim_koridoram.html",
-        "http://gruzovoy.ru/news/industry/3422_dvs_na_kommercheskom_transporte_otremontirovat_ili_zamenit_kriterii_vibora_ot_lonmadi.html",
-        "https://truckmix.ru/news/ctt-expo-2027-vnedryaet-instrymenti-pomogaushie-biznesy-deistvovat-na-operejenie"
-      ],
-      "visual": "visual"
-    },
     "2026-11-14:am": {
       "message_id": 1781,
       "sent_at": "2026-11-14T10:05:07+00:00",
@@ -4582,6 +4592,17 @@
         "https://nefaz.ru/news/ot-praktiki-k-professii",
         "https://www.globaltrailermag.com/bailey-international-appoints-ceo/",
         "https://sdelanounas.ru/blogs/179770/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-03:pm": {
+      "message_id": 1886,
+      "sent_at": "2026-12-03T17:18:31+00:00",
+      "slot": "pm",
+      "items": [
+        "https://sdelanounas.ru/blogs/179833/",
+        "https://www.globaltrailermag.com/cargobull-north-america-appoints-vp/",
+        "https://sdelanounas.ru/blogs/179839/"
       ],
       "visual": "visual"
     }
