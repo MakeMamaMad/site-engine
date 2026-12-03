@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T14:32:10+00:00",
+  "updated_at": "2026-12-03T18:56:28+00:00",
   "counter_id": "106240080",
   "metrika": {
     "status": "ok",
     "period_days": 7,
-    "visits": 99,
-    "users": 85,
+    "visits": 83,
+    "users": 71,
     "sources": [
       {
         "id": "direct",
         "name": "Прямые заходы",
-        "visits": 49,
-        "users": 48,
-        "bounce_rate": 93.9,
-        "page_depth": 1.04
+        "visits": 34,
+        "users": 34,
+        "bounce_rate": 88.2,
+        "page_depth": 1.12
       },
       {
         "id": "organic",
         "name": "Переходы из поисковых систем",
-        "visits": 32,
-        "users": 29,
-        "bounce_rate": 28.1,
-        "page_depth": 1.22
+        "visits": 30,
+        "users": 28,
+        "bounce_rate": 26.7,
+        "page_depth": 1.13
       },
       {
         "id": "internal",
@@ -35,10 +35,10 @@
       {
         "id": "ad",
         "name": "Переходы по рекламе",
-        "visits": 7,
-        "users": 7,
-        "bounce_rate": 28.6,
-        "page_depth": 1.14
+        "visits": 8,
+        "users": 8,
+        "bounce_rate": 37.5,
+        "page_depth": 1.12
       },
       {
         "id": "social",
@@ -65,10 +65,10 @@
       }
     },
     "search": {
-      "date_from": "2026-11-23",
-      "date_to": "2026-11-29",
-      "shows": 631,
-      "clicks": 21,
+      "date_from": "2026-11-24",
+      "date_to": "2026-11-30",
+      "shows": 628,
+      "clicks": 20,
       "top_queries": []
     },
     "diagnostics": [
