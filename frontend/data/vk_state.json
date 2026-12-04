@@ -3419,6 +3419,27 @@
       "sent_at": "2026-11-25T01:04:07+00:00",
       "title": "SINOTRUK объявил об обновлениях на автомобилях HOWO T5G 2026 года выпуска",
       "slug": "sinotruk-obyavil-ob-obnovleniyah-na-avtomobilyah-howo-t5g-2026-goda-vypu-c3372408"
+    },
+    "https://nefaz.ru/news/nagrady-ko-dnyu-rabotnika-promyshlennosti-respubliki-bashkortostan": {
+      "digest_id": "2026-12-04:am",
+      "post_id": 336,
+      "sent_at": "2026-12-04T09:02:58+00:00",
+      "title": "Награды ко Дню работника промышленности Республики Башкортостан",
+      "slug": "nagrady-ko-dnyu-rabotnika-promyshlennosti-respubliki-bashkortostan-0141daac"
+    },
+    "https://sdelanounas.ru/blogs/179833/": {
+      "digest_id": "2026-12-04:am",
+      "post_id": 336,
+      "sent_at": "2026-12-04T09:02:58+00:00",
+      "title": "Проект завода СПГ \"Пегаз\" в Башкортостане получил поддержку властей",
+      "slug": "proekt-zavoda-spg-pegaz-v-bashkortostane-poluchil-podderzhku-vlastey-ea62ee8f"
+    },
+    "https://sdelanounas.ru/blogs/179839/": {
+      "digest_id": "2026-12-04:am",
+      "post_id": 336,
+      "sent_at": "2026-12-04T09:02:58+00:00",
+      "title": "«Кардо» начала серийное производство деталей трансмиссии для грузовиков КАМАЗ",
+      "slug": "kardo-nachala-seriynoe-proizvodstvo-detaley-transmissii-dlya-gruzovikov-a457d4e8"
     }
   },
   "digests": {
@@ -4439,6 +4460,17 @@
         "http://gruzovoy.ru/news/industry/3448_bespilotnie_gryzoviki_mogyt_zapystit_po_m-12_do_tumeni_v_2027_gody.html",
         "https://www.globaltrailermag.com/meiller-expands-insulated-tipper-range/",
         "https://truckmix.ru/news/sinotruk-obyavil-ob-obnovleniyah-na-avtomobilyah-howo-t5g-2026-goda-vipyska"
+      ]
+    },
+    "2026-12-04:am": {
+      "post_id": 336,
+      "sent_at": "2026-12-04T09:02:58+00:00",
+      "slot": "am",
+      "visual": "link_preview",
+      "items": [
+        "https://nefaz.ru/news/nagrady-ko-dnyu-rabotnika-promyshlennosti-respubliki-bashkortostan",
+        "https://sdelanounas.ru/blogs/179833/",
+        "https://sdelanounas.ru/blogs/179839/"
       ]
     }
   }
