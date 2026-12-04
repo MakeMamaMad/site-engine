@@ -130,7 +130,8 @@
     "b5d79990a112",
     "215f4dd7460c",
     "758aa4c2302c",
-    "testdrive:intro#3"
+    "testdrive:intro#3",
+    "a457d4e80a15"
   ],
   "renders": [
     {
@@ -1034,6 +1035,13 @@
       "slug": "",
       "title": "Тест-драйв полуприцепов SAT: запись открыта",
       "created_at": "2026-12-03T16:12:25.859912+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "a457d4e80a15",
+      "slug": "kardo-nachala-seriynoe-proizvodstvo-detaley-transmissii-dlya-gruzovikov-a457d4e8",
+      "title": "«Кардо» запустила серийный выпуск деталей трансмиссии для КАМАЗ",
+      "created_at": "2026-12-04T08:15:41.494568+00:00",
       "format": "social-v2"
     }
   ]
