@@ -1044,6 +1044,28 @@
       "status": "email_sent",
       "sent_at": "2026-12-03T10:42:46+00:00",
       "gmail_message_id": "1a23b7fde50e4656"
+    },
+    {
+      "target_id": "mexzona",
+      "target_name": "MEXZONA.RU",
+      "slug": "platon-2026",
+      "title": "«Платон» в 2026 году: тариф 5,19 ₽/км, кто платит и какие штрафы",
+      "site_url": "https://spec-avtoportal.ru/knowledge/platon-2026/?utm_source=mexzona&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=platon-2026",
+      "created_at": "2026-12-04T09:40:20+00:00",
+      "status": "manual_fallback"
+    },
+    {
+      "target_id": "spec-technika-editorial",
+      "target_name": "СпецТехника",
+      "slug": "nagruzka-na-os",
+      "title": "Нагрузка на ось: как проверить автопоезд перед рейсом",
+      "site_url": "https://spec-avtoportal.ru/knowledge/nagruzka-na-os/?utm_source=spec-technika-editorial&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=nagruzka-na-os",
+      "contact": "lider@media-l.ru",
+      "item_key": "knowledge:nagruzka-na-os",
+      "created_at": "2026-12-04T09:40:21+00:00",
+      "status": "email_sent",
+      "sent_at": "2026-12-04T09:40:21+00:00",
+      "gmail_message_id": "1a2406d1b84d3ba2"
     }
   ]
 }
