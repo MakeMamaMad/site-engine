@@ -4104,6 +4104,36 @@
         }
       },
       "updated_at": "2026-12-04T15:59:52.356824+00:00"
+    },
+    "0141daaca762": {
+      "title": "В Уфе прошла церемония ко Дню работника промышленности Башкортостана",
+      "created_at": "2026-12-04T22:44:21.776219+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "qIMR-1vAvxk",
+          "url": "https://www.youtube.com/shorts/qIMR-1vAvxk",
+          "updated_at": "2026-12-04T22:44:21.776235+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b134247eaa13026b6184e36",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-04T22:46:07.235607+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b1342b0553e4aa09cc6b103",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-04T22:47:10.158515+00:00"
+        }
+      },
+      "updated_at": "2026-12-04T22:47:10.158513+00:00"
     }
   }
 }

@@ -132,7 +132,8 @@
     "758aa4c2302c",
     "testdrive:intro#3",
     "a457d4e80a15",
-    "ea62ee8ff471"
+    "ea62ee8ff471",
+    "0141daaca762"
   ],
   "renders": [
     {
@@ -1050,6 +1051,13 @@
       "slug": "proekt-zavoda-spg-pegaz-v-bashkortostane-poluchil-podderzhku-vlastey-ea62ee8f",
       "title": "В Салавате одобрили проект завода СПГ «ПЕГАЗ»",
       "created_at": "2026-12-04T15:59:52.360375+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "0141daaca762",
+      "slug": "nagrady-ko-dnyu-rabotnika-promyshlennosti-respubliki-bashkortostan-0141daac",
+      "title": "В Уфе прошла церемония ко Дню работника промышленности Башкортостана",
+      "created_at": "2026-12-04T22:47:10.161105+00:00",
       "format": "social-v2"
     }
   ]
