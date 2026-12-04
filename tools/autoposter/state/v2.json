@@ -131,7 +131,8 @@
     "215f4dd7460c",
     "758aa4c2302c",
     "testdrive:intro#3",
-    "a457d4e80a15"
+    "a457d4e80a15",
+    "ea62ee8ff471"
   ],
   "renders": [
     {
@@ -1042,6 +1043,13 @@
       "slug": "kardo-nachala-seriynoe-proizvodstvo-detaley-transmissii-dlya-gruzovikov-a457d4e8",
       "title": "«Кардо» запустила серийный выпуск деталей трансмиссии для КАМАЗ",
       "created_at": "2026-12-04T08:15:41.494568+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "ea62ee8ff471",
+      "slug": "proekt-zavoda-spg-pegaz-v-bashkortostane-poluchil-podderzhku-vlastey-ea62ee8f",
+      "title": "В Салавате одобрили проект завода СПГ «ПЕГАЗ»",
+      "created_at": "2026-12-04T15:59:52.360375+00:00",
       "format": "social-v2"
     }
   ]
