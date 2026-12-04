@@ -1,44 +1,44 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T18:56:28+00:00",
+  "updated_at": "2026-12-04T23:59:22+00:00",
   "counter_id": "106240080",
   "metrika": {
     "status": "ok",
     "period_days": 7,
-    "visits": 83,
-    "users": 71,
+    "visits": 76,
+    "users": 61,
     "sources": [
-      {
-        "id": "direct",
-        "name": "Прямые заходы",
-        "visits": 34,
-        "users": 34,
-        "bounce_rate": 88.2,
-        "page_depth": 1.12
-      },
       {
         "id": "organic",
         "name": "Переходы из поисковых систем",
-        "visits": 30,
-        "users": 28,
-        "bounce_rate": 26.7,
-        "page_depth": 1.13
+        "visits": 27,
+        "users": 24,
+        "bounce_rate": 18.5,
+        "page_depth": 1.11
+      },
+      {
+        "id": "direct",
+        "name": "Прямые заходы",
+        "visits": 26,
+        "users": 26,
+        "bounce_rate": 88.5,
+        "page_depth": 1.15
       },
       {
         "id": "internal",
         "name": "Внутренние переходы",
-        "visits": 10,
-        "users": 1,
-        "bounce_rate": 50.0,
-        "page_depth": 1.1
+        "visits": 13,
+        "users": 2,
+        "bounce_rate": 53.8,
+        "page_depth": 1.08
       },
       {
         "id": "ad",
         "name": "Переходы по рекламе",
-        "visits": 8,
-        "users": 8,
-        "bounce_rate": 37.5,
-        "page_depth": 1.12
+        "visits": 9,
+        "users": 9,
+        "bounce_rate": 33.3,
+        "page_depth": 1.11
       },
       {
         "id": "social",
@@ -65,9 +65,9 @@
       }
     },
     "search": {
-      "date_from": "2026-11-24",
-      "date_to": "2026-11-30",
-      "shows": 628,
+      "date_from": "2026-11-26",
+      "date_to": "2026-12-02",
+      "shows": 521,
       "clicks": 20,
       "top_queries": []
     },
