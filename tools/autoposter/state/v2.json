@@ -133,7 +133,8 @@
     "testdrive:intro#3",
     "a457d4e80a15",
     "ea62ee8ff471",
-    "0141daaca762"
+    "0141daaca762",
+    "962a3cff05c8"
   ],
   "renders": [
     {
@@ -1058,6 +1059,13 @@
       "slug": "nagrady-ko-dnyu-rabotnika-promyshlennosti-respubliki-bashkortostan-0141daac",
       "title": "В Уфе прошла церемония ко Дню работника промышленности Башкортостана",
       "created_at": "2026-12-04T22:47:10.161105+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "962a3cff05c8",
+      "slug": "nashi-mastera-na-vysote-962a3cff",
+      "title": "В Набережных Челнах прошёл конкурс мастеров КАМАЗа",
+      "created_at": "2026-12-05T08:13:21.193554+00:00",
       "format": "social-v2"
     }
   ]
