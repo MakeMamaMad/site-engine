@@ -134,7 +134,8 @@
     "a457d4e80a15",
     "ea62ee8ff471",
     "0141daaca762",
-    "962a3cff05c8"
+    "962a3cff05c8",
+    "f474b8071bba"
   ],
   "renders": [
     {
@@ -1066,6 +1067,13 @@
       "slug": "nashi-mastera-na-vysote-962a3cff",
       "title": "В Набережных Челнах прошёл конкурс мастеров КАМАЗа",
       "created_at": "2026-12-05T08:13:21.193554+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "f474b8071bba",
+      "slug": "cargobull-north-america-naznachil-vitse-prezidenta-f474b807",
+      "title": "Cargobull North America назначила руководителя телематического бизнеса",
+      "created_at": "2026-12-05T22:33:58.574410+00:00",
       "format": "social-v2"
     }
   ]
