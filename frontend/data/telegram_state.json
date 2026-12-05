@@ -4254,9 +4254,9 @@
       "slug": "chelyabinskiy-mehanicheskiy-zavod-sovershenstvuet-seriynye-modeli-avtokr-b6a2c11f"
     },
     "https://sdelanounas.ru/blogs/179833/": {
-      "digest_id": "2026-12-04:pm",
-      "message_id": 1888,
-      "sent_at": "2026-12-04T22:34:19+00:00",
+      "digest_id": "2026-12-05:am",
+      "message_id": 1889,
+      "sent_at": "2026-12-05T07:44:15+00:00",
       "title": "Проект завода СПГ \"Пегаз\" в Башкортостане получил поддержку властей",
       "slug": "proekt-zavoda-spg-pegaz-v-bashkortostane-poluchil-podderzhku-vlastey-ea62ee8f"
     },
@@ -4268,32 +4268,21 @@
       "slug": "cargobull-north-america-naznachil-vitse-prezidenta-f474b807"
     },
     "https://sdelanounas.ru/blogs/179839/": {
-      "digest_id": "2026-12-04:pm",
-      "message_id": 1888,
-      "sent_at": "2026-12-04T22:34:19+00:00",
+      "digest_id": "2026-12-05:am",
+      "message_id": 1889,
+      "sent_at": "2026-12-05T07:44:15+00:00",
       "title": "«Кардо» начала серийное производство деталей трансмиссии для грузовиков КАМАЗ",
       "slug": "kardo-nachala-seriynoe-proizvodstvo-detaley-transmissii-dlya-gruzovikov-a457d4e8"
     },
     "https://nefaz.ru/news/nagrady-ko-dnyu-rabotnika-promyshlennosti-respubliki-bashkortostan": {
-      "digest_id": "2026-12-04:pm",
-      "message_id": 1888,
-      "sent_at": "2026-12-04T22:34:19+00:00",
+      "digest_id": "2026-12-05:am",
+      "message_id": 1889,
+      "sent_at": "2026-12-05T07:44:15+00:00",
       "title": "Награды ко Дню работника промышленности Республики Башкортостан",
       "slug": "nagrady-ko-dnyu-rabotnika-promyshlennosti-respubliki-bashkortostan-0141daac"
     }
   },
   "digests": {
-    "2026-11-14:pm": {
-      "message_id": 1782,
-      "sent_at": "2026-11-14T13:41:59+00:00",
-      "slot": "pm",
-      "items": [
-        "https://uralaz.ru/media/news/avtomobilnyy-zavod-ural-novyy-etap-v-proizvodstve-klyuchevykh-uzlov-ot-fundamenta-do-opytnykh-obrazts/",
-        "http://gruzovoy.ru/news/industry/3437_na_gosprogrammi_lgotnogo_avtolizinga_videlyat_dopolnitelnie_sredstva.html",
-        "http://gruzovoy.ru/news/industry/3439_v_oktyabre_virosli_prodaji_gryzovikov_no_rinok_po-prejnemy_nestabilen.html"
-      ],
-      "visual": "visual"
-    },
     "2026-11-16:pm": {
       "message_id": 1786,
       "sent_at": "2026-11-16T16:12:54+00:00",
@@ -4609,6 +4598,17 @@
       "items": [
         "https://nefaz.ru/news/nagrady-ko-dnyu-rabotnika-promyshlennosti-respubliki-bashkortostan",
         "https://sdelanounas.ru/blogs/179839/",
+        "https://sdelanounas.ru/blogs/179833/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-05:am": {
+      "message_id": 1889,
+      "sent_at": "2026-12-05T07:44:15+00:00",
+      "slot": "am",
+      "items": [
+        "https://sdelanounas.ru/blogs/179839/",
+        "https://nefaz.ru/news/nagrady-ko-dnyu-rabotnika-promyshlennosti-respubliki-bashkortostan",
         "https://sdelanounas.ru/blogs/179833/"
       ],
       "visual": "visual"
