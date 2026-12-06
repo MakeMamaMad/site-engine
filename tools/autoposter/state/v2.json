@@ -136,7 +136,8 @@
     "0141daaca762",
     "962a3cff05c8",
     "f474b8071bba",
-    "6d259d435fe1"
+    "6d259d435fe1",
+    "guide:tehosmotr-polupricepa"
   ],
   "renders": [
     {
@@ -1082,6 +1083,13 @@
       "slug": "nizkoramnik-dlya-perevozki-6d259d43",
       "title": "Низкорамный трал, которому не нужен тягач",
       "created_at": "2026-12-06T08:13:09.784835+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "guide:tehosmotr-polupricepa",
+      "slug": "",
+      "title": "Техосмотр полуприцепа: когда проходить",
+      "created_at": "2026-12-06T22:33:48.775895+00:00",
       "format": "social-v2"
     }
   ]
