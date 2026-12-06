@@ -135,7 +135,8 @@
     "ea62ee8ff471",
     "0141daaca762",
     "962a3cff05c8",
-    "f474b8071bba"
+    "f474b8071bba",
+    "6d259d435fe1"
   ],
   "renders": [
     {
@@ -1074,6 +1075,13 @@
       "slug": "cargobull-north-america-naznachil-vitse-prezidenta-f474b807",
       "title": "Cargobull North America назначила руководителя телематического бизнеса",
       "created_at": "2026-12-05T22:33:58.574410+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "6d259d435fe1",
+      "slug": "nizkoramnik-dlya-perevozki-6d259d43",
+      "title": "Низкорамный трал, которому не нужен тягач",
+      "created_at": "2026-12-06T08:13:09.784835+00:00",
       "format": "social-v2"
     }
   ]

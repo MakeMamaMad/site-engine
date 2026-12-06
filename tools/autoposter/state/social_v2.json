@@ -4194,6 +4194,36 @@
         }
       },
       "updated_at": "2026-12-05T22:33:58.570761+00:00"
+    },
+    "6d259d435fe1": {
+      "title": "Низкорамный трал, которому не нужен тягач",
+      "created_at": "2026-12-06T08:10:23.298574+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "AZaUYUEKDbg",
+          "url": "https://www.youtube.com/shorts/AZaUYUEKDbg",
+          "updated_at": "2026-12-06T08:10:23.298595+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b1518701835e1e9e92c476c",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-06T08:12:12.168254+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b1518dd917a597feb9f9c26",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-06T08:13:09.780453+00:00"
+        }
+      },
+      "updated_at": "2026-12-06T08:13:09.780450+00:00"
     }
   }
 }
