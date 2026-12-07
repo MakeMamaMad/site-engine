@@ -120,21 +120,22 @@
     "https://spec-avtoportal.ru/tools/rashod-topliva/": {
       "at": "2026-10-09T05:28:57+00:00",
       "task_id": "530f83c0-c3a2-11f1-a81a-df27cbeb2a3a"
+    },
+    "https://spec-avtoportal.ru/knowledge/kak-razmestit-gruz-v-evrofure/": {
+      "at": "2026-12-07T19:51:23+00:00",
+      "task_id": "9489e0d0-f277-11f1-92a1-a72d5f878c13"
     }
   },
   "last_run": {
-    "at": "2026-12-06T15:46:42+00:00",
-    "sent": [],
-    "failed": [
-      {
-        "url": "https://spec-avtoportal.ru/knowledge/kak-razmestit-gruz-v-evrofure/",
-        "error": "HTTP 504"
-      }
+    "at": "2026-12-07T19:51:23+00:00",
+    "sent": [
+      "https://spec-avtoportal.ru/knowledge/kak-razmestit-gruz-v-evrofure/"
     ],
-    "left": 1,
+    "failed": [],
+    "left": 0,
     "quota": {
-      "daily": 50,
-      "remainder_before": 50
+      "daily": 150,
+      "remainder_before": 150
     },
     "sitemaps_added": [],
     "sitemaps": [
