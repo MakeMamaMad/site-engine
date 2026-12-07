@@ -137,7 +137,8 @@
     "962a3cff05c8",
     "f474b8071bba",
     "6d259d435fe1",
-    "guide:tehosmotr-polupricepa"
+    "guide:tehosmotr-polupricepa",
+    "0afdec6efe75"
   ],
   "renders": [
     {
@@ -1090,6 +1091,13 @@
       "slug": "",
       "title": "Техосмотр полуприцепа: когда проходить",
       "created_at": "2026-12-06T22:33:48.775895+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "0afdec6efe75",
+      "slug": "bernard-krone-o-buduschem-tehnologii-treylerov-0afdec6e",
+      "title": "Бернард Кроне — о будущем технологий трейлеров",
+      "created_at": "2026-12-07T08:14:40.520148+00:00",
       "format": "social-v2"
     }
   ]

@@ -4254,6 +4254,36 @@
         }
       },
       "updated_at": "2026-12-06T22:33:48.773064+00:00"
+    },
+    "0afdec6efe75": {
+      "title": "Бернард Кроне — о будущем технологий трейлеров",
+      "created_at": "2026-12-07T08:11:45.306315+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "P3osRjmxgeE",
+          "url": "https://www.youtube.com/shorts/P3osRjmxgeE",
+          "updated_at": "2026-12-07T08:11:45.306339+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b166a4266486dea50b5bfb5",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-07T08:13:33.398449+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b166aae171fd13e2f7d4075",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-07T08:14:40.517344+00:00"
+        }
+      },
+      "updated_at": "2026-12-07T08:14:40.517342+00:00"
     }
   }
 }
