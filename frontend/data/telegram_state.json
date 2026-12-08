@@ -4396,20 +4396,30 @@
       "sent_at": "2026-12-08T05:22:25+00:00",
       "title": "Йоахим Дюрр о следующей главе JOST",
       "slug": "yoahim-dyurr-o-sleduyuschey-glave-jost-2e4cd613"
+    },
+    "https://www.globaltrailermag.com/lighter-by-design/": {
+      "digest_id": "2026-12-08:pm",
+      "message_id": 1902,
+      "sent_at": "2026-12-08T18:05:10+00:00",
+      "title": "Светильник по дизайну",
+      "slug": "svetilnik-po-dizaynu-d1d10e14"
+    },
+    "https://www.globaltrailermag.com/built-as-one/": {
+      "digest_id": "2026-12-08:pm",
+      "message_id": 1902,
+      "sent_at": "2026-12-08T18:05:10+00:00",
+      "title": "Построенный как один",
+      "slug": "postroennyy-kak-odin-a49e6b25"
+    },
+    "https://sdelanounas.ru/blogs/179957/": {
+      "digest_id": "2026-12-08:pm",
+      "message_id": 1902,
+      "sent_at": "2026-12-08T18:05:10+00:00",
+      "title": "«Новтрак» выпустил нестандартный полуприцеп со специальной конструкцией для транспортировки стекла",
+      "slug": "novtrak-vypustil-nestandartnyy-polupritsep-so-spetsialnoy-konstruktsiey-482a9e08"
     }
   },
   "digests": {
-    "2026-11-17:pm": {
-      "message_id": 1791,
-      "sent_at": "2026-11-17T16:19:32+00:00",
-      "slot": "pm",
-      "items": [
-        "https://nefaz.ru/news/vkus-masterstva",
-        "https://www.globaltrailermag.com/hamburg-port-throughput-stabilises-in-third-quarter/",
-        "https://www.globaltrailermag.com/roadpol-targets-trucks-in-europe-wide-crackdown/"
-      ],
-      "visual": "visual"
-    },
     "2026-11-18:am": {
       "message_id": 1795,
       "sent_at": "2026-11-18T11:38:27+00:00",
@@ -4726,6 +4736,17 @@
         "https://www.globaltrailermag.com/andreas-schmitz-talks-trailer-innovation/",
         "https://www.globaltrailermag.com/joachim-durr-on-josts-next-chapter/",
         "https://sdelanounas.ru/blogs/179922/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-08:pm": {
+      "message_id": 1902,
+      "sent_at": "2026-12-08T18:05:10+00:00",
+      "slot": "pm",
+      "items": [
+        "https://www.globaltrailermag.com/lighter-by-design/",
+        "https://www.globaltrailermag.com/built-as-one/",
+        "https://sdelanounas.ru/blogs/179957/"
       ],
       "visual": "visual"
     }
