@@ -1137,7 +1137,24 @@
       "updated_at": "2026-12-07T23:08:23+00:00",
       "sent_at": "2026-12-07T23:08:23+00:00",
       "gmail_message_id": "1a252c3f51f78724"
+    },
+    {
+      "action_id": "editorial:os1-editorial:nagruzka-na-osi-evrofury",
+      "channel": "email",
+      "target_id": "os1-editorial",
+      "target_name": "Основные средства",
+      "action": "send_editorial_email",
+      "contact": "gtr@rosb.ru",
+      "status": "completed",
+      "reason": "Нужно отправить подготовленное редакционное предложение по email.",
+      "email_subject": "Материал для Основные средства: Нагрузка на оси еврофуры в 2026 году: сколько можно грузить и как разместить груз",
+      "message": "Здравствуйте!\n\nМы развиваем СпецАвтоПортал — отраслевое медиа о грузовой и прицепной технике, эксплуатации, рынке и нормативных требованиях.\n\nПредлагаем редакции «Основные средства» рассмотреть оригинальный практический материал: «Нагрузка на оси еврофуры в 2026 году: сколько можно грузить и как разместить груз».\nЕврофура — тягач 4×2 с трёхосным полуприцепом — это пятиосный автопоезд. Для него допустимая масса 40 т, а не 44 т, как часто думают. И даже уложившись в 40 т, можно получить штраф за перегруз одной оси, если неудачно поставить груз. Разбираем пределы по постановлению Правительства № 2060 и считаем на примерах.\n\nМатериал: https://spec-avtoportal.ru/knowledge/nagruzka-na-osi-evrofury/?utm_source=os1-editorial&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=nagruzka-na-osi-evrofury\n\nЕсли тема подходит вашей аудитории, готовы предоставить текст целиком и адаптировать его под требования редакции. Просим сохранить ссылку на СпецАвтоПортал как на источник материала.\n\nС уважением,\nРедакция SpecAvtoPortal\nОтраслевое медиа о грузовой и прицепной технике\nhttps://spec-avtoportal.ru/ · https://t.me/specavtoportal",
+      "tracking_url": "https://spec-avtoportal.ru/knowledge/nagruzka-na-osi-evrofury/?utm_source=os1-editorial&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=nagruzka-na-osi-evrofury",
+      "created_at": "2026-12-08T21:30:34+00:00",
+      "updated_at": "2026-12-08T21:30:35+00:00",
+      "sent_at": "2026-12-08T21:30:35+00:00",
+      "gmail_message_id": "1a25790c5e0d048c"
     }
   ],
-  "updated_at": "2026-12-07T23:49:33+00:00"
+  "updated_at": "2026-12-08T21:30:35+00:00"
 }
