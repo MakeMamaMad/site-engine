@@ -4334,9 +4334,9 @@
       "slug": "bernard-krone-o-buduschem-tehnologii-treylerov-0afdec6e"
     },
     "https://sdelanounas.ru/blogs/179922/": {
-      "digest_id": "2026-12-07:pm",
-      "message_id": 1894,
-      "sent_at": "2026-12-07T22:13:49+00:00",
+      "digest_id": "2026-12-08:am",
+      "message_id": 1897,
+      "sent_at": "2026-12-08T05:22:25+00:00",
       "title": "Первый в России крытый эвакуатор со сдвижной платформой на шасси КАМАЗ Компас 12",
       "slug": "pervyy-v-rossii-krytyy-evakuator-so-sdvizhnoy-platformoy-na-shassi-kamaz-6f2fdef2"
     },
@@ -4346,20 +4346,23 @@
       "sent_at": "2026-12-07T22:13:49+00:00",
       "title": "Монголия обошла Россию по углю, КАМАЗ захватывает рынок, очередной МС-21 полетел | Итоги ноября",
       "slug": "mongoliya-oboshla-rossiyu-po-uglyu-kamaz-zahvatyvaet-rynok-ocherednoy-ms-7a3ed4df"
+    },
+    "https://www.globaltrailermag.com/andreas-schmitz-talks-trailer-innovation/": {
+      "digest_id": "2026-12-08:am",
+      "message_id": 1897,
+      "sent_at": "2026-12-08T05:22:25+00:00",
+      "title": "Андреас Шмиц рассказал о трейлере инноваций",
+      "slug": "andreas-shmits-rasskazal-o-treylere-innovatsiy-d812cabb"
+    },
+    "https://www.globaltrailermag.com/joachim-durr-on-josts-next-chapter/": {
+      "digest_id": "2026-12-08:am",
+      "message_id": 1897,
+      "sent_at": "2026-12-08T05:22:25+00:00",
+      "title": "Йоахим Дюрр о следующей главе JOST",
+      "slug": "yoahim-dyurr-o-sleduyuschey-glave-jost-2e4cd613"
     }
   },
   "digests": {
-    "2026-11-17:am": {
-      "message_id": 1787,
-      "sent_at": "2026-11-17T00:25:05+00:00",
-      "slot": "am",
-      "items": [
-        "https://www.globaltrailermag.com/arab-states-align-dg-transport-rules/",
-        "https://nefaz.ru/news/avtopark-nefaza-popolnili-dva-novyh-tyagacha",
-        "https://www.globaltrailermag.com/european-freight-rates-reach-record-highs/"
-      ],
-      "visual": "visual"
-    },
     "2026-11-17:pm": {
       "message_id": 1791,
       "sent_at": "2026-11-17T16:19:32+00:00",
@@ -4676,6 +4679,17 @@
         "https://www.globaltrailermag.com/bernard-krone-on-the-future-of-trailer-technology/",
         "https://sdelanounas.ru/blogs/179922/",
         "https://sdelanounas.ru/blogs/179921/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-08:am": {
+      "message_id": 1897,
+      "sent_at": "2026-12-08T05:22:25+00:00",
+      "slot": "am",
+      "items": [
+        "https://www.globaltrailermag.com/andreas-schmitz-talks-trailer-innovation/",
+        "https://www.globaltrailermag.com/joachim-durr-on-josts-next-chapter/",
+        "https://sdelanounas.ru/blogs/179922/"
       ],
       "visual": "visual"
     }
