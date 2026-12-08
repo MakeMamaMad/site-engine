@@ -4314,6 +4314,36 @@
         }
       },
       "updated_at": "2026-12-08T04:38:29.625111+00:00"
+    },
+    "7a3ed4dfc7a2": {
+      "title": "Итоги ноября: уголь, КАМАЗ и новый МС-21",
+      "created_at": "2026-12-08T08:11:17.540273+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "xK95GrhM2rY",
+          "url": "https://www.youtube.com/shorts/xK95GrhM2rY",
+          "updated_at": "2026-12-08T08:11:17.540295+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "submitted",
+          "provider": "buffer",
+          "post_id": "6b17bba66b08eb5005fc3417",
+          "buffer_status": "sending",
+          "updated_at": "2026-12-08T08:13:32.393961+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b17bc2d9f970713727b851c",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-08T08:14:34.838438+00:00"
+        }
+      },
+      "updated_at": "2026-12-08T08:14:34.838436+00:00"
     }
   }
 }
