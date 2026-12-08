@@ -127,16 +127,11 @@
     }
   },
   "last_run": {
-    "at": "2026-12-07T19:51:23+00:00",
-    "sent": [
-      "https://spec-avtoportal.ru/knowledge/kak-razmestit-gruz-v-evrofure/"
-    ],
+    "at": "2026-12-08T18:42:21+00:00",
+    "sent": [],
     "failed": [],
     "left": 0,
-    "quota": {
-      "daily": 150,
-      "remainder_before": 150
-    },
+    "quota": null,
     "sitemaps_added": [],
     "sitemaps": [
       {
