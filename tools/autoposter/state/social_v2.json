@@ -4284,6 +4284,36 @@
         }
       },
       "updated_at": "2026-12-07T08:14:40.517342+00:00"
+    },
+    "testdrive:sat500#3": {
+      "title": "SAT-500: алюминиевый самосвал — запишитесь на тест-драйв",
+      "created_at": "2026-12-08T04:35:13.598012+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "UDPbHq0KmRg",
+          "url": "https://www.youtube.com/shorts/UDPbHq0KmRg",
+          "updated_at": "2026-12-08T04:35:13.598034+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "submitted",
+          "provider": "buffer",
+          "post_id": "6b1789028f7a00e624f44a86",
+          "buffer_status": "sending",
+          "updated_at": "2026-12-08T04:37:27.347992+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b178988ca111b1e872e265e",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-08T04:38:29.625113+00:00"
+        }
+      },
+      "updated_at": "2026-12-08T04:38:29.625111+00:00"
     }
   }
 }
