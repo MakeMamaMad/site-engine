@@ -3485,6 +3485,27 @@
       "sent_at": "2026-12-08T10:55:07+00:00",
       "title": "Йоахим Дюрр о следующей главе JOST",
       "slug": "yoahim-dyurr-o-sleduyuschey-glave-jost-2e4cd613"
+    },
+    "https://sdelanounas.ru/blogs/179957/": {
+      "digest_id": "2026-12-08:pm",
+      "post_id": 341,
+      "sent_at": "2026-12-08T18:05:16+00:00",
+      "title": "«Новтрак» выпустил нестандартный полуприцеп со специальной конструкцией для транспортировки стекла",
+      "slug": "novtrak-vypustil-nestandartnyy-polupritsep-so-spetsialnoy-konstruktsiey-482a9e08"
+    },
+    "https://www.globaltrailermag.com/driving-integration/": {
+      "digest_id": "2026-12-08:pm",
+      "post_id": 341,
+      "sent_at": "2026-12-08T18:05:16+00:00",
+      "title": "Интеграция вождения",
+      "slug": "integratsiya-vozhdeniya-2e50ffba"
+    },
+    "https://www.globaltrailermag.com/lighter-by-design/": {
+      "digest_id": "2026-12-08:pm",
+      "post_id": 341,
+      "sent_at": "2026-12-08T18:05:16+00:00",
+      "title": "Светильник по дизайну",
+      "slug": "svetilnik-po-dizaynu-d1d10e14"
     }
   },
   "digests": {
@@ -4527,6 +4548,17 @@
         "https://sdelanounas.ru/blogs/179921/",
         "https://www.globaltrailermag.com/bernard-krone-on-the-future-of-trailer-technology/",
         "https://www.globaltrailermag.com/joachim-durr-on-josts-next-chapter/"
+      ]
+    },
+    "2026-12-08:pm": {
+      "post_id": 341,
+      "sent_at": "2026-12-08T18:05:16+00:00",
+      "slot": "pm",
+      "visual": "link_preview",
+      "items": [
+        "https://sdelanounas.ru/blogs/179957/",
+        "https://www.globaltrailermag.com/driving-integration/",
+        "https://www.globaltrailermag.com/lighter-by-design/"
       ]
     }
   }
