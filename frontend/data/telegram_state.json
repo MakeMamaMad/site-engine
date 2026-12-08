@@ -2552,6 +2552,33 @@
       "slug": "yoahim-dyurr-o-sleduyuschey-glave-jost-2e4cd613",
       "kind": "news",
       "visual": "visual"
+    },
+    "https://www.globaltrailermag.com/lighter-by-design/": {
+      "message_id": 1898,
+      "sent_at": "2026-12-08T10:58:02+00:00",
+      "site_url": "https://spec-avtoportal.ru/news/svetilnik-po-dizaynu-d1d10e14/?utm_source=telegram&utm_medium=social&utm_campaign=news&utm_content=svetilnik-po-dizaynu-d1d10e14",
+      "title": "Светильник по дизайну",
+      "slug": "svetilnik-po-dizaynu-d1d10e14",
+      "kind": "news",
+      "visual": "visual"
+    },
+    "https://www.globaltrailermag.com/driving-integration/": {
+      "message_id": 1899,
+      "sent_at": "2026-12-08T10:58:03+00:00",
+      "site_url": "https://spec-avtoportal.ru/news/integratsiya-vozhdeniya-2e50ffba/?utm_source=telegram&utm_medium=social&utm_campaign=news&utm_content=integratsiya-vozhdeniya-2e50ffba",
+      "title": "Интеграция вождения",
+      "slug": "integratsiya-vozhdeniya-2e50ffba",
+      "kind": "news",
+      "visual": "visual"
+    },
+    "https://www.globaltrailermag.com/built-as-one/": {
+      "message_id": 1900,
+      "sent_at": "2026-12-08T10:58:04+00:00",
+      "site_url": "https://spec-avtoportal.ru/news/postroennyy-kak-odin-a49e6b25/?utm_source=telegram&utm_medium=social&utm_campaign=news&utm_content=postroennyy-kak-odin-a49e6b25",
+      "title": "Построенный как один",
+      "slug": "postroennyy-kak-odin-a49e6b25",
+      "kind": "news",
+      "visual": "visual"
     }
   },
   "digested": {
