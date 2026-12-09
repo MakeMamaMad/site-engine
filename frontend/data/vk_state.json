@@ -3575,6 +3575,27 @@
       "sent_at": "2026-12-09T02:06:36+00:00",
       "title": "Первый в России крытый эвакуатор со сдвижной платформой на шасси КАМАЗ Компас 12",
       "slug": "pervyy-v-rossii-krytyy-evakuator-so-sdvizhnoy-platformoy-na-shassi-kamaz-6f2fdef2"
+    },
+    "https://sdelanounas.ru/blogs/179969/": {
+      "digest_id": "2026-12-09:pm",
+      "post_id": 349,
+      "sent_at": "2026-12-09T20:36:31+00:00",
+      "title": "Десять автомобилей КАМАЗ-54901 поставлены в адрес ООО «ГАНС»",
+      "slug": "desyat-avtomobiley-kamaz-54901-postavleny-v-adres-ooo-gans-310843fc"
+    },
+    "https://truckmix.ru/news/polypricep-wagnermaier-crl3-for-a-long-time-otmechen-znakom-100-lychshih-tovarov-rossii": {
+      "digest_id": "2026-12-09:pm",
+      "post_id": 349,
+      "sent_at": "2026-12-09T20:36:31+00:00",
+      "title": "Полуприцеп Wagnermaier CRL3 FOR A LONG TIME отмечен знаком «100 лучших товаров России»",
+      "slug": "polupritsep-wagnermaier-crl3-for-a-long-time-otmechen-znakom-100-luchshi-c039d406"
+    },
+    "https://sdelanounas.ru/blogs/179970/": {
+      "digest_id": "2026-12-09:pm",
+      "post_id": 349,
+      "sent_at": "2026-12-09T20:36:31+00:00",
+      "title": "В парки Мосгортранса поступило 72 автобуса КАМАЗ-4290",
+      "slug": "v-parki-mosgortransa-postupilo-72-avtobusa-kamaz-4290-2499dc36"
     }
   },
   "digests": {
@@ -4639,6 +4660,17 @@
         "https://www.globaltrailermag.com/andreas-schmitz-talks-trailer-innovation/",
         "https://www.globaltrailermag.com/built-as-one/",
         "https://sdelanounas.ru/blogs/179922/"
+      ]
+    },
+    "2026-12-09:pm": {
+      "post_id": 349,
+      "sent_at": "2026-12-09T20:36:31+00:00",
+      "slot": "pm",
+      "visual": "link_preview",
+      "items": [
+        "https://sdelanounas.ru/blogs/179969/",
+        "https://truckmix.ru/news/polypricep-wagnermaier-crl3-for-a-long-time-otmechen-znakom-100-lychshih-tovarov-rossii",
+        "https://sdelanounas.ru/blogs/179970/"
       ]
     }
   }
