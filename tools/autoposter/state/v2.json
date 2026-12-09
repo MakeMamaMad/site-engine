@@ -142,7 +142,8 @@
     "testdrive:sat500#3",
     "7a3ed4dfc7a2",
     "482a9e08d52d",
-    "310843fcef24"
+    "310843fcef24",
+    "c039d4063eed"
   ],
   "renders": [
     {
@@ -1130,6 +1131,13 @@
       "slug": "desyat-avtomobiley-kamaz-54901-postavleny-v-adres-ooo-gans-310843fc",
       "title": "Десять КАМАЗ-54901 поставлены компании «ГАНС»",
       "created_at": "2026-12-09T08:14:02.264821+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "c039d4063eed",
+      "slug": "polupritsep-wagnermaier-crl3-for-a-long-time-otmechen-znakom-100-luchshi-c039d406",
+      "title": "Wagnermaier CRL3 FOR A LONG TIME получил знак «100 лучших товаров России»",
+      "created_at": "2026-12-09T22:52:07.920897+00:00",
       "format": "social-v2"
     }
   ]
