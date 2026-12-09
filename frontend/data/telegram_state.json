@@ -4444,20 +4444,30 @@
       "sent_at": "2026-12-08T18:05:10+00:00",
       "title": "«Новтрак» выпустил нестандартный полуприцеп со специальной конструкцией для транспортировки стекла",
       "slug": "novtrak-vypustil-nestandartnyy-polupritsep-so-spetsialnoy-konstruktsiey-482a9e08"
+    },
+    "https://truckmix.ru/news/polypricep-wagnermaier-crl3-for-a-long-time-otmechen-znakom-100-lychshih-tovarov-rossii": {
+      "digest_id": "2026-12-09:pm",
+      "message_id": 1907,
+      "sent_at": "2026-12-09T21:29:03+00:00",
+      "title": "Полуприцеп Wagnermaier CRL3 FOR A LONG TIME отмечен знаком «100 лучших товаров России»",
+      "slug": "polupritsep-wagnermaier-crl3-for-a-long-time-otmechen-znakom-100-luchshi-c039d406"
+    },
+    "https://sdelanounas.ru/blogs/179969/": {
+      "digest_id": "2026-12-09:pm",
+      "message_id": 1907,
+      "sent_at": "2026-12-09T21:29:03+00:00",
+      "title": "Десять автомобилей КАМАЗ-54901 поставлены в адрес ООО «ГАНС»",
+      "slug": "desyat-avtomobiley-kamaz-54901-postavleny-v-adres-ooo-gans-310843fc"
+    },
+    "https://www.globaltrailermag.com/driving-integration/": {
+      "digest_id": "2026-12-09:pm",
+      "message_id": 1907,
+      "sent_at": "2026-12-09T21:29:03+00:00",
+      "title": "Интеграция вождения",
+      "slug": "integratsiya-vozhdeniya-2e50ffba"
     }
   },
   "digests": {
-    "2026-11-18:am": {
-      "message_id": 1795,
-      "sent_at": "2026-11-18T11:38:27+00:00",
-      "slot": "am",
-      "items": [
-        "https://www.globaltrailermag.com/practical-progress/",
-        "https://www.globaltrailermag.com/the-data-advantage/",
-        "https://www.globaltrailermag.com/easy-loading/"
-      ],
-      "visual": "visual"
-    },
     "2026-11-18:pm": {
       "message_id": 1797,
       "sent_at": "2026-11-18T15:52:49+00:00",
@@ -4774,6 +4784,17 @@
         "https://www.globaltrailermag.com/lighter-by-design/",
         "https://www.globaltrailermag.com/built-as-one/",
         "https://sdelanounas.ru/blogs/179957/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-09:pm": {
+      "message_id": 1907,
+      "sent_at": "2026-12-09T21:29:03+00:00",
+      "slot": "pm",
+      "items": [
+        "https://truckmix.ru/news/polypricep-wagnermaier-crl3-for-a-long-time-otmechen-znakom-100-lychshih-tovarov-rossii",
+        "https://sdelanounas.ru/blogs/179969/",
+        "https://www.globaltrailermag.com/driving-integration/"
       ],
       "visual": "visual"
     }
