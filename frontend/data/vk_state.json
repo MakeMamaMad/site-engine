@@ -3530,6 +3530,27 @@
       "sent_at": "2026-12-08T18:05:16+00:00",
       "title": "Светильник по дизайну",
       "slug": "svetilnik-po-dizaynu-d1d10e14"
+    },
+    "https://www.globaltrailermag.com/andreas-schmitz-talks-trailer-innovation/": {
+      "digest_id": "2026-12-09:am",
+      "post_id": 345,
+      "sent_at": "2026-12-09T02:06:36+00:00",
+      "title": "Андреас Шмиц рассказал о трейлере инноваций",
+      "slug": "andreas-shmits-rasskazal-o-treylere-innovatsiy-d812cabb"
+    },
+    "https://www.globaltrailermag.com/built-as-one/": {
+      "digest_id": "2026-12-09:am",
+      "post_id": 345,
+      "sent_at": "2026-12-09T02:06:36+00:00",
+      "title": "Построенный как один",
+      "slug": "postroennyy-kak-odin-a49e6b25"
+    },
+    "https://sdelanounas.ru/blogs/179922/": {
+      "digest_id": "2026-12-09:am",
+      "post_id": 345,
+      "sent_at": "2026-12-09T02:06:36+00:00",
+      "title": "Первый в России крытый эвакуатор со сдвижной платформой на шасси КАМАЗ Компас 12",
+      "slug": "pervyy-v-rossii-krytyy-evakuator-so-sdvizhnoy-platformoy-na-shassi-kamaz-6f2fdef2"
     }
   },
   "digests": {
@@ -4583,6 +4604,17 @@
         "https://sdelanounas.ru/blogs/179957/",
         "https://www.globaltrailermag.com/driving-integration/",
         "https://www.globaltrailermag.com/lighter-by-design/"
+      ]
+    },
+    "2026-12-09:am": {
+      "post_id": 345,
+      "sent_at": "2026-12-09T02:06:36+00:00",
+      "slot": "am",
+      "visual": "link_preview",
+      "items": [
+        "https://www.globaltrailermag.com/andreas-schmitz-talks-trailer-innovation/",
+        "https://www.globaltrailermag.com/built-as-one/",
+        "https://sdelanounas.ru/blogs/179922/"
       ]
     }
   }
