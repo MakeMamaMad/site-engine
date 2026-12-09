@@ -140,7 +140,8 @@
     "guide:tehosmotr-polupricepa",
     "0afdec6efe75",
     "testdrive:sat500#3",
-    "7a3ed4dfc7a2"
+    "7a3ed4dfc7a2",
+    "482a9e08d52d"
   ],
   "renders": [
     {
@@ -1114,6 +1115,13 @@
       "slug": "mongoliya-oboshla-rossiyu-po-uglyu-kamaz-zahvatyvaet-rynok-ocherednoy-ms-7a3ed4df",
       "title": "Итоги ноября: уголь, КАМАЗ и новый МС-21",
       "created_at": "2026-12-08T08:14:34.841215+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "482a9e08d52d",
+      "slug": "novtrak-vypustil-nestandartnyy-polupritsep-so-spetsialnoy-konstruktsiey-482a9e08",
+      "title": "«Новтрак» выпустил полуприцеп для перевозки стекла",
+      "created_at": "2026-12-09T01:31:53.034704+00:00",
       "format": "social-v2"
     }
   ]
