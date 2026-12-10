@@ -4434,6 +4434,36 @@
         }
       },
       "updated_at": "2026-12-09T22:52:07.917032+00:00"
+    },
+    "testdrive:sat545#3": {
+      "title": "SAT-545 для сыпучих грузов — тест-драйв",
+      "created_at": "2026-12-10T05:55:43.994545+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "2WJ-9dcNFqk",
+          "url": "https://www.youtube.com/shorts/2WJ-9dcNFqk",
+          "updated_at": "2026-12-10T05:55:43.994564+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b1a3ee0263843d08b43267a",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-10T05:57:32.713621+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b1a3f4d263843d08b43332e",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-10T05:58:34.900726+00:00"
+        }
+      },
+      "updated_at": "2026-12-10T05:58:34.900722+00:00"
     }
   }
 }
