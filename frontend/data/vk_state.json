@@ -3646,16 +3646,16 @@
       "slug": "v-parki-mosgortransa-postupilo-72-avtobusa-kamaz-4290-2499dc36"
     },
     "https://www.globaltrailermag.com/gebruder-weiss-consolidates-hilti-logistics-at-austrian-hub/": {
-      "digest_id": "2026-12-10:am",
-      "post_id": 353,
-      "sent_at": "2026-12-10T06:26:17+00:00",
+      "digest_id": "2026-12-10:pm",
+      "post_id": 357,
+      "sent_at": "2026-12-10T18:04:50+00:00",
       "title": "Gebrüder Weiss объединяет логистику Hilti в австрийском хабе",
       "slug": "gebrder-weiss-obedinyaet-logistiku-hilti-v-avstriyskom-habe-f7d2d661"
     },
     "https://sdelanounas.ru/blogs/179988/": {
-      "digest_id": "2026-12-10:am",
-      "post_id": 353,
-      "sent_at": "2026-12-10T06:26:17+00:00",
+      "digest_id": "2026-12-10:pm",
+      "post_id": 357,
+      "sent_at": "2026-12-10T18:04:50+00:00",
       "title": "Нижний Тагил получил 15 новых автобусов",
       "slug": "nizhniy-tagil-poluchil-15-novyh-avtobusov-8685c925"
     },
@@ -3665,6 +3665,13 @@
       "sent_at": "2026-12-10T06:26:17+00:00",
       "title": "Инвестиции в грузовой флот GO достигли 52 млн евро",
       "slug": "investitsii-v-gruzovoy-flot-go-dostigli-52-mln-evro-d4ae8554"
+    },
+    "https://sdelanounas.ru/blogs/179989/": {
+      "digest_id": "2026-12-10:pm",
+      "post_id": 357,
+      "sent_at": "2026-12-10T18:04:50+00:00",
+      "title": "В Томскую область поступили 43 новых школьных автобуса",
+      "slug": "v-tomskuyu-oblast-postupili-43-novyh-shkolnyh-avtobusa-8aff3c43"
     }
   },
   "digests": {
@@ -4751,6 +4758,17 @@
         "https://www.globaltrailermag.com/gebruder-weiss-consolidates-hilti-logistics-at-austrian-hub/",
         "https://sdelanounas.ru/blogs/179988/",
         "https://www.globaltrailermag.com/cargogos-fleet-investment-reaches-e52m/"
+      ]
+    },
+    "2026-12-10:pm": {
+      "post_id": 357,
+      "sent_at": "2026-12-10T18:04:50+00:00",
+      "slot": "pm",
+      "visual": "link_preview",
+      "items": [
+        "https://sdelanounas.ru/blogs/179989/",
+        "https://sdelanounas.ru/blogs/179988/",
+        "https://www.globaltrailermag.com/gebruder-weiss-consolidates-hilti-logistics-at-austrian-hub/"
       ]
     }
   }
