@@ -4501,20 +4501,30 @@
       "sent_at": "2026-12-09T21:29:03+00:00",
       "title": "Интеграция вождения",
       "slug": "integratsiya-vozhdeniya-2e50ffba"
+    },
+    "https://sdelanounas.ru/blogs/179988/": {
+      "digest_id": "2026-12-10:am",
+      "message_id": 1912,
+      "sent_at": "2026-12-10T06:24:22+00:00",
+      "title": "Нижний Тагил получил 15 новых автобусов",
+      "slug": "nizhniy-tagil-poluchil-15-novyh-avtobusov-8685c925"
+    },
+    "https://www.globaltrailermag.com/cargogos-fleet-investment-reaches-e52m/": {
+      "digest_id": "2026-12-10:am",
+      "message_id": 1912,
+      "sent_at": "2026-12-10T06:24:22+00:00",
+      "title": "Инвестиции в грузовой флот GO достигли 52 млн евро",
+      "slug": "investitsii-v-gruzovoy-flot-go-dostigli-52-mln-evro-d4ae8554"
+    },
+    "https://www.globaltrailermag.com/gebruder-weiss-consolidates-hilti-logistics-at-austrian-hub/": {
+      "digest_id": "2026-12-10:am",
+      "message_id": 1912,
+      "sent_at": "2026-12-10T06:24:22+00:00",
+      "title": "Gebrüder Weiss объединяет логистику Hilti в австрийском хабе",
+      "slug": "gebrder-weiss-obedinyaet-logistiku-hilti-v-avstriyskom-habe-f7d2d661"
     }
   },
   "digests": {
-    "2026-11-18:pm": {
-      "message_id": 1797,
-      "sent_at": "2026-11-18T15:52:49+00:00",
-      "slot": "pm",
-      "items": [
-        "https://truckmix.ru/news/zavod-kdm-yvelichil-prodaji-mysorovozov-i-kombinirovannih-dorojnih-mashin",
-        "https://www.globaltrailermag.com/critical-mass/",
-        "https://nefaz.ru/news/obuchenie-lineynyh-rukovoditeley-investitsii-v-stabil-nost-i-rost-proizvodstva"
-      ],
-      "visual": "visual"
-    },
     "2026-11-19:am": {
       "message_id": 1809,
       "sent_at": "2026-11-19T11:28:20+00:00",
@@ -4831,6 +4841,17 @@
         "https://truckmix.ru/news/polypricep-wagnermaier-crl3-for-a-long-time-otmechen-znakom-100-lychshih-tovarov-rossii",
         "https://sdelanounas.ru/blogs/179969/",
         "https://www.globaltrailermag.com/driving-integration/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-10:am": {
+      "message_id": 1912,
+      "sent_at": "2026-12-10T06:24:22+00:00",
+      "slot": "am",
+      "items": [
+        "https://sdelanounas.ru/blogs/179988/",
+        "https://www.globaltrailermag.com/cargogos-fleet-investment-reaches-e52m/",
+        "https://www.globaltrailermag.com/gebruder-weiss-consolidates-hilti-logistics-at-austrian-hub/"
       ],
       "visual": "visual"
     }
