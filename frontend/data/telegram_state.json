@@ -4482,9 +4482,9 @@
       "slug": "novtrak-vypustil-nestandartnyy-polupritsep-so-spetsialnoy-konstruktsiey-482a9e08"
     },
     "https://truckmix.ru/news/polypricep-wagnermaier-crl3-for-a-long-time-otmechen-znakom-100-lychshih-tovarov-rossii": {
-      "digest_id": "2026-12-09:pm",
-      "message_id": 1907,
-      "sent_at": "2026-12-09T21:29:03+00:00",
+      "digest_id": "2026-12-10:pm",
+      "message_id": 1913,
+      "sent_at": "2026-12-10T18:04:47+00:00",
       "title": "Полуприцеп Wagnermaier CRL3 FOR A LONG TIME отмечен знаком «100 лучших товаров России»",
       "slug": "polupritsep-wagnermaier-crl3-for-a-long-time-otmechen-znakom-100-luchshi-c039d406"
     },
@@ -4522,20 +4522,23 @@
       "sent_at": "2026-12-10T06:24:22+00:00",
       "title": "Gebrüder Weiss объединяет логистику Hilti в австрийском хабе",
       "slug": "gebrder-weiss-obedinyaet-logistiku-hilti-v-avstriyskom-habe-f7d2d661"
+    },
+    "https://sdelanounas.ru/blogs/179970/": {
+      "digest_id": "2026-12-10:pm",
+      "message_id": 1913,
+      "sent_at": "2026-12-10T18:04:47+00:00",
+      "title": "В парки Мосгортранса поступило 72 автобуса КАМАЗ-4290",
+      "slug": "v-parki-mosgortransa-postupilo-72-avtobusa-kamaz-4290-2499dc36"
+    },
+    "https://sdelanounas.ru/blogs/179989/": {
+      "digest_id": "2026-12-10:pm",
+      "message_id": 1913,
+      "sent_at": "2026-12-10T18:04:47+00:00",
+      "title": "В Томскую область поступили 43 новых школьных автобуса",
+      "slug": "v-tomskuyu-oblast-postupili-43-novyh-shkolnyh-avtobusa-8aff3c43"
     }
   },
   "digests": {
-    "2026-11-19:am": {
-      "message_id": 1809,
-      "sent_at": "2026-11-19T11:28:20+00:00",
-      "slot": "am",
-      "items": [
-        "http://gruzovoy.ru/news/industry/3443_sotrans_zapystil_seriinoe_proizvodstvo_samosvalnih_polypricepov.html",
-        "http://gruzovoy.ru/news/industry/3441_valdai_45_pro_vpervie_stal_liderom_rossiiskogo_rinka_gryzovikov.html",
-        "https://www.globaltrailermag.com/brown-hurley-buys-into-schmitz-cargobull-partnership/"
-      ],
-      "visual": "visual"
-    },
     "2026-11-19:pm": {
       "message_id": 1810,
       "sent_at": "2026-11-19T15:56:36+00:00",
@@ -4852,6 +4855,17 @@
         "https://sdelanounas.ru/blogs/179988/",
         "https://www.globaltrailermag.com/cargogos-fleet-investment-reaches-e52m/",
         "https://www.globaltrailermag.com/gebruder-weiss-consolidates-hilti-logistics-at-austrian-hub/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-10:pm": {
+      "message_id": 1913,
+      "sent_at": "2026-12-10T18:04:47+00:00",
+      "slot": "pm",
+      "items": [
+        "https://sdelanounas.ru/blogs/179970/",
+        "https://sdelanounas.ru/blogs/179989/",
+        "https://truckmix.ru/news/polypricep-wagnermaier-crl3-for-a-long-time-otmechen-znakom-100-lychshih-tovarov-rossii"
       ],
       "visual": "visual"
     }
