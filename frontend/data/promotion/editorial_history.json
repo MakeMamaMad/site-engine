@@ -1131,6 +1131,29 @@
       "status": "email_sent",
       "sent_at": "2026-12-08T21:30:35+00:00",
       "gmail_message_id": "1a25790c5e0d048c"
+    },
+    {
+      "target_id": "truckmix-publishing",
+      "target_name": "TRUCKmix.ru",
+      "item_key": "knowledge:rezhim-truda-i-otdyha-voditelya",
+      "title": "Режим труда и отдыха водителя в 2026 году: нормы приказа Минтранса № 160 и тахограф",
+      "source_url": "https://spec-avtoportal.ru/knowledge/rezhim-truda-i-otdyha-voditelya/?utm_source=truckmix-publishing&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=rezhim-truda-i-otdyha-voditelya",
+      "result_url": "https://truckmix.ru/publication/update/30725",
+      "submitted_at": "2026-12-10T00:18:12+00:00",
+      "status": "verified_in_author_cabinet"
+    },
+    {
+      "target_id": "dortransport-editorial",
+      "target_name": "«Дороги и Транспорт» (Транспортный союз России)",
+      "slug": "nagruzka-na-os",
+      "title": "Нагрузка на ось: как проверить автопоезд перед рейсом",
+      "site_url": "https://spec-avtoportal.ru/knowledge/nagruzka-na-os/?utm_source=dortransport-editorial&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=nagruzka-na-os",
+      "contact": "dortransport@mail.ru",
+      "item_key": "knowledge:nagruzka-na-os",
+      "created_at": "2026-12-10T00:18:12+00:00",
+      "status": "email_sent",
+      "sent_at": "2026-12-10T00:18:13+00:00",
+      "gmail_message_id": "1a25d5099ba83d58"
     }
   ]
 }

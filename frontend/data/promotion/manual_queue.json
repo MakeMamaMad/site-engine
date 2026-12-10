@@ -1154,7 +1154,24 @@
       "updated_at": "2026-12-08T21:30:35+00:00",
       "sent_at": "2026-12-08T21:30:35+00:00",
       "gmail_message_id": "1a25790c5e0d048c"
+    },
+    {
+      "action_id": "editorial:dortransport-editorial:nagruzka-na-os",
+      "channel": "email",
+      "target_id": "dortransport-editorial",
+      "target_name": "«Дороги и Транспорт» (Транспортный союз России)",
+      "action": "send_editorial_email",
+      "contact": "dortransport@mail.ru",
+      "status": "completed",
+      "reason": "Нужно отправить подготовленное редакционное предложение по email.",
+      "email_subject": "Материал для «Дороги и Транспорт» (Транспортный союз России): Нагрузка на ось: как проверить автопоезд перед рейсом",
+      "message": "Здравствуйте!\n\nМы развиваем СпецАвтоПортал — отраслевое медиа о грузовой и прицепной технике, эксплуатации, рынке и нормативных требованиях.\n\nПредлагаем редакции ««Дороги и Транспорт» (Транспортный союз России)» рассмотреть оригинальный практический материал: «Нагрузка на ось: как проверить автопоезд перед рейсом».\nДаже если общая масса автопоезда укладывается в предел, перегруз одной оси или тележки всё равно может сделать транспортное средство тяжеловесным. Поэтому контроль начинается не с одной цифры «общая масса», а с распределения веса по осям.\n\nМатериал: https://spec-avtoportal.ru/knowledge/nagruzka-na-os/?utm_source=dortransport-editorial&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=nagruzka-na-os\n\nЕсли тема подходит вашей аудитории, готовы предоставить текст целиком и адаптировать его под требования редакции. Просим сохранить ссылку на СпецАвтоПортал как на источник материала.\n\nС уважением,\nРедакция SpecAvtoPortal\nОтраслевое медиа о грузовой и прицепной технике\nhttps://spec-avtoportal.ru/ · https://t.me/specavtoportal",
+      "tracking_url": "https://spec-avtoportal.ru/knowledge/nagruzka-na-os/?utm_source=dortransport-editorial&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=nagruzka-na-os",
+      "created_at": "2026-12-10T00:18:12+00:00",
+      "updated_at": "2026-12-10T00:18:13+00:00",
+      "sent_at": "2026-12-10T00:18:13+00:00",
+      "gmail_message_id": "1a25d5099ba83d58"
     }
   ],
-  "updated_at": "2026-12-08T21:56:39+00:00"
+  "updated_at": "2026-12-10T00:18:13+00:00"
 }
