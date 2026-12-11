@@ -4608,20 +4608,30 @@
       "sent_at": "2026-12-10T18:04:47+00:00",
       "title": "В Томскую область поступили 43 новых школьных автобуса",
       "slug": "v-tomskuyu-oblast-postupili-43-novyh-shkolnyh-avtobusa-8aff3c43"
+    },
+    "https://www.globaltrailermag.com/great-western-trailer-sells-seven-service-locations/": {
+      "digest_id": "2026-12-11:pm",
+      "message_id": 1923,
+      "sent_at": "2026-12-11T23:16:04+00:00",
+      "title": "Великий Западный Трейлер продал семь точек обслуживания",
+      "slug": "velikiy-zapadnyy-treyler-prodal-sem-tochek-obsluzhivaniya-4c773a1e"
+    },
+    "https://www.globaltrailermag.com/us-proposes-tougher-freight-broker-transparency-rules/": {
+      "digest_id": "2026-12-11:pm",
+      "message_id": 1923,
+      "sent_at": "2026-12-11T23:16:04+00:00",
+      "title": "США предлагают более жесткие правила прозрачности грузовых брокеров",
+      "slug": "ssha-predlagayut-bolee-zhestkie-pravila-prozrachnosti-gruzovyh-brokerov-a54df1f7"
+    },
+    "https://sdelanounas.ru/blogs/180042/": {
+      "digest_id": "2026-12-11:pm",
+      "message_id": 1923,
+      "sent_at": "2026-12-11T23:16:04+00:00",
+      "title": "«КАМАЗ» показал новую машину для экстремальных условий Севера",
+      "slug": "kamaz-pokazal-novuyu-mashinu-dlya-ekstremalnyh-usloviy-severa-544d89ad"
     }
   },
   "digests": {
-    "2026-11-19:pm": {
-      "message_id": 1810,
-      "sent_at": "2026-11-19T15:56:36+00:00",
-      "slot": "pm",
-      "items": [
-        "https://www.globaltrailermag.com/fenatran-drives-12000-trailer-sales/",
-        "https://www.globaltrailermag.com/einride-contracted-revenue-surges-76-per-cent/",
-        "http://gruzovoy.ru/news/industry/3442_rossiya_zanyala_15-e_mesto_v_reitinge_gotovnosti_k_vnedreniu_bespilotnogo_transporta.html"
-      ],
-      "visual": "visual"
-    },
     "2026-11-20:am": {
       "message_id": 1812,
       "sent_at": "2026-11-20T11:17:56+00:00",
@@ -4938,6 +4948,17 @@
         "https://sdelanounas.ru/blogs/179970/",
         "https://sdelanounas.ru/blogs/179989/",
         "https://truckmix.ru/news/polypricep-wagnermaier-crl3-for-a-long-time-otmechen-znakom-100-lychshih-tovarov-rossii"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-11:pm": {
+      "message_id": 1923,
+      "sent_at": "2026-12-11T23:16:04+00:00",
+      "slot": "pm",
+      "items": [
+        "https://www.globaltrailermag.com/great-western-trailer-sells-seven-service-locations/",
+        "https://www.globaltrailermag.com/us-proposes-tougher-freight-broker-transparency-rules/",
+        "https://sdelanounas.ru/blogs/180042/"
       ],
       "visual": "visual"
     }
