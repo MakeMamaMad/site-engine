@@ -4464,6 +4464,36 @@
         }
       },
       "updated_at": "2026-12-10T05:58:34.900722+00:00"
+    },
+    "c9cbfc2326c1": {
+      "title": "Schmitz Cargobull расширила линейку городских полуприцепов",
+      "created_at": "2026-12-11T00:38:06.120900+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "Ml2Vejy8E9c",
+          "url": "https://www.youtube.com/shorts/Ml2Vejy8E9c",
+          "updated_at": "2026-12-11T00:38:06.120920+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b1b45ee0b61813c3cb138e9",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-11T00:39:54.019976+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b1b465aa46e408d20923656",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-11T00:40:56.467398+00:00"
+        }
+      },
+      "updated_at": "2026-12-11T00:40:56.467395+00:00"
     }
   }
 }
