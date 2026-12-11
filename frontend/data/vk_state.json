@@ -3696,6 +3696,27 @@
       "sent_at": "2026-12-10T18:04:50+00:00",
       "title": "В Томскую область поступили 43 новых школьных автобуса",
       "slug": "v-tomskuyu-oblast-postupili-43-novyh-shkolnyh-avtobusa-8aff3c43"
+    },
+    "https://www.globaltrailermag.com/ao-expands-fleet-with-20-don-bur-trailers/": {
+      "digest_id": "2026-12-11:am",
+      "post_id": 361,
+      "sent_at": "2026-12-11T08:12:22+00:00",
+      "title": "АО расширяет флот с 20 прицепами «Дон-Бур»",
+      "slug": "ao-rasshiryaet-flot-s-20-pritsepami-don-bur-880662e4"
+    },
+    "https://www.globaltrailermag.com/us-proposes-tougher-freight-broker-transparency-rules/": {
+      "digest_id": "2026-12-11:am",
+      "post_id": 361,
+      "sent_at": "2026-12-11T08:12:22+00:00",
+      "title": "США предлагают более жесткие правила прозрачности грузовых брокеров",
+      "slug": "ssha-predlagayut-bolee-zhestkie-pravila-prozrachnosti-gruzovyh-brokerov-a54df1f7"
+    },
+    "https://www.globaltrailermag.com/ceva-logistics-accelerates-global-fleet-decarbonisation/": {
+      "digest_id": "2026-12-11:am",
+      "post_id": 361,
+      "sent_at": "2026-12-11T08:12:22+00:00",
+      "title": "CEVA Logistics ускоряет декарбонизацию мирового флота",
+      "slug": "ceva-logistics-uskoryaet-dekarbonizatsiyu-mirovogo-flota-4303bcc0"
     }
   },
   "digests": {
@@ -4793,6 +4814,17 @@
         "https://sdelanounas.ru/blogs/179989/",
         "https://sdelanounas.ru/blogs/179988/",
         "https://www.globaltrailermag.com/gebruder-weiss-consolidates-hilti-logistics-at-austrian-hub/"
+      ]
+    },
+    "2026-12-11:am": {
+      "post_id": 361,
+      "sent_at": "2026-12-11T08:12:22+00:00",
+      "slot": "am",
+      "visual": "link_preview",
+      "items": [
+        "https://www.globaltrailermag.com/ao-expands-fleet-with-20-don-bur-trailers/",
+        "https://www.globaltrailermag.com/us-proposes-tougher-freight-broker-transparency-rules/",
+        "https://www.globaltrailermag.com/ceva-logistics-accelerates-global-fleet-decarbonisation/"
       ]
     }
   }
