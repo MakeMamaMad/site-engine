@@ -3717,6 +3717,27 @@
       "sent_at": "2026-12-11T08:12:22+00:00",
       "title": "CEVA Logistics ускоряет декарбонизацию мирового флота",
       "slug": "ceva-logistics-uskoryaet-dekarbonizatsiyu-mirovogo-flota-4303bcc0"
+    },
+    "https://www.globaltrailermag.com/trans-global-projects-appoints-brazil-operations-director/": {
+      "digest_id": "2026-12-11:pm",
+      "post_id": 362,
+      "sent_at": "2026-12-11T23:16:17+00:00",
+      "title": "Trans Global Projects назначила бразильского операционного директора",
+      "slug": "trans-global-projects-naznachila-brazilskogo-operatsionnogo-direktora-5b920c9c"
+    },
+    "https://sdelanounas.ru/blogs/180042/": {
+      "digest_id": "2026-12-11:pm",
+      "post_id": 362,
+      "sent_at": "2026-12-11T23:16:17+00:00",
+      "title": "«КАМАЗ» показал новую машину для экстремальных условий Севера",
+      "slug": "kamaz-pokazal-novuyu-mashinu-dlya-ekstremalnyh-usloviy-severa-544d89ad"
+    },
+    "https://www.globaltrailermag.com/great-western-trailer-sells-seven-service-locations/": {
+      "digest_id": "2026-12-11:pm",
+      "post_id": 362,
+      "sent_at": "2026-12-11T23:16:17+00:00",
+      "title": "Великий Западный Трейлер продал семь точек обслуживания",
+      "slug": "velikiy-zapadnyy-treyler-prodal-sem-tochek-obsluzhivaniya-4c773a1e"
     }
   },
   "digests": {
@@ -4825,6 +4846,17 @@
         "https://www.globaltrailermag.com/ao-expands-fleet-with-20-don-bur-trailers/",
         "https://www.globaltrailermag.com/us-proposes-tougher-freight-broker-transparency-rules/",
         "https://www.globaltrailermag.com/ceva-logistics-accelerates-global-fleet-decarbonisation/"
+      ]
+    },
+    "2026-12-11:pm": {
+      "post_id": 362,
+      "sent_at": "2026-12-11T23:16:17+00:00",
+      "slot": "pm",
+      "visual": "link_preview",
+      "items": [
+        "https://www.globaltrailermag.com/trans-global-projects-appoints-brazil-operations-director/",
+        "https://sdelanounas.ru/blogs/180042/",
+        "https://www.globaltrailermag.com/great-western-trailer-sells-seven-service-locations/"
       ]
     }
   }
