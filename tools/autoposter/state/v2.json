@@ -145,7 +145,8 @@
     "310843fcef24",
     "c039d4063eed",
     "testdrive:sat545#3",
-    "c9cbfc2326c1"
+    "c9cbfc2326c1",
+    "880662e4437d"
   ],
   "renders": [
     {
@@ -1154,6 +1155,13 @@
       "slug": "schmitz-cargobull-rasshiryaet-lineyku-gorodskih-logisticheskih-pritsepov-c9cbfc23",
       "title": "Schmitz Cargobull расширила линейку городских полуприцепов",
       "created_at": "2026-12-11T00:40:56.471933+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "880662e4437d",
+      "slug": "ao-rasshiryaet-flot-s-20-pritsepami-don-bur-880662e4",
+      "title": "AO расширила парк 20 двухпалубными полуприцепами Don-Bur",
+      "created_at": "2026-12-11T07:53:27.835400+00:00",
       "format": "social-v2"
     }
   ]
