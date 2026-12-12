@@ -3738,9 +3738,9 @@
       "slug": "v-tomskuyu-oblast-postupili-43-novyh-shkolnyh-avtobusa-8aff3c43"
     },
     "https://www.globaltrailermag.com/ao-expands-fleet-with-20-don-bur-trailers/": {
-      "digest_id": "2026-12-11:am",
-      "post_id": 361,
-      "sent_at": "2026-12-11T08:12:22+00:00",
+      "digest_id": "2026-12-12:pm",
+      "post_id": 369,
+      "sent_at": "2026-12-12T18:07:09+00:00",
       "title": "АО расширяет флот с 20 прицепами «Дон-Бур»",
       "slug": "ao-rasshiryaet-flot-s-20-pritsepami-don-bur-880662e4"
     },
@@ -3752,9 +3752,9 @@
       "slug": "ssha-predlagayut-bolee-zhestkie-pravila-prozrachnosti-gruzovyh-brokerov-a54df1f7"
     },
     "https://www.globaltrailermag.com/ceva-logistics-accelerates-global-fleet-decarbonisation/": {
-      "digest_id": "2026-12-12:am",
-      "post_id": 366,
-      "sent_at": "2026-12-12T08:25:05+00:00",
+      "digest_id": "2026-12-12:pm",
+      "post_id": 369,
+      "sent_at": "2026-12-12T18:07:09+00:00",
       "title": "CEVA Logistics ускоряет декарбонизацию мирового флота",
       "slug": "ceva-logistics-uskoryaet-dekarbonizatsiyu-mirovogo-flota-4303bcc0"
     },
@@ -3773,9 +3773,9 @@
       "slug": "kamaz-pokazal-novuyu-mashinu-dlya-ekstremalnyh-usloviy-severa-544d89ad"
     },
     "https://www.globaltrailermag.com/great-western-trailer-sells-seven-service-locations/": {
-      "digest_id": "2026-12-11:pm",
-      "post_id": 362,
-      "sent_at": "2026-12-11T23:16:17+00:00",
+      "digest_id": "2026-12-12:pm",
+      "post_id": 369,
+      "sent_at": "2026-12-12T18:07:09+00:00",
       "title": "Великий Западный Трейлер продал семь точек обслуживания",
       "slug": "velikiy-zapadnyy-treyler-prodal-sem-tochek-obsluzhivaniya-4c773a1e"
     },
@@ -4921,6 +4921,17 @@
       "items": [
         "https://www.globaltrailermag.com/schmitz-cargobull-expands-city-logistics-trailer-range/",
         "https://www.globaltrailermag.com/european-zero-emission-truck-trials-reach-conclusion/",
+        "https://www.globaltrailermag.com/ceva-logistics-accelerates-global-fleet-decarbonisation/"
+      ]
+    },
+    "2026-12-12:pm": {
+      "post_id": 369,
+      "sent_at": "2026-12-12T18:07:09+00:00",
+      "slot": "pm",
+      "visual": "link_preview",
+      "items": [
+        "https://www.globaltrailermag.com/great-western-trailer-sells-seven-service-locations/",
+        "https://www.globaltrailermag.com/ao-expands-fleet-with-20-don-bur-trailers/",
         "https://www.globaltrailermag.com/ceva-logistics-accelerates-global-fleet-decarbonisation/"
       ]
     }
