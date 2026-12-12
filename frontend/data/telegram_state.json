@@ -4629,20 +4629,30 @@
       "sent_at": "2026-12-11T23:16:04+00:00",
       "title": "«КАМАЗ» показал новую машину для экстремальных условий Севера",
       "slug": "kamaz-pokazal-novuyu-mashinu-dlya-ekstremalnyh-usloviy-severa-544d89ad"
+    },
+    "https://www.globaltrailermag.com/schmitz-cargobull-expands-city-logistics-trailer-range/": {
+      "digest_id": "2026-12-12:am",
+      "message_id": 1924,
+      "sent_at": "2026-12-12T08:23:14+00:00",
+      "title": "Schmitz Cargobull расширяет линейку городских логистических прицепов",
+      "slug": "schmitz-cargobull-rasshiryaet-lineyku-gorodskih-logisticheskih-pritsepov-c9cbfc23"
+    },
+    "https://www.globaltrailermag.com/european-zero-emission-truck-trials-reach-conclusion/": {
+      "digest_id": "2026-12-12:am",
+      "message_id": 1924,
+      "sent_at": "2026-12-12T08:23:14+00:00",
+      "title": "Европейские испытания грузовиков с нулевым уровнем выбросов завершились",
+      "slug": "evropeyskie-ispytaniya-gruzovikov-s-nulevym-urovnem-vybrosov-zavershilis-d53585ed"
+    },
+    "https://www.globaltrailermag.com/trans-global-projects-appoints-brazil-operations-director/": {
+      "digest_id": "2026-12-12:am",
+      "message_id": 1924,
+      "sent_at": "2026-12-12T08:23:14+00:00",
+      "title": "Trans Global Projects назначила бразильского операционного директора",
+      "slug": "trans-global-projects-naznachila-brazilskogo-operatsionnogo-direktora-5b920c9c"
     }
   },
   "digests": {
-    "2026-11-20:am": {
-      "message_id": 1812,
-      "sent_at": "2026-11-20T11:17:56+00:00",
-      "slot": "am",
-      "items": [
-        "https://comautotrans.moscow/tpost/5sflijim51-s-dnyom-rabotnika-transporta",
-        "https://www.globaltrailermag.com/kinaxia-management-buyout-unlocks-fleet-investment/",
-        "http://gruzovoy.ru/news/industry/3444_top-5_brendov_po_chisly_dilerov_gryzovih_avtomobilei_v_rf_zametno_izmenilsya.html"
-      ],
-      "visual": "visual"
-    },
     "2026-11-20:pm": {
       "message_id": 1813,
       "sent_at": "2026-11-20T15:40:16+00:00",
@@ -4959,6 +4969,17 @@
         "https://www.globaltrailermag.com/great-western-trailer-sells-seven-service-locations/",
         "https://www.globaltrailermag.com/us-proposes-tougher-freight-broker-transparency-rules/",
         "https://sdelanounas.ru/blogs/180042/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-12:am": {
+      "message_id": 1924,
+      "sent_at": "2026-12-12T08:23:14+00:00",
+      "slot": "am",
+      "items": [
+        "https://www.globaltrailermag.com/schmitz-cargobull-expands-city-logistics-trailer-range/",
+        "https://www.globaltrailermag.com/european-zero-emission-truck-trials-reach-conclusion/",
+        "https://www.globaltrailermag.com/trans-global-projects-appoints-brazil-operations-director/"
       ],
       "visual": "visual"
     }
