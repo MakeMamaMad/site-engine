@@ -4617,9 +4617,9 @@
       "slug": "velikiy-zapadnyy-treyler-prodal-sem-tochek-obsluzhivaniya-4c773a1e"
     },
     "https://www.globaltrailermag.com/us-proposes-tougher-freight-broker-transparency-rules/": {
-      "digest_id": "2026-12-11:pm",
-      "message_id": 1923,
-      "sent_at": "2026-12-11T23:16:04+00:00",
+      "digest_id": "2026-12-12:pm",
+      "message_id": 1925,
+      "sent_at": "2026-12-12T18:07:03+00:00",
       "title": "США предлагают более жесткие правила прозрачности грузовых брокеров",
       "slug": "ssha-predlagayut-bolee-zhestkie-pravila-prozrachnosti-gruzovyh-brokerov-a54df1f7"
     },
@@ -4650,20 +4650,23 @@
       "sent_at": "2026-12-12T08:23:14+00:00",
       "title": "Trans Global Projects назначила бразильского операционного директора",
       "slug": "trans-global-projects-naznachila-brazilskogo-operatsionnogo-direktora-5b920c9c"
+    },
+    "https://www.globaltrailermag.com/ao-expands-fleet-with-20-don-bur-trailers/": {
+      "digest_id": "2026-12-12:pm",
+      "message_id": 1925,
+      "sent_at": "2026-12-12T18:07:03+00:00",
+      "title": "АО расширяет флот с 20 прицепами «Дон-Бур»",
+      "slug": "ao-rasshiryaet-flot-s-20-pritsepami-don-bur-880662e4"
+    },
+    "https://www.globaltrailermag.com/ceva-logistics-accelerates-global-fleet-decarbonisation/": {
+      "digest_id": "2026-12-12:pm",
+      "message_id": 1925,
+      "sent_at": "2026-12-12T18:07:03+00:00",
+      "title": "CEVA Logistics ускоряет декарбонизацию мирового флота",
+      "slug": "ceva-logistics-uskoryaet-dekarbonizatsiyu-mirovogo-flota-4303bcc0"
     }
   },
   "digests": {
-    "2026-11-20:pm": {
-      "message_id": 1813,
-      "sent_at": "2026-11-20T15:40:16+00:00",
-      "slot": "pm",
-      "items": [
-        "https://comautotrans.moscow/tpost/5sflijim51-s-dnyom-rabotnika-transporta",
-        "https://www.globaltrailermag.com/kinaxia-management-buyout-unlocks-fleet-investment/",
-        "https://www.globaltrailermag.com/einride-contracted-revenue-surges-76-per-cent/"
-      ],
-      "visual": "visual"
-    },
     "2026-11-21:am": {
       "message_id": 1816,
       "sent_at": "2026-11-21T10:55:33+00:00",
@@ -4980,6 +4983,17 @@
         "https://www.globaltrailermag.com/schmitz-cargobull-expands-city-logistics-trailer-range/",
         "https://www.globaltrailermag.com/european-zero-emission-truck-trials-reach-conclusion/",
         "https://www.globaltrailermag.com/trans-global-projects-appoints-brazil-operations-director/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-12:pm": {
+      "message_id": 1925,
+      "sent_at": "2026-12-12T18:07:03+00:00",
+      "slot": "pm",
+      "items": [
+        "https://www.globaltrailermag.com/ao-expands-fleet-with-20-don-bur-trailers/",
+        "https://www.globaltrailermag.com/ceva-logistics-accelerates-global-fleet-decarbonisation/",
+        "https://www.globaltrailermag.com/us-proposes-tougher-freight-broker-transparency-rules/"
       ],
       "visual": "visual"
     }
