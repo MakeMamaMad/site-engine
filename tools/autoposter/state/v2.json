@@ -146,7 +146,8 @@
     "c039d4063eed",
     "testdrive:sat545#3",
     "c9cbfc2326c1",
-    "880662e4437d"
+    "880662e4437d",
+    "d4ae8554bdb5"
   ],
   "renders": [
     {
@@ -1162,6 +1163,13 @@
       "slug": "ao-rasshiryaet-flot-s-20-pritsepami-don-bur-880662e4",
       "title": "AO расширила парк 20 двухпалубными полуприцепами Don-Bur",
       "created_at": "2026-12-11T07:53:27.835400+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "d4ae8554bdb5",
+      "slug": "investitsii-v-gruzovoy-flot-go-dostigli-52-mln-evro-d4ae8554",
+      "title": "Инвестиции cargoGO в грузовой флот достигли 52 млн евро",
+      "created_at": "2026-12-12T00:53:06.433272+00:00",
       "format": "social-v2"
     }
   ]

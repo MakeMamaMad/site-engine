@@ -4524,6 +4524,36 @@
         }
       },
       "updated_at": "2026-12-11T07:53:27.832318+00:00"
+    },
+    "d4ae8554bdb5": {
+      "title": "Инвестиции cargoGO в грузовой флот достигли 52 млн евро",
+      "created_at": "2026-12-12T00:50:15.654327+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "4xuJfjL6Icg",
+          "url": "https://www.youtube.com/shorts/4xuJfjL6Icg",
+          "updated_at": "2026-12-12T00:50:15.654345+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b1c9a48eb81417f37e0526e",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-12T00:52:04.324969+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b1c9ab56424bceeb2ec518e",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-12T00:53:06.428545+00:00"
+        }
+      },
+      "updated_at": "2026-12-12T00:53:06.428542+00:00"
     }
   }
 }
