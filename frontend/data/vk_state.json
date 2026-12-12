@@ -3736,9 +3736,9 @@
       "slug": "ssha-predlagayut-bolee-zhestkie-pravila-prozrachnosti-gruzovyh-brokerov-a54df1f7"
     },
     "https://www.globaltrailermag.com/ceva-logistics-accelerates-global-fleet-decarbonisation/": {
-      "digest_id": "2026-12-11:am",
-      "post_id": 361,
-      "sent_at": "2026-12-11T08:12:22+00:00",
+      "digest_id": "2026-12-12:am",
+      "post_id": 366,
+      "sent_at": "2026-12-12T08:25:05+00:00",
       "title": "CEVA Logistics ускоряет декарбонизацию мирового флота",
       "slug": "ceva-logistics-uskoryaet-dekarbonizatsiyu-mirovogo-flota-4303bcc0"
     },
@@ -3762,6 +3762,20 @@
       "sent_at": "2026-12-11T23:16:17+00:00",
       "title": "Великий Западный Трейлер продал семь точек обслуживания",
       "slug": "velikiy-zapadnyy-treyler-prodal-sem-tochek-obsluzhivaniya-4c773a1e"
+    },
+    "https://www.globaltrailermag.com/schmitz-cargobull-expands-city-logistics-trailer-range/": {
+      "digest_id": "2026-12-12:am",
+      "post_id": 366,
+      "sent_at": "2026-12-12T08:25:05+00:00",
+      "title": "Schmitz Cargobull расширяет линейку городских логистических прицепов",
+      "slug": "schmitz-cargobull-rasshiryaet-lineyku-gorodskih-logisticheskih-pritsepov-c9cbfc23"
+    },
+    "https://www.globaltrailermag.com/european-zero-emission-truck-trials-reach-conclusion/": {
+      "digest_id": "2026-12-12:am",
+      "post_id": 366,
+      "sent_at": "2026-12-12T08:25:05+00:00",
+      "title": "Европейские испытания грузовиков с нулевым уровнем выбросов завершились",
+      "slug": "evropeyskie-ispytaniya-gruzovikov-s-nulevym-urovnem-vybrosov-zavershilis-d53585ed"
     }
   },
   "digests": {
@@ -4881,6 +4895,17 @@
         "https://www.globaltrailermag.com/trans-global-projects-appoints-brazil-operations-director/",
         "https://sdelanounas.ru/blogs/180042/",
         "https://www.globaltrailermag.com/great-western-trailer-sells-seven-service-locations/"
+      ]
+    },
+    "2026-12-12:am": {
+      "post_id": 366,
+      "sent_at": "2026-12-12T08:25:05+00:00",
+      "slot": "am",
+      "visual": "link_preview",
+      "items": [
+        "https://www.globaltrailermag.com/schmitz-cargobull-expands-city-logistics-trailer-range/",
+        "https://www.globaltrailermag.com/european-zero-emission-truck-trials-reach-conclusion/",
+        "https://www.globaltrailermag.com/ceva-logistics-accelerates-global-fleet-decarbonisation/"
       ]
     }
   }
