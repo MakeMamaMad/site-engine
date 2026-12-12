@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T08:36:08+00:00",
+  "updated_at": "2026-12-12T08:53:20+00:00",
   "counter_id": "106240080",
   "period": "7daysAgo..today",
   "status": "ok",
@@ -14,21 +14,11 @@
       "bounce_rate": 0.0,
       "page_depth": 1.0,
       "avg_visit_duration_seconds": 15
-    },
-    {
-      "source": "spec-technika-editorial",
-      "medium": "editorial",
-      "campaign": "industry_editorial",
-      "visits": 1,
-      "users": 1,
-      "bounce_rate": 100.0,
-      "page_depth": 1.0,
-      "avg_visit_duration_seconds": 0
     }
   ],
   "totals": {
-    "visits": 2,
-    "users": 2
+    "visits": 1,
+    "users": 1
   },
   "sampled": false,
   "sample_share": 1.0
