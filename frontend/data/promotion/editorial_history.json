@@ -1156,6 +1156,28 @@
       "status": "email_sent",
       "sent_at": "2026-12-10T00:18:13+00:00",
       "gmail_message_id": "1a25d5099ba83d58"
+    },
+    {
+      "target_id": "mexzona",
+      "target_name": "MEXZONA.RU",
+      "slug": "registraciya-polupricepa",
+      "title": "Регистрация полуприцепа в ГИБДД в 2026 году: сроки, документы, порядок",
+      "site_url": "https://spec-avtoportal.ru/knowledge/registraciya-polupricepa/?utm_source=mexzona&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=registraciya-polupricepa",
+      "created_at": "2026-12-12T02:42:41+00:00",
+      "status": "manual_fallback"
+    },
+    {
+      "target_id": "infotrans-by",
+      "target_name": "INFOTRANS.by — транспорт и логистика Беларуси",
+      "slug": "nagruzka-na-osi-evrofury",
+      "title": "Нагрузка на оси еврофуры в 2026 году: сколько можно грузить и как разместить груз",
+      "site_url": "https://spec-avtoportal.ru/knowledge/nagruzka-na-osi-evrofury/?utm_source=infotrans-by&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=nagruzka-na-osi-evrofury",
+      "contact": "info@infotrans.by",
+      "item_key": "knowledge:nagruzka-na-osi-evrofury",
+      "created_at": "2026-12-12T02:42:41+00:00",
+      "status": "email_sent",
+      "sent_at": "2026-12-12T02:42:42+00:00",
+      "gmail_message_id": "1a268219bcbd950e"
     }
   ]
 }
