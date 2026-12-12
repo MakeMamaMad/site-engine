@@ -148,7 +148,8 @@
     "c9cbfc2326c1",
     "880662e4437d",
     "d4ae8554bdb5",
-    "544d89ada9db"
+    "544d89ada9db",
+    "4c773a1ed09b"
   ],
   "renders": [
     {
@@ -1178,6 +1179,13 @@
       "slug": "kamaz-pokazal-novuyu-mashinu-dlya-ekstremalnyh-usloviy-severa-544d89ad",
       "title": "«КАМАЗ» показал новую машину для экстремальных условий Севера",
       "created_at": "2026-12-12T07:54:54.086558+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "4c773a1ed09b",
+      "slug": "velikiy-zapadnyy-treyler-prodal-sem-tochek-obsluzhivaniya-4c773a1e",
+      "title": "Great Western Trailer продаёт семь сервисных точек в США",
+      "created_at": "2026-12-12T23:26:38.657727+00:00",
       "format": "social-v2"
     }
   ]
