@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "date_moscow": "2026-12-09",
-  "sent_at": "2026-12-09T20:35:42+00:00",
-  "task_count": 10,
+  "date_moscow": "2026-12-12",
+  "sent_at": "2026-12-12T04:00:13+00:00",
+  "task_count": 11,
   "action_ids": [
     "editorial:mexzona:gabarity-i-massy",
     "editorial:mexzona:kak-razmestit-gruz-v-evrofure",
@@ -13,6 +13,7 @@
     "editorial:mexzona:nagruzka-na-osi-evrofury",
     "editorial:mexzona:pereregistraciya-polupricepa",
     "editorial:mexzona:platon-2026",
+    "editorial:mexzona:registraciya-polupricepa",
     "editorial:mexzona:tehnicheskoe-obsluzhivanie-polupricepa"
   ]
 }
