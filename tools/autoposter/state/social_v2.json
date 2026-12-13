@@ -4644,6 +4644,36 @@
         }
       },
       "updated_at": "2026-12-13T06:09:53.155357+00:00"
+    },
+    "4303bcc05d1b": {
+      "title": "CEVA Logistics увеличила парк автомобилей на альтернативном топливе на 38%",
+      "created_at": "2026-12-13T23:06:51.985889+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "Vuru5Soog8c",
+          "url": "https://www.youtube.com/shorts/Vuru5Soog8c",
+          "updated_at": "2026-12-13T23:06:51.985949+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b1f250cbee0e9daae0b9b7d",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-13T23:08:39.806252+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b1f25785764005428a75b11",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-13T23:09:41.740306+00:00"
+        }
+      },
+      "updated_at": "2026-12-13T23:09:41.740303+00:00"
     }
   }
 }

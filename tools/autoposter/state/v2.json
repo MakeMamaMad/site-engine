@@ -150,7 +150,8 @@
     "d4ae8554bdb5",
     "544d89ada9db",
     "4c773a1ed09b",
-    "d53585edf881"
+    "d53585edf881",
+    "4303bcc05d1b"
   ],
   "renders": [
     {
@@ -1194,6 +1195,13 @@
       "slug": "evropeyskie-ispytaniya-gruzovikov-s-nulevym-urovnem-vybrosov-zavershilis-d53585ed",
       "title": "В Европе завершили испытания грузовиков с нулевым уровнем выбросов",
       "created_at": "2026-12-13T06:09:53.159323+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "4303bcc05d1b",
+      "slug": "ceva-logistics-uskoryaet-dekarbonizatsiyu-mirovogo-flota-4303bcc0",
+      "title": "CEVA Logistics увеличила парк автомобилей на альтернативном топливе на 38%",
+      "created_at": "2026-12-13T23:09:41.745244+00:00",
       "format": "social-v2"
     }
   ]
