@@ -4614,6 +4614,36 @@
         }
       },
       "updated_at": "2026-12-12T23:26:38.654767+00:00"
+    },
+    "d53585edf881": {
+      "title": "В Европе завершили испытания грузовиков с нулевым уровнем выбросов",
+      "created_at": "2026-12-13T06:06:36.270428+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "9VakqkbVAnQ",
+          "url": "https://www.youtube.com/shorts/9VakqkbVAnQ",
+          "updated_at": "2026-12-13T06:06:36.270448+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "submitted",
+          "provider": "buffer",
+          "post_id": "6b1e35ed74fb1334093549d0",
+          "buffer_status": "sending",
+          "updated_at": "2026-12-13T06:08:50.865283+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b1e367357640054285ca489",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-13T06:09:53.155360+00:00"
+        }
+      },
+      "updated_at": "2026-12-13T06:09:53.155357+00:00"
     }
   }
 }
