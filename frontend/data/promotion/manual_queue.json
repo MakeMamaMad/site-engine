@@ -1219,7 +1219,24 @@
       "updated_at": "2026-12-13T01:24:17+00:00",
       "sent_at": "2026-12-13T01:24:17+00:00",
       "gmail_message_id": "1a26d002b8991985"
+    },
+    {
+      "action_id": "editorial:naprus-assoc:kak-razmestit-gruz-v-evrofure",
+      "channel": "email",
+      "target_id": "naprus-assoc",
+      "target_name": "Национальная ассоциация перевозчиков (НАП)",
+      "action": "send_editorial_email",
+      "contact": "info@naprus.ru",
+      "status": "completed",
+      "reason": "Нужно отправить подготовленное редакционное предложение по email.",
+      "email_subject": "Материал для Национальная ассоциация перевозчиков (НАП): Как разместить груз в еврофуре: схемы для 20, 23 и 25 тонн",
+      "message": "Здравствуйте!\n\nМы развиваем СпецАвтоПортал — отраслевое медиа о грузовой и прицепной технике, эксплуатации, рынке и нормативных требованиях.\n\nПредлагаем редакции «Национальная ассоциация перевозчиков (НАП)» рассмотреть оригинальный практический материал: «Как разместить груз в еврофуре: схемы для 20, 23 и 25 тонн».\nГлавное правило простое: центр груза должен быть посередине кузова или немного ближе к задним дверям. Чем тяжелее груз, тем уже это «окно»: для 20 тонн на дороге 10 т/ось у типовой еврофуры оно около метра, для 22 тонн — всего 30 сантиметров. Ниже — расчёты для 18–25 тонн, примеры ошибок и как проверить свою машину.\n\nМатериал: https://spec-avtoportal.ru/knowledge/kak-razmestit-gruz-v-evrofure/?utm_source=naprus-assoc&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=kak-razmestit-gruz-v-evrofure\n\nЕсли тема подходит вашей аудитории, готовы предоставить текст целиком и адаптировать его под требования редакции. Просим сохранить ссылку на СпецАвтоПортал как на источник материала.\n\nС уважением,\nРедакция SpecAvtoPortal\nОтраслевое медиа о грузовой и прицепной технике\nhttps://spec-avtoportal.ru/ · https://t.me/specavtoportal",
+      "tracking_url": "https://spec-avtoportal.ru/knowledge/kak-razmestit-gruz-v-evrofure/?utm_source=naprus-assoc&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=kak-razmestit-gruz-v-evrofure",
+      "created_at": "2026-12-14T01:13:06+00:00",
+      "updated_at": "2026-12-14T01:13:06+00:00",
+      "sent_at": "2026-12-14T01:13:06+00:00",
+      "gmail_message_id": "1a2721c4ab73a898"
     }
   ],
-  "updated_at": "2026-12-13T02:00:05+00:00"
+  "updated_at": "2026-12-14T01:13:06+00:00"
 }
