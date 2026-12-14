@@ -4674,6 +4674,34 @@
         }
       },
       "updated_at": "2026-12-13T23:09:41.740303+00:00"
+    },
+    "guide:registraciya-polupricepa": {
+      "title": "Купили полуприцеп: 10 дней на регистрацию",
+      "created_at": "2026-12-14T05:53:33.231817+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "OCWYOFhGEyw",
+          "url": "https://www.youtube.com/shorts/OCWYOFhGEyw",
+          "updated_at": "2026-12-14T05:53:33.231840+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b1f845ebee0e9daae24ff7b",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-14T05:55:21.715801+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "error",
+          "error": "instagram Buffer post failed: {'message': 'Uh-oh. There seems to be an issue with this social network. Please retry this post a bit later.', 'rawError': 'Failed to create media container for instagram: An unexpected error has occurred. Please retry your request later.: Failed to create Instagram media: Request failed with status code 500', 'supportUrl': 'https://support.buffer.com/articles/instagram-error-library-P7TDLmDSKm'}",
+          "updated_at": "2026-12-14T05:55:31.794175+00:00"
+        }
+      },
+      "updated_at": "2026-12-14T05:55:31.794173+00:00"
     }
   }
 }
