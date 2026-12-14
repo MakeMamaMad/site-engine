@@ -4696,12 +4696,14 @@
         },
         "instagram": {
           "platform": "instagram",
-          "status": "error",
-          "error": "instagram Buffer post failed: {'message': 'Uh-oh. There seems to be an issue with this social network. Please retry this post a bit later.', 'rawError': 'Failed to create media container for instagram: An unexpected error has occurred. Please retry your request later.: Failed to create Instagram media: Request failed with status code 500', 'supportUrl': 'https://support.buffer.com/articles/instagram-error-library-P7TDLmDSKm'}",
-          "updated_at": "2026-12-14T05:55:31.794175+00:00"
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b2014f69a0d4f4cee294dd6",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-14T16:12:46.044626+00:00"
         }
       },
-      "updated_at": "2026-12-14T05:55:31.794173+00:00"
+      "updated_at": "2026-12-14T16:12:46.044623+00:00"
     }
   }
 }

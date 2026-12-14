@@ -151,7 +151,8 @@
     "544d89ada9db",
     "4c773a1ed09b",
     "d53585edf881",
-    "4303bcc05d1b"
+    "4303bcc05d1b",
+    "guide:registraciya-polupricepa"
   ],
   "renders": [
     {
@@ -1202,6 +1203,13 @@
       "slug": "ceva-logistics-uskoryaet-dekarbonizatsiyu-mirovogo-flota-4303bcc0",
       "title": "CEVA Logistics увеличила парк автомобилей на альтернативном топливе на 38%",
       "created_at": "2026-12-13T23:09:41.745244+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "guide:registraciya-polupricepa",
+      "slug": "",
+      "title": "Купили полуприцеп: 10 дней на регистрацию",
+      "created_at": "2026-12-14T16:12:46.049061+00:00",
       "format": "social-v2"
     }
   ]
