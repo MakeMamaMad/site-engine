@@ -153,7 +153,8 @@
     "d53585edf881",
     "4303bcc05d1b",
     "guide:registraciya-polupricepa",
-    "1932c0fb2025"
+    "1932c0fb2025",
+    "testdrive:queue#3"
   ],
   "renders": [
     {
@@ -1218,6 +1219,13 @@
       "slug": "na-kamaze-otkryli-uchastok-robotizirovannoy-svarki-detaley-shassi-1932c0fb",
       "title": "На «КАМАЗе» открыли роботизированный сварочный участок",
       "created_at": "2026-12-15T04:06:08.563617+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "testdrive:queue#3",
+      "slug": "",
+      "title": "Электронная очередь на тест-драйв SAT",
+      "created_at": "2026-12-15T12:14:15.242134+00:00",
       "format": "social-v2"
     }
   ]

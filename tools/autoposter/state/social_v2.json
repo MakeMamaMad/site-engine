@@ -4734,6 +4734,36 @@
         }
       },
       "updated_at": "2026-12-15T04:06:08.559004+00:00"
+    },
+    "testdrive:queue#3": {
+      "title": "Электронная очередь на тест-драйв SAT",
+      "created_at": "2026-12-15T12:11:08.750793+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "wGMqb2THSk8",
+          "url": "https://www.youtube.com/shorts/wGMqb2THSk8",
+          "updated_at": "2026-12-15T12:11:08.750811+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b212e60c4522cd6ff05f582",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-15T12:13:04.986643+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b212ed41c9f688625a7a2af",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-15T12:14:15.237273+00:00"
+        }
+      },
+      "updated_at": "2026-12-15T12:14:15.237270+00:00"
     }
   }
 }
