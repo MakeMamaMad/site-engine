@@ -152,7 +152,8 @@
     "4c773a1ed09b",
     "d53585edf881",
     "4303bcc05d1b",
-    "guide:registraciya-polupricepa"
+    "guide:registraciya-polupricepa",
+    "1932c0fb2025"
   ],
   "renders": [
     {
@@ -1210,6 +1211,13 @@
       "slug": "",
       "title": "Купили полуприцеп: 10 дней на регистрацию",
       "created_at": "2026-12-14T16:12:46.049061+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "1932c0fb2025",
+      "slug": "na-kamaze-otkryli-uchastok-robotizirovannoy-svarki-detaley-shassi-1932c0fb",
+      "title": "На «КАМАЗе» открыли роботизированный сварочный участок",
+      "created_at": "2026-12-15T04:06:08.563617+00:00",
       "format": "social-v2"
     }
   ]

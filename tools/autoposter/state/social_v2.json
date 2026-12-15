@@ -4704,6 +4704,36 @@
         }
       },
       "updated_at": "2026-12-14T16:12:46.044623+00:00"
+    },
+    "1932c0fb2025": {
+      "title": "На «КАМАЗе» открыли роботизированный сварочный участок",
+      "created_at": "2026-12-15T04:03:16.380180+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "7qI0XZEnZyA",
+          "url": "https://www.youtube.com/shorts/7qI0XZEnZyA",
+          "updated_at": "2026-12-15T04:03:16.380201+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b20bc05d80f7d0390314afc",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-15T04:05:04.459619+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b20bc71832793e4d40e8126",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-15T04:06:08.559007+00:00"
+        }
+      },
+      "updated_at": "2026-12-15T04:06:08.559004+00:00"
     }
   }
 }
