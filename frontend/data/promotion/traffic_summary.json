@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T07:06:28+00:00",
+  "updated_at": "2026-12-15T13:22:58+00:00",
   "counter_id": "106240080",
   "period": "7daysAgo..today",
   "status": "ok",
@@ -11,9 +11,9 @@
       "campaign": "industry_editorial",
       "visits": 1,
       "users": 1,
-      "bounce_rate": 100.0,
+      "bounce_rate": 0.0,
       "page_depth": 1.0,
-      "avg_visit_duration_seconds": 0
+      "avg_visit_duration_seconds": 15
     },
     {
       "source": "lognews-press",
