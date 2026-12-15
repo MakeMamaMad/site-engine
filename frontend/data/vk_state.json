@@ -3853,6 +3853,27 @@
       "sent_at": "2026-12-15T02:33:17+00:00",
       "title": "Расширение возможностей",
       "slug": "rasshirenie-vozmozhnostey-b952968f"
+    },
+    "https://www.globaltrailermag.com/dhl-supply-chain-appoints-asia-pacific-coo/": {
+      "digest_id": "2026-12-15:pm",
+      "post_id": 376,
+      "sent_at": "2026-12-15T13:00:02+00:00",
+      "title": "DHL Supply Chain назначила Азиатско-Тихоокеанского главного операционного директора",
+      "slug": "dhl-supply-chain-naznachila-aziatsko-tihookeanskogo-glavnogo-operatsionn-6e05afb9"
+    },
+    "https://sdelanounas.ru/blogs/180115/": {
+      "digest_id": "2026-12-15:pm",
+      "post_id": 376,
+      "sent_at": "2026-12-15T13:00:02+00:00",
+      "title": "23 мобильных робота ДиКом DMR100 отправляются в Абу-Даби",
+      "slug": "23-mobilnyh-robota-dikom-dmr100-otpravlyayutsya-v-abu-dabi-cf0c974e"
+    },
+    "https://www.globaltrailermag.com/dsv-and-cathay-cargo-sign-landmark-saf-agreement/": {
+      "digest_id": "2026-12-15:pm",
+      "post_id": 376,
+      "sent_at": "2026-12-15T13:00:02+00:00",
+      "title": "DSV и Cathay Cargo подписали знаковое соглашение SAF",
+      "slug": "dsv-i-cathay-cargo-podpisali-znakovoe-soglashenie-saf-c74b9f6e"
     }
   },
   "digests": {
@@ -5005,6 +5026,17 @@
         "https://sdelanounas.ru/blogs/180114/",
         "https://sdelanounas.ru/blogs/180119/",
         "https://www.globaltrailermag.com/powering-deployment/"
+      ]
+    },
+    "2026-12-15:pm": {
+      "post_id": 376,
+      "sent_at": "2026-12-15T13:00:02+00:00",
+      "slot": "pm",
+      "visual": "link_preview",
+      "items": [
+        "https://www.globaltrailermag.com/dhl-supply-chain-appoints-asia-pacific-coo/",
+        "https://sdelanounas.ru/blogs/180115/",
+        "https://www.globaltrailermag.com/dsv-and-cathay-cargo-sign-landmark-saf-agreement/"
       ]
     }
   }
