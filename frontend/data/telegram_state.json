@@ -2741,6 +2741,33 @@
       "slug": "rasshirenie-vozmozhnostey-b952968f",
       "kind": "news",
       "visual": "visual"
+    },
+    "https://sdelanounas.ru/blogs/180114/": {
+      "message_id": 1928,
+      "sent_at": "2026-12-15T02:26:14+00:00",
+      "site_url": "https://spec-avtoportal.ru/news/tyazhelaya-platforma-dikom-dmp-15000-otpravilas-k-zakazchiku-76b28a1c/?utm_source=telegram&utm_medium=social&utm_campaign=news&utm_content=tyazhelaya-platforma-dikom-dmp-15000-otpravilas-k-zakazchiku-76b28a1c",
+      "title": "Тяжелая платформа ДиКом DMP 15000 отправилась к заказчику",
+      "slug": "tyazhelaya-platforma-dikom-dmp-15000-otpravilas-k-zakazchiku-76b28a1c",
+      "kind": "news",
+      "visual": "visual"
+    },
+    "https://sdelanounas.ru/blogs/180115/": {
+      "message_id": 1929,
+      "sent_at": "2026-12-15T02:26:15+00:00",
+      "site_url": "https://spec-avtoportal.ru/news/23-mobilnyh-robota-dikom-dmr100-otpravlyayutsya-v-abu-dabi-cf0c974e/?utm_source=telegram&utm_medium=social&utm_campaign=news&utm_content=23-mobilnyh-robota-dikom-dmr100-otpravlyayutsya-v-abu-dabi-cf0c974e",
+      "title": "23 мобильных робота ДиКом DMR100 отправляются в Абу-Даби",
+      "slug": "23-mobilnyh-robota-dikom-dmr100-otpravlyayutsya-v-abu-dabi-cf0c974e",
+      "kind": "news",
+      "visual": "visual"
+    },
+    "https://sdelanounas.ru/blogs/180119/": {
+      "message_id": 1930,
+      "sent_at": "2026-12-15T02:26:16+00:00",
+      "site_url": "https://spec-avtoportal.ru/news/na-kamaze-otkryli-uchastok-robotizirovannoy-svarki-detaley-shassi-1932c0fb/?utm_source=telegram&utm_medium=social&utm_campaign=news&utm_content=na-kamaze-otkryli-uchastok-robotizirovannoy-svarki-detaley-shassi-1932c0fb",
+      "title": "На «КАМАЗе» открыли участок роботизированной сварки деталей шасси",
+      "slug": "na-kamaze-otkryli-uchastok-robotizirovannoy-svarki-detaley-shassi-1932c0fb",
+      "kind": "news",
+      "visual": "visual"
     }
   },
   "digested": {
