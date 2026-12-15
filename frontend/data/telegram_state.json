@@ -4775,20 +4775,30 @@
       "sent_at": "2026-12-15T06:58:51+00:00",
       "title": "На «КАМАЗе» открыли участок роботизированной сварки деталей шасси",
       "slug": "na-kamaze-otkryli-uchastok-robotizirovannoy-svarki-detaley-shassi-1932c0fb"
+    },
+    "https://www.globaltrailermag.com/dsv-and-cathay-cargo-sign-landmark-saf-agreement/": {
+      "digest_id": "2026-12-15:pm",
+      "message_id": 1937,
+      "sent_at": "2026-12-15T12:58:04+00:00",
+      "title": "DSV и Cathay Cargo подписали знаковое соглашение SAF",
+      "slug": "dsv-i-cathay-cargo-podpisali-znakovoe-soglashenie-saf-c74b9f6e"
+    },
+    "https://www.globaltrailermag.com/raben-romania-expands-logistics-network/": {
+      "digest_id": "2026-12-15:pm",
+      "message_id": 1937,
+      "sent_at": "2026-12-15T12:58:04+00:00",
+      "title": "Raben Румыния расширяет логистическую сеть",
+      "slug": "raben-rumyniya-rasshiryaet-logisticheskuyu-set-16d302b0"
+    },
+    "https://sdelanounas.ru/blogs/180115/": {
+      "digest_id": "2026-12-15:pm",
+      "message_id": 1937,
+      "sent_at": "2026-12-15T12:58:04+00:00",
+      "title": "23 мобильных робота ДиКом DMR100 отправляются в Абу-Даби",
+      "slug": "23-mobilnyh-robota-dikom-dmr100-otpravlyayutsya-v-abu-dabi-cf0c974e"
     }
   },
   "digests": {
-    "2026-11-21:pm": {
-      "message_id": 1817,
-      "sent_at": "2026-11-21T14:50:29+00:00",
-      "slot": "pm",
-      "items": [
-        "https://truckmix.ru/news/pyatii-forym-naddips-vpervie-obedinit-predstavitelei-rinka-spectehniki-v-oflain--i-onlain--formatah",
-        "https://www.krone-trailer.com/en/news/detail-1/fly-by-nite-expands-specialist-transport-fleet-with-26-krone-trailers/",
-        "https://comautotrans.moscow/tpost/5sflijim51-s-dnyom-rabotnika-transporta"
-      ],
-      "visual": "visual"
-    },
     "2026-11-23:pm": {
       "message_id": 1822,
       "sent_at": "2026-11-23T12:13:15+00:00",
@@ -5105,6 +5115,17 @@
         "https://sdelanounas.ru/blogs/180072/",
         "https://www.globaltrailermag.com/powering-deployment/",
         "https://sdelanounas.ru/blogs/180119/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-15:pm": {
+      "message_id": 1937,
+      "sent_at": "2026-12-15T12:58:04+00:00",
+      "slot": "pm",
+      "items": [
+        "https://www.globaltrailermag.com/dsv-and-cathay-cargo-sign-landmark-saf-agreement/",
+        "https://www.globaltrailermag.com/raben-romania-expands-logistics-network/",
+        "https://sdelanounas.ru/blogs/180115/"
       ],
       "visual": "visual"
     }
