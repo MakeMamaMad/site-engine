@@ -3808,6 +3808,27 @@
       "sent_at": "2026-12-12T08:25:05+00:00",
       "title": "Европейские испытания грузовиков с нулевым уровнем выбросов завершились",
       "slug": "evropeyskie-ispytaniya-gruzovikov-s-nulevym-urovnem-vybrosov-zavershilis-d53585ed"
+    },
+    "https://sdelanounas.ru/blogs/180114/": {
+      "digest_id": "2026-12-15:am",
+      "post_id": 372,
+      "sent_at": "2026-12-15T02:33:17+00:00",
+      "title": "Тяжелая платформа ДиКом DMP 15000 отправилась к заказчику",
+      "slug": "tyazhelaya-platforma-dikom-dmp-15000-otpravilas-k-zakazchiku-76b28a1c"
+    },
+    "https://sdelanounas.ru/blogs/180119/": {
+      "digest_id": "2026-12-15:am",
+      "post_id": 372,
+      "sent_at": "2026-12-15T02:33:17+00:00",
+      "title": "На «КАМАЗе» открыли участок роботизированной сварки деталей шасси",
+      "slug": "na-kamaze-otkryli-uchastok-robotizirovannoy-svarki-detaley-shassi-1932c0fb"
+    },
+    "https://www.globaltrailermag.com/powering-deployment/": {
+      "digest_id": "2026-12-15:am",
+      "post_id": 372,
+      "sent_at": "2026-12-15T02:33:17+00:00",
+      "title": "Расширение возможностей",
+      "slug": "rasshirenie-vozmozhnostey-b952968f"
     }
   },
   "digests": {
@@ -4949,6 +4970,17 @@
         "https://www.globaltrailermag.com/great-western-trailer-sells-seven-service-locations/",
         "https://www.globaltrailermag.com/ao-expands-fleet-with-20-don-bur-trailers/",
         "https://www.globaltrailermag.com/ceva-logistics-accelerates-global-fleet-decarbonisation/"
+      ]
+    },
+    "2026-12-15:am": {
+      "post_id": 372,
+      "sent_at": "2026-12-15T02:33:17+00:00",
+      "slot": "am",
+      "visual": "link_preview",
+      "items": [
+        "https://sdelanounas.ru/blogs/180114/",
+        "https://sdelanounas.ru/blogs/180119/",
+        "https://www.globaltrailermag.com/powering-deployment/"
       ]
     }
   }
