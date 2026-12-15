@@ -4736,20 +4736,30 @@
       "sent_at": "2026-12-12T18:07:03+00:00",
       "title": "CEVA Logistics ускоряет декарбонизацию мирового флота",
       "slug": "ceva-logistics-uskoryaet-dekarbonizatsiyu-mirovogo-flota-4303bcc0"
+    },
+    "https://sdelanounas.ru/blogs/180072/": {
+      "digest_id": "2026-12-15:am",
+      "message_id": 1934,
+      "sent_at": "2026-12-15T06:58:51+00:00",
+      "title": "«Уральская Сталь»: технологии и возможности производства стали для судостроения",
+      "slug": "uralskaya-stal-tehnologii-i-vozmozhnosti-proizvodstva-stali-dlya-sudostr-b0f57453"
+    },
+    "https://www.globaltrailermag.com/powering-deployment/": {
+      "digest_id": "2026-12-15:am",
+      "message_id": 1934,
+      "sent_at": "2026-12-15T06:58:51+00:00",
+      "title": "Расширение возможностей",
+      "slug": "rasshirenie-vozmozhnostey-b952968f"
+    },
+    "https://sdelanounas.ru/blogs/180119/": {
+      "digest_id": "2026-12-15:am",
+      "message_id": 1934,
+      "sent_at": "2026-12-15T06:58:51+00:00",
+      "title": "На «КАМАЗе» открыли участок роботизированной сварки деталей шасси",
+      "slug": "na-kamaze-otkryli-uchastok-robotizirovannoy-svarki-detaley-shassi-1932c0fb"
     }
   },
   "digests": {
-    "2026-11-21:am": {
-      "message_id": 1816,
-      "sent_at": "2026-11-21T10:55:33+00:00",
-      "slot": "am",
-      "items": [
-        "https://truckmix.ru/news/pyatii-forym-naddips-vpervie-obedinit-predstavitelei-rinka-spectehniki-v-oflain--i-onlain--formatah",
-        "https://www.krone-trailer.com/en/news/detail-1/fly-by-nite-expands-specialist-transport-fleet-with-26-krone-trailers/",
-        "https://comautotrans.moscow/tpost/5sflijim51-s-dnyom-rabotnika-transporta"
-      ],
-      "visual": "visual"
-    },
     "2026-11-21:pm": {
       "message_id": 1817,
       "sent_at": "2026-11-21T14:50:29+00:00",
@@ -5066,6 +5076,17 @@
         "https://www.globaltrailermag.com/ao-expands-fleet-with-20-don-bur-trailers/",
         "https://www.globaltrailermag.com/ceva-logistics-accelerates-global-fleet-decarbonisation/",
         "https://www.globaltrailermag.com/us-proposes-tougher-freight-broker-transparency-rules/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-15:am": {
+      "message_id": 1934,
+      "sent_at": "2026-12-15T06:58:51+00:00",
+      "slot": "am",
+      "items": [
+        "https://sdelanounas.ru/blogs/180072/",
+        "https://www.globaltrailermag.com/powering-deployment/",
+        "https://sdelanounas.ru/blogs/180119/"
       ],
       "visual": "visual"
     }
