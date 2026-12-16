@@ -3919,6 +3919,27 @@
       "sent_at": "2026-12-16T02:35:43+00:00",
       "title": "«Уральская Сталь»: технологии и возможности производства стали для судостроения",
       "slug": "uralskaya-stal-tehnologii-i-vozmozhnosti-proizvodstva-stali-dlya-sudostr-b0f57453"
+    },
+    "https://www.globaltrailermag.com/dachser-and-hpt-secure-danish-logistics-deal/": {
+      "digest_id": "2026-12-16:pm",
+      "post_id": 381,
+      "sent_at": "2026-12-16T17:02:31+00:00",
+      "title": "DACHSER и HPT заключили договор о логистике в Дании",
+      "slug": "dachser-i-hpt-zaklyuchili-dogovor-o-logistike-v-danii-572c5730"
+    },
+    "https://www.globaltrailermag.com/girteka-marks-30-years-with-8000-semi-trailers/": {
+      "digest_id": "2026-12-16:pm",
+      "post_id": 381,
+      "sent_at": "2026-12-16T17:02:31+00:00",
+      "title": "Girteka отмечает 30 лет с 8000 полуприцепов",
+      "slug": "girteka-otmechaet-30-let-s-8000-polupritsepov-d022c362"
+    },
+    "https://comautotrans.moscow/tpost/isulav92s1-comautotrans-proidet-2326-avgusta-2027-g": {
+      "digest_id": "2026-12-16:pm",
+      "post_id": 381,
+      "sent_at": "2026-12-16T17:02:31+00:00",
+      "title": "ComAutoTrans пройдет 23–26 августа 2027 года",
+      "slug": "comautotrans-proydet-2326-avgusta-2027-goda-4dd754d6"
     }
   },
   "digests": {
@@ -5093,6 +5114,17 @@
         "https://www.globaltrailermag.com/logistics-companies-target-kazakhstan-freight-corridors/",
         "https://www.globaltrailermag.com/raben-romania-expands-logistics-network/",
         "https://sdelanounas.ru/blogs/180072/"
+      ]
+    },
+    "2026-12-16:pm": {
+      "post_id": 381,
+      "sent_at": "2026-12-16T17:02:31+00:00",
+      "slot": "pm",
+      "visual": "link_preview",
+      "items": [
+        "https://www.globaltrailermag.com/dachser-and-hpt-secure-danish-logistics-deal/",
+        "https://www.globaltrailermag.com/girteka-marks-30-years-with-8000-semi-trailers/",
+        "https://comautotrans.moscow/tpost/isulav92s1-comautotrans-proidet-2326-avgusta-2027-g"
       ]
     }
   }
