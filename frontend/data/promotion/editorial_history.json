@@ -1217,6 +1217,19 @@
       "status": "email_sent",
       "sent_at": "2026-12-15T06:54:33+00:00",
       "gmail_message_id": "1a2787b40a8f8ad5"
+    },
+    {
+      "target_id": "tahograf-center",
+      "target_name": "Ассоциация «Тахографический центр»",
+      "slug": "platon-2026",
+      "title": "«Платон» в 2026 году: тариф 5,19 ₽/км, кто платит и какие штрафы",
+      "site_url": "https://spec-avtoportal.ru/knowledge/platon-2026/?utm_source=tahograf-center&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=platon-2026",
+      "contact": "info@tahograf.online",
+      "item_key": "knowledge:platon-2026",
+      "created_at": "2026-12-16T04:29:23+00:00",
+      "status": "email_sent",
+      "sent_at": "2026-12-16T04:29:24+00:00",
+      "gmail_message_id": "1a27d1cbab846218"
     }
   ]
 }
