@@ -4794,6 +4794,36 @@
         }
       },
       "updated_at": "2026-12-16T03:14:17.050167+00:00"
+    },
+    "d022c3622696": {
+      "title": "Girteka отмечает 30 лет с более чем 8000 полуприцепов",
+      "created_at": "2026-12-16T07:31:46.798753+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "8SA5JKcXhsk",
+          "url": "https://www.youtube.com/shorts/8SA5JKcXhsk",
+          "updated_at": "2026-12-16T07:31:46.798771+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b223e64ef40f5d3065d1b93",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-16T07:33:35.787745+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "submitted",
+          "provider": "buffer",
+          "post_id": "6b223ed1c448eb7dde96189b",
+          "buffer_status": "sending",
+          "updated_at": "2026-12-16T07:35:51.070725+00:00"
+        }
+      },
+      "updated_at": "2026-12-16T07:35:51.070722+00:00"
     }
   }
 }

@@ -155,7 +155,8 @@
     "guide:registraciya-polupricepa",
     "1932c0fb2025",
     "testdrive:queue#3",
-    "a27ca0996737"
+    "a27ca0996737",
+    "d022c3622696"
   ],
   "renders": [
     {
@@ -1234,6 +1235,13 @@
       "slug": "schmitz-cargobull-rasshiryaet-programmu-remonta-pritsepov-a27ca099",
       "title": "Schmitz Cargobull расширяет программу реконструкции прицепов",
       "created_at": "2026-12-16T03:14:17.053704+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "d022c3622696",
+      "slug": "girteka-otmechaet-30-let-s-8000-polupritsepov-d022c362",
+      "title": "Girteka отмечает 30 лет с более чем 8000 полуприцепов",
+      "created_at": "2026-12-16T07:35:51.077398+00:00",
       "format": "social-v2"
     }
   ]
