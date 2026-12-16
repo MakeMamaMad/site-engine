@@ -3874,6 +3874,27 @@
       "sent_at": "2026-12-15T13:00:02+00:00",
       "title": "DSV и Cathay Cargo подписали знаковое соглашение SAF",
       "slug": "dsv-i-cathay-cargo-podpisali-znakovoe-soglashenie-saf-c74b9f6e"
+    },
+    "https://www.globaltrailermag.com/logistics-companies-target-kazakhstan-freight-corridors/": {
+      "digest_id": "2026-12-16:am",
+      "post_id": 377,
+      "sent_at": "2026-12-16T02:35:43+00:00",
+      "title": "Логистические компании нацелены на казахстанские грузовые коридоры",
+      "slug": "logisticheskie-kompanii-natseleny-na-kazahstanskie-gruzovye-koridory-203af904"
+    },
+    "https://www.globaltrailermag.com/raben-romania-expands-logistics-network/": {
+      "digest_id": "2026-12-16:am",
+      "post_id": 377,
+      "sent_at": "2026-12-16T02:35:43+00:00",
+      "title": "Raben Румыния расширяет логистическую сеть",
+      "slug": "raben-rumyniya-rasshiryaet-logisticheskuyu-set-16d302b0"
+    },
+    "https://sdelanounas.ru/blogs/180072/": {
+      "digest_id": "2026-12-16:am",
+      "post_id": 377,
+      "sent_at": "2026-12-16T02:35:43+00:00",
+      "title": "«Уральская Сталь»: технологии и возможности производства стали для судостроения",
+      "slug": "uralskaya-stal-tehnologii-i-vozmozhnosti-proizvodstva-stali-dlya-sudostr-b0f57453"
     }
   },
   "digests": {
@@ -5037,6 +5058,17 @@
         "https://www.globaltrailermag.com/dhl-supply-chain-appoints-asia-pacific-coo/",
         "https://sdelanounas.ru/blogs/180115/",
         "https://www.globaltrailermag.com/dsv-and-cathay-cargo-sign-landmark-saf-agreement/"
+      ]
+    },
+    "2026-12-16:am": {
+      "post_id": 377,
+      "sent_at": "2026-12-16T02:35:43+00:00",
+      "slot": "am",
+      "visual": "link_preview",
+      "items": [
+        "https://www.globaltrailermag.com/logistics-companies-target-kazakhstan-freight-corridors/",
+        "https://www.globaltrailermag.com/raben-romania-expands-logistics-network/",
+        "https://sdelanounas.ru/blogs/180072/"
       ]
     }
   }
