@@ -2867,6 +2867,33 @@
       "slug": "kuehne-nagel-ukreplyaet-mezhdunarodnuyu-set-af4b43b2",
       "kind": "news",
       "visual": "visual"
+    },
+    "https://uralaz.ru/media/news/az-ural-zavershaet-tretiy-etap-proekta-tsifrovoe-proizvodstvo-ural/": {
+      "message_id": 1945,
+      "sent_at": "2026-12-16T05:52:50+00:00",
+      "site_url": "https://spec-avtoportal.ru/news/az-ural-zavershaet-tretiy-etap-proekta-tsifrovoe-proizvodstvo-ural-57790fa8/?utm_source=telegram&utm_medium=social&utm_campaign=news&utm_content=az-ural-zavershaet-tretiy-etap-proekta-tsifrovoe-proizvodstvo-ural-57790fa8",
+      "title": "АЗ «УРАЛ» завершает третий этап проекта «Цифровое производство УРАЛ»",
+      "slug": "az-ural-zavershaet-tretiy-etap-proekta-tsifrovoe-proizvodstvo-ural-57790fa8",
+      "kind": "news",
+      "visual": "visual"
+    },
+    "https://www.globaltrailermag.com/dachser-and-hpt-secure-danish-logistics-deal/": {
+      "message_id": 1946,
+      "sent_at": "2026-12-16T05:52:51+00:00",
+      "site_url": "https://spec-avtoportal.ru/news/dachser-i-hpt-zaklyuchili-dogovor-o-logistike-v-danii-572c5730/?utm_source=telegram&utm_medium=social&utm_campaign=news&utm_content=dachser-i-hpt-zaklyuchili-dogovor-o-logistike-v-danii-572c5730",
+      "title": "DACHSER и HPT заключили договор о логистике в Дании",
+      "slug": "dachser-i-hpt-zaklyuchili-dogovor-o-logistike-v-danii-572c5730",
+      "kind": "news",
+      "visual": "visual"
+    },
+    "https://www.globaltrailermag.com/geodis-grows-french-logistics-network-with-deret-acquisition/": {
+      "message_id": 1947,
+      "sent_at": "2026-12-16T05:52:52+00:00",
+      "site_url": "https://spec-avtoportal.ru/news/geodis-rasshiryaet-frantsuzskuyu-logisticheskuyu-set-s-priobreteniem-der-e617759e/?utm_source=telegram&utm_medium=social&utm_campaign=news&utm_content=geodis-rasshiryaet-frantsuzskuyu-logisticheskuyu-set-s-priobreteniem-der-e617759e",
+      "title": "Geodis расширяет французскую логистическую сеть с приобретением Deret",
+      "slug": "geodis-rasshiryaet-frantsuzskuyu-logisticheskuyu-set-s-priobreteniem-der-e617759e",
+      "kind": "news",
+      "visual": "visual"
     }
   },
   "digested": {
