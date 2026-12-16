@@ -4824,6 +4824,36 @@
         }
       },
       "updated_at": "2026-12-16T07:35:51.070722+00:00"
+    },
+    "testdrive:why#3": {
+      "title": "Зачем брать полуприцеп на тест-драйв",
+      "created_at": "2026-12-16T22:46:33.160038+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "l0RSQ4-BiUc",
+          "url": "https://www.youtube.com/shorts/l0RSQ4-BiUc",
+          "updated_at": "2026-12-16T22:46:33.160057+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "submitted",
+          "provider": "buffer",
+          "post_id": "6b2314ca9cdc00899a5e1cee",
+          "buffer_status": "sending",
+          "updated_at": "2026-12-16T22:48:46.811851+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b23154f9cdc00899a5e4320",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-16T22:49:53.678909+00:00"
+        }
+      },
+      "updated_at": "2026-12-16T22:49:53.678906+00:00"
     }
   }
 }
