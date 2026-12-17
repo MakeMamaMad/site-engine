@@ -4854,6 +4854,36 @@
         }
       },
       "updated_at": "2026-12-16T22:49:53.678906+00:00"
+    },
+    "a4759ceaddf1": {
+      "title": "ПРОТОН Т800 МУЛЬТИКАТ получил «Гордость Отечества»",
+      "created_at": "2026-12-17T08:11:38.166642+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "Ig6FmCjNEfo",
+          "url": "https://www.youtube.com/shorts/Ig6FmCjNEfo",
+          "updated_at": "2026-12-17T08:11:38.166662+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b23993b7a2057807fd9b621",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-17T08:13:27.304723+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b2399a83e7e970c14277c1d",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-17T08:14:30.036456+00:00"
+        }
+      },
+      "updated_at": "2026-12-17T08:14:30.036453+00:00"
     }
   }
 }

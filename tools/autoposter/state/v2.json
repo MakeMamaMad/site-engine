@@ -157,7 +157,8 @@
     "testdrive:queue#3",
     "a27ca0996737",
     "d022c3622696",
-    "testdrive:why#3"
+    "testdrive:why#3",
+    "a4759ceaddf1"
   ],
   "renders": [
     {
@@ -1250,6 +1251,13 @@
       "slug": "",
       "title": "Зачем брать полуприцеп на тест-драйв",
       "created_at": "2026-12-16T22:49:53.683729+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "a4759ceaddf1",
+      "slug": "permskie-tehnologii-gordost-rossii-a4759cea",
+      "title": "ПРОТОН Т800 МУЛЬТИКАТ получил «Гордость Отечества»",
+      "created_at": "2026-12-17T08:14:30.041375+00:00",
       "format": "social-v2"
     }
   ]
