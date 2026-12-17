@@ -4994,20 +4994,30 @@
       "sent_at": "2026-12-17T09:47:47+00:00",
       "title": "В Самарской области 59 новых автобусов пополнили автопарк 56 образовательных учреждений",
       "slug": "v-samarskoy-oblasti-59-novyh-avtobusov-popolnili-avtopark-56-obrazovatel-516e8d35"
+    },
+    "https://www.globaltrailermag.com/dhl-supply-chain-reshuffles-asia-pacific-leadership/": {
+      "digest_id": "2026-12-17:pm",
+      "message_id": 1956,
+      "sent_at": "2026-12-17T13:41:19+00:00",
+      "title": "DHL Supply Chain перевернула лидерство в Азиатско-Тихоокеанском регионе",
+      "slug": "dhl-supply-chain-perevernula-liderstvo-v-aziatsko-tihookeanskom-regione-58ad8015"
+    },
+    "https://uralaz.ru/media/news/az-ural-zavershaet-tretiy-etap-proekta-tsifrovoe-proizvodstvo-ural/": {
+      "digest_id": "2026-12-17:pm",
+      "message_id": 1956,
+      "sent_at": "2026-12-17T13:41:19+00:00",
+      "title": "АЗ «УРАЛ» завершает третий этап проекта «Цифровое производство УРАЛ»",
+      "slug": "az-ural-zavershaet-tretiy-etap-proekta-tsifrovoe-proizvodstvo-ural-57790fa8"
+    },
+    "https://sdelanounas.ru/blogs/180199/": {
+      "digest_id": "2026-12-17:pm",
+      "message_id": 1956,
+      "sent_at": "2026-12-17T13:41:19+00:00",
+      "title": "В Омск поступили 24 новых автобуса особо большого класса из Беларуси",
+      "slug": "v-omsk-postupili-24-novyh-avtobusa-osobo-bolshogo-klassa-iz-belarusi-fda0de86"
     }
   },
   "digests": {
-    "2026-11-25:am": {
-      "message_id": 1834,
-      "sent_at": "2026-11-25T01:00:20+00:00",
-      "slot": "am",
-      "items": [
-        "https://www.globaltrailermag.com/nvo-transport-adds-10-trailers/",
-        "https://www.globaltrailermag.com/lightweight-trailer-targets-electric-truck-payloads/",
-        "https://www.globaltrailermag.com/us-trailer-backlog-grows-as-orders-rise/"
-      ],
-      "visual": "visual"
-    },
     "2026-11-25:pm": {
       "message_id": 1837,
       "sent_at": "2026-11-25T17:28:47+00:00",
@@ -5324,6 +5334,17 @@
         "https://www.globaltrailermag.com/schmitz-cargobull-expands-trailer-refurbishment-program/",
         "https://www.globaltrailermag.com/zero-emission-momentum/",
         "https://sdelanounas.ru/blogs/180196/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-17:pm": {
+      "message_id": 1956,
+      "sent_at": "2026-12-17T13:41:19+00:00",
+      "slot": "pm",
+      "items": [
+        "https://www.globaltrailermag.com/dhl-supply-chain-reshuffles-asia-pacific-leadership/",
+        "https://uralaz.ru/media/news/az-ural-zavershaet-tretiy-etap-proekta-tsifrovoe-proizvodstvo-ural/",
+        "https://sdelanounas.ru/blogs/180199/"
       ],
       "visual": "visual"
     }
