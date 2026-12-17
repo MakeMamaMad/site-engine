@@ -4033,6 +4033,27 @@
       "sent_at": "2026-12-17T09:45:29+00:00",
       "title": "Момент нулевого выброса",
       "slug": "moment-nulevogo-vybrosa-82ed7182"
+    },
+    "https://sdelanounas.ru/blogs/180147/": {
+      "digest_id": "2026-12-17:pm",
+      "post_id": 395,
+      "sent_at": "2026-12-17T13:41:56+00:00",
+      "title": "Пермские технологии — гордость России!",
+      "slug": "permskie-tehnologii-gordost-rossii-a4759cea"
+    },
+    "https://sdelanounas.ru/blogs/180199/": {
+      "digest_id": "2026-12-17:pm",
+      "post_id": 395,
+      "sent_at": "2026-12-17T13:41:56+00:00",
+      "title": "В Омск поступили 24 новых автобуса особо большого класса из Беларуси",
+      "slug": "v-omsk-postupili-24-novyh-avtobusa-osobo-bolshogo-klassa-iz-belarusi-fda0de86"
+    },
+    "https://sdelanounas.ru/blogs/180196/": {
+      "digest_id": "2026-12-17:pm",
+      "post_id": 395,
+      "sent_at": "2026-12-17T13:41:56+00:00",
+      "title": "В Самарской области 59 новых автобусов пополнили автопарк 56 образовательных учреждений",
+      "slug": "v-samarskoy-oblasti-59-novyh-avtobusov-popolnili-avtopark-56-obrazovatel-516e8d35"
     }
   },
   "digests": {
@@ -5229,6 +5250,17 @@
         "https://sdelanounas.ru/blogs/180165/",
         "https://uralaz.ru/media/news/az-ural-zavershaet-tretiy-etap-proekta-tsifrovoe-proizvodstvo-ural/",
         "https://www.globaltrailermag.com/zero-emission-momentum/"
+      ]
+    },
+    "2026-12-17:pm": {
+      "post_id": 395,
+      "sent_at": "2026-12-17T13:41:56+00:00",
+      "slot": "pm",
+      "visual": "link_preview",
+      "items": [
+        "https://sdelanounas.ru/blogs/180147/",
+        "https://sdelanounas.ru/blogs/180199/",
+        "https://sdelanounas.ru/blogs/180196/"
       ]
     }
   }
