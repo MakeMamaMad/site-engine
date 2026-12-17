@@ -4973,20 +4973,30 @@
       "sent_at": "2026-12-16T17:02:20+00:00",
       "title": "Пермские технологии — гордость России!",
       "slug": "permskie-tehnologii-gordost-rossii-a4759cea"
+    },
+    "https://www.globaltrailermag.com/schmitz-cargobull-expands-trailer-refurbishment-program/": {
+      "digest_id": "2026-12-17:am",
+      "message_id": 1955,
+      "sent_at": "2026-12-17T09:47:47+00:00",
+      "title": "Schmitz Cargobull расширяет программу ремонта прицепов",
+      "slug": "schmitz-cargobull-rasshiryaet-programmu-remonta-pritsepov-a27ca099"
+    },
+    "https://www.globaltrailermag.com/zero-emission-momentum/": {
+      "digest_id": "2026-12-17:am",
+      "message_id": 1955,
+      "sent_at": "2026-12-17T09:47:47+00:00",
+      "title": "Момент нулевого выброса",
+      "slug": "moment-nulevogo-vybrosa-82ed7182"
+    },
+    "https://sdelanounas.ru/blogs/180196/": {
+      "digest_id": "2026-12-17:am",
+      "message_id": 1955,
+      "sent_at": "2026-12-17T09:47:47+00:00",
+      "title": "В Самарской области 59 новых автобусов пополнили автопарк 56 образовательных учреждений",
+      "slug": "v-samarskoy-oblasti-59-novyh-avtobusov-popolnili-avtopark-56-obrazovatel-516e8d35"
     }
   },
   "digests": {
-    "2026-11-24:pm": {
-      "message_id": 1831,
-      "sent_at": "2026-11-24T18:01:33+00:00",
-      "slot": "pm",
-      "items": [
-        "https://sdelanounas.ru/blogs/179587/",
-        "https://truckmix.ru/news/delegaciya-soveta-federacii-rossii-i-gybernator-bryanskoi-oblasti-e-v-kovalchyk-posetili-bryanskie-predpriyatiya-gryppi-umg",
-        "https://truckmix.ru/news/sinotruk-obyavil-ob-obnovleniyah-na-avtomobilyah-howo-t5g-2026-goda-vipyska"
-      ],
-      "visual": "visual"
-    },
     "2026-11-25:am": {
       "message_id": 1834,
       "sent_at": "2026-11-25T01:00:20+00:00",
@@ -5303,6 +5313,17 @@
         "https://www.globaltrailermag.com/geodis-grows-french-logistics-network-with-deret-acquisition/",
         "https://www.globaltrailermag.com/kuehnenagel-bolsters-cross-border-network/",
         "https://sdelanounas.ru/blogs/180147/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-17:am": {
+      "message_id": 1955,
+      "sent_at": "2026-12-17T09:47:47+00:00",
+      "slot": "am",
+      "items": [
+        "https://www.globaltrailermag.com/schmitz-cargobull-expands-trailer-refurbishment-program/",
+        "https://www.globaltrailermag.com/zero-emission-momentum/",
+        "https://sdelanounas.ru/blogs/180196/"
       ],
       "visual": "visual"
     }
