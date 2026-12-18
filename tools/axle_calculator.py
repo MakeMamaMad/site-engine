@@ -166,6 +166,15 @@ def _page_js() -> str:
   const fmt = n => { const r = Math.round(n*100)/100; return (Object.is(r, -0) ? 0 : r).toLocaleString('ru-RU'); };
   const num = v => { const x = parseFloat(String(v).replace(',', '.')); return isFinite(x) ? x : NaN; };
   function band(d){ if (d < 1) return 'lt1'; if (d < 1.3) return '1-1.3'; if (d < 1.8) return '1.3-1.8'; if (d <= 2.5) return '1.8-2.5'; return null; }
+  // Funnel analytics only: tells the site counter whether the result is a real
+  // one. A verdict about overload is still a valid result.
+  function report(ok){ try { const F = window.SpecAvtoFunnel; if (F && typeof F.result === 'function') F.result('axle', ok === true); } catch (e) {} }
+  function resultOk(road, axles, missing, total, massLimit){
+    if (road < 0 || axles <= 0 || missing > 0 || !isFinite(massLimit) || !isFinite(total) || total < 0) return false;
+    let neg = false;
+    groupsEl.querySelectorAll('.calc-group').forEach(el => { const x = num(el.querySelector('[data-k=load]').value); if (!isFinite(x) || x < 0) neg = true; });
+    return !neg;
+  }
   function row(g){
     const el = document.createElement('div'); el.className = 'calc-group';
     el.innerHTML =
@@ -229,6 +238,7 @@ def _page_js() -> str:
       v.textContent = 'Тяжеловесное ТС: ' + [bad ? 'перегруз на ' + bad + ' ' + (bad === 1 ? 'группе осей' : 'группах осей') : '', massBad ? 'масса больше допустимой на ' + fmt(total - massLimit) + ' т' : ''].filter(Boolean).join('; ') + '. Нужна перегрузка или специальное разрешение.';
     } else if (!isFinite(massLimit)) { v.className = 'calc-verdict'; v.textContent = 'Для такого количества осей допустимая масса в таблице не указана — проверьте тип ТС.'; }
     else { v.className = 'calc-verdict ok'; v.textContent = 'В пределах допустимых нагрузок и массы для выбранной дороги.'; }
+    report(resultOk(road, axles, missing, total, massLimit));
   }
   document.querySelectorAll('[data-preset]').forEach(b => b.addEventListener('click', () => load(D.presets.find(p => p.id === b.dataset.preset))));
   $('#calc-add').addEventListener('click', () => { row({type:'single', tyres:'single'}); calc(); });
@@ -265,7 +275,7 @@ EMBED_PATH = "/embed/nagruzka-na-os/"
 
 
 def _calc_card_html(presets_html: str) -> str:
-    return f"""        <section class="calc-card" id="calculator">
+    return f"""        <section class="calc-card" id="calculator" data-specavto-calc="axle">
           <p class="section-kicker">Расчёт</p>
           <h2>Ваш автомобиль или автопоезд</h2>
           <div class="calc-row">

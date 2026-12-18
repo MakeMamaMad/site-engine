@@ -238,6 +238,21 @@ def _page_js() -> str:
     return '<tr><td>' + name + '</td><td><b>' + fmt(fact) + ' т</b></td><td>' + (isFinite(limit) ? fmt(limit) + ' т' : '—') + '</td><td class="' + (bad ? 'calc-bad' : 'calc-ok') + '">' +
       (!isFinite(limit) ? '' : bad ? 'перегруз ' + fmt(-diff) + ' т (' + fmt(-diff / limit * 100) + '%)' : 'запас ' + fmt(diff) + ' т') + '</td></tr>';
   }
+  // Funnel analytics only: tells the site counter whether the result is a real
+  // one. An overload verdict on correct data is still a valid result.
+  function report(ok){ try { const F = window.SpecAvtoFunnel; if (F && typeof F.result === 'function') F.result('load_distribution', ok === true); } catch (e) {} }
+  function resultOk(cfg, truck, road, outside, mass, l, lim){
+    const t = cfg.tractor, s = cfg.trailer, pos = x => isFinite(x) && x > 0, nonneg = x => isFinite(x) && x >= 0;
+    if (road < 0 || outside) return false;
+    if (!pos(t.wheelbase) || !nonneg(t.front0) || !nonneg(t.rear0)) return false;
+    if (t.rear !== 'single' && !pos(t.rearSpacing)) return false;
+    if (truck) { if (!pos(t.truckBody) || !nonneg(t.bodyFromFront)) return false; }
+    else if (!pos(s.kingpinToBogie) || !pos(s.body) || !nonneg(t.fifth) || !nonneg(s.kingpinFromFront) || !nonneg(s.kingpin0) || !nonneg(s.bogie0) ||
+             (s.group !== 'single' && !pos(s.spacing))) return false;
+    if (cfg.cargo.some(c => !nonneg(c.mass) || !nonneg(c.start) || !nonneg(c.length))) return false;
+    if (!pos(mass) || !l || ![l.front, l.rear, l.bogie, l.total].every(isFinite) || !(l.total > 0)) return false;
+    return !!lim && !isNaN(lim.front) && !isNaN(lim.rear) && !isNaN(lim.bogie);
+  }
   function calc(){
     $('#f-rearSpacing').closest('label').style.display = $('#t-rear').value === 'single' ? 'none' : '';
     $('#f-count').closest('label').style.display = $('#s-group').value === 'multi' ? '' : 'none';
@@ -253,7 +268,7 @@ def _page_js() -> str:
       ? [cfg.tractor.wheelbase, cfg.tractor.front0, cfg.tractor.rear0, cfg.tractor.bodyFromFront, cfg.tractor.truckBody]
       : [cfg.tractor.wheelbase, cfg.tractor.fifth, cfg.tractor.front0, cfg.tractor.rear0, cfg.trailer.kingpinToBogie, cfg.trailer.kingpinFromFront, cfg.trailer.body, cfg.trailer.kingpin0, cfg.trailer.bogie0];
     const cargoOk = cfg.cargo.length && cfg.cargo.every(c => isFinite(c.mass) && isFinite(c.start) && isFinite(c.length));
-    if (vals.some(v => !isFinite(v)) || !cargoOk) { out.innerHTML = ''; range.textContent = ''; verdict.className = 'calc-verdict'; verdict.textContent = 'Заполните все поля.'; return; }
+    if (vals.some(v => !isFinite(v)) || !cargoOk) { out.innerHTML = ''; range.textContent = ''; verdict.className = 'calc-verdict'; verdict.textContent = 'Заполните все поля.'; report(false); return; }
     const bodyLen = truck ? cfg.tractor.truckBody : cfg.trailer.body;
     const outside = cfg.cargo.some(c => c.start < 0 || c.start + c.length > bodyLen + 1e-9);
     const {mass, centre} = cargoCentre(cfg.cargo);
@@ -272,6 +287,7 @@ def _page_js() -> str:
     if (outside) { verdict.className = 'calc-verdict bad'; verdict.textContent = 'Груз выходит за пределы кузова — проверьте начало и длину.'; }
     else if (over || massBad) { verdict.className = 'calc-verdict bad'; verdict.textContent = [over ? 'Перегружено групп осей: ' + over : '', massBad ? 'масса больше допустимой на ' + fmt(l.total - mLim) + ' т' : ''].filter(Boolean).join('; ') + '. Переставьте груз или уменьшите его массу, иначе нужно спецразрешение.'; }
     else { verdict.className = 'calc-verdict ok'; verdict.textContent = 'Все оси и общая масса в пределах нормы для выбранной дороги.'; }
+    report(resultOk(cfg, truck, road, outside, mass, l, lim));
     const r = safeRange(cfg, D.limits, road, mass);
     if (r.from === null) range.innerHTML = '<b>Такую массу груза не разместить без перегруза ни в одном положении</b> — для выбранной дороги её нужно уменьшить. Наименьший перегруз — если центр груза в ' + fmt(r.best) + ' м от передней стенки.';
     else range.innerHTML = 'Чтобы ни одна ось не была перегружена, центр груза массой ' + fmt(mass) + ' т должен быть <b>от ' + fmt(r.from) + ' до ' + fmt(r.to) + ' м</b> от передней стенки. Лучше всего — около <b>' + fmt(r.best) + ' м</b>' + (massBad ? ', но общая масса всё равно больше допустимой.' : '.');
@@ -431,7 +447,7 @@ def render_distribution_calculator_page(base_url: str, telegram_cta: str) -> str
 
     <section class="container regulation-layout">
       <article class="regulation-main">
-        <section class="calc-card" id="dist-form">
+        <section class="calc-card" id="dist-form" data-specavto-calc="load_distribution">
           <p class="section-kicker">Расчёт</p>
           <h2>Ваш автопоезд</h2>
           <div class="calc-row">
