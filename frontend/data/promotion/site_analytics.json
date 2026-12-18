@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T21:24:29+00:00",
+  "updated_at": "2026-12-18T21:14:56+00:00",
   "counter_id": "106240080",
   "metrika": {
     "status": "ok",
     "period_days": 7,
-    "visits": 60,
-    "users": 53,
+    "visits": 58,
+    "users": 52,
     "sources": [
       {
         "id": "direct",
         "name": "Прямые заходы",
         "visits": 28,
         "users": 28,
-        "bounce_rate": 85.7,
-        "page_depth": 1.0
+        "bounce_rate": 82.1,
+        "page_depth": 1.04
       },
       {
         "id": "organic",
         "name": "Переходы из поисковых систем",
-        "visits": 26,
+        "visits": 25,
         "users": 21,
-        "bounce_rate": 15.4,
+        "bounce_rate": 12.0,
         "page_depth": 1.04
       },
       {
@@ -39,22 +39,57 @@
         "users": 1,
         "bounce_rate": 0.0,
         "page_depth": 1.0
-      },
-      {
-        "id": "referral",
-        "name": "Переходы по ссылкам на сайтах",
-        "visits": 1,
-        "users": 1,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0
       }
     ]
   },
   "webmaster": {
-    "status": "error",
+    "status": "ok",
     "host": "https://spec-avtoportal.ru",
-    "step": "user",
-    "detail": "Вебмастер (user): RemoteDisconnected",
+    "index": {
+      "searchable_pages": 61,
+      "excluded_pages": 146,
+      "sqi": 0,
+      "problems": {
+        "fatal": 0,
+        "critical": 0,
+        "possible": 2,
+        "recommendation": 3
+      }
+    },
+    "search": {
+      "date_from": "2026-12-10",
+      "date_to": "2026-12-16",
+      "shows": 291,
+      "clicks": 15,
+      "top_queries": []
+    },
+    "diagnostics": [
+      {
+        "code": "DOCUMENTS_MISSING_DESCRIPTION",
+        "severity": "POSSIBLE_PROBLEM",
+        "since": "2026-09-30T07:41:45.354+03:00"
+      },
+      {
+        "code": "DUPLICATE_PAGES",
+        "severity": "POSSIBLE_PROBLEM",
+        "since": "2026-09-30T07:41:45.354+03:00"
+      },
+      {
+        "code": "BIG_FAVICON_ABSENT",
+        "severity": "RECOMMENDATION",
+        "since": "2026-10-08T20:26:38.883+03:00"
+      },
+      {
+        "code": "NOT_IN_SPRAV",
+        "severity": "RECOMMENDATION",
+        "since": "2026-09-30T07:41:45.354+03:00"
+      },
+      {
+        "code": "NO_REGIONS",
+        "severity": "RECOMMENDATION",
+        "since": "2026-09-30T07:41:45.354+03:00"
+      }
+    ],
     "token_secret": "YANDEX_WEBMASTER_OAUTH_TOKEN"
   }
 }
