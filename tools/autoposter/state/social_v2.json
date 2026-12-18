@@ -4884,6 +4884,36 @@
         }
       },
       "updated_at": "2026-12-17T08:14:30.036453+00:00"
+    },
+    "53ac55ef617a": {
+      "title": "20 КАМАЗ-54901 переданы «Миларин» в лизинг",
+      "created_at": "2026-12-18T08:11:16.780674+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "t7wDHiL2qxM",
+          "url": "https://www.youtube.com/shorts/t7wDHiL2qxM",
+          "updated_at": "2026-12-18T08:11:16.780695+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b24eaa653ff05cb29101ec3",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-18T08:13:05.546673+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b24eb1287fe2d6a4478bde0",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-18T08:14:08.202149+00:00"
+        }
+      },
+      "updated_at": "2026-12-18T08:14:08.202145+00:00"
     }
   }
 }

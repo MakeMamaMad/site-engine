@@ -158,7 +158,8 @@
     "a27ca0996737",
     "d022c3622696",
     "testdrive:why#3",
-    "a4759ceaddf1"
+    "a4759ceaddf1",
+    "53ac55ef617a"
   ],
   "renders": [
     {
@@ -1258,6 +1259,13 @@
       "slug": "permskie-tehnologii-gordost-rossii-a4759cea",
       "title": "ПРОТОН Т800 МУЛЬТИКАТ получил «Гордость Отечества»",
       "created_at": "2026-12-17T08:14:30.041375+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "53ac55ef617a",
+      "slug": "partiya-iz-20-avtomobiley-kamaz-54901-postavlena-v-lizing-kompanii-milar-53ac55ef",
+      "title": "20 КАМАЗ-54901 переданы «Миларин» в лизинг",
+      "created_at": "2026-12-18T08:14:08.206843+00:00",
       "format": "social-v2"
     }
   ]
