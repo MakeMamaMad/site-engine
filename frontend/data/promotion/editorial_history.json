@@ -1255,6 +1255,19 @@
       "status": "email_sent",
       "sent_at": "2026-12-17T12:54:19+00:00",
       "gmail_message_id": "1a28411576e7ed0c"
+    },
+    {
+      "target_id": "tks-ru",
+      "target_name": "TKS.ru — ВЭД и транспорт",
+      "slug": "tehnicheskoe-obsluzhivanie-polupricepa",
+      "title": "Техническое обслуживание полуприцепа: рабочий чек-лист",
+      "site_url": "https://spec-avtoportal.ru/knowledge/tehnicheskoe-obsluzhivanie-polupricepa/?utm_source=tks-ru&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=tehnicheskoe-obsluzhivanie-polupricepa",
+      "contact": "editor@tks.ru",
+      "item_key": "knowledge:tehnicheskoe-obsluzhivanie-polupricepa",
+      "created_at": "2026-12-18T13:10:47+00:00",
+      "status": "email_sent",
+      "sent_at": "2026-12-18T13:10:48+00:00",
+      "gmail_message_id": "1a28946cb3669abd"
     }
   ]
 }
