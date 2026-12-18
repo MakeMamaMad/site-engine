@@ -74,6 +74,17 @@ def _page_js() -> str:
   const fmt = (n, d) => (Math.round(n * Math.pow(10, d || 0)) / Math.pow(10, d || 0)).toLocaleString('ru-RU');
   const ids = ['km','loadedKm','emptyL','fullL','payload','cargo','winterPct','price','tank'];
   function plural(n, a, b, c){ const m = n % 10, h = n % 100; return m === 1 && h !== 11 ? a : (m >= 2 && m <= 4 && (h < 12 || h > 14)) ? b : c; }
+  // Funnel analytics only: a result counts as real when the raw fields are
+  // strict numbers (parseFloat would accept "12abc"), not what calc() shows.
+  function report(ok){ try { const F = window.SpecAvtoFunnel; if (F && typeof F.result === 'function') F.result('fuel', ok === true); } catch (e) {} }
+  const strict = v => { const s = String(v == null ? '' : v).trim().replace(',', '.'); if (!/^\+?(\d+(\.\d*)?|\.\d+)$/.test(s)) return NaN; const x = Number(s); return isFinite(x) ? x : NaN; };
+  const REQUIRED = ['km','emptyL','fullL','price'], OPTIONAL = ['loadedKm','payload','cargo','winterPct','tank'];
+  function resultOk(r){
+    const raw = k => String($('#f-'+k).value == null ? '' : $('#f-'+k).value).trim();
+    if (REQUIRED.some(k => !(strict(raw(k)) > 0))) return false;
+    if (OPTIONAL.some(k => raw(k) !== '' && !(strict(raw(k)) >= 0))) return false;
+    return !!r && isFinite(r.litres) && r.litres > 0 && isFinite(r.cost);
+  }
   function calc(){
     const o = {}; ids.forEach(k => o[k] = num($('#f-'+k).value));
     const r = fuelTrip(o);
@@ -91,6 +102,7 @@ def _page_js() -> str:
       (o.tank > 0 ? ' С полным баком в начале: ' + (r.stops === 0 ? 'без заправок в пути.' : r.stops + ' ' + plural(r.stops, 'заправка', 'заправки', 'заправок') + ' в пути.') : '');
     $('#f-warn').textContent = (o.loadedKm > o.km) ? 'Пробег с грузом больше общего — считаю весь путь с грузом.' :
       (o.payload > 0 && o.cargo > o.payload) ? 'Груз больше полной загрузки — проверьте массу и нагрузки на оси.' : '';
+    report(resultOk(r));
   }
   document.querySelectorAll('#fuel-form input').forEach(el => { el.addEventListener('input', calc); el.addEventListener('change', calc); });
   calc();
@@ -188,7 +200,7 @@ def render_fuel_calculator_page(base_url: str, telegram_cta: str) -> str:
 
     <section class="container regulation-layout">
       <article class="regulation-main">
-        <section class="calc-card" id="fuel-form">
+        <section class="calc-card" id="fuel-form" data-specavto-calc="fuel">
           <p class="section-kicker">Расчёт</p>
           <h2>Рейс и машина</h2>
           <p class="dist-sub">Рейс</p>

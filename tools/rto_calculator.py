@@ -166,12 +166,15 @@ def _page_js() -> str:
     const km = num($('#rto-km').value), v = num($('#rto-speed').value);
     return (isFinite(km) && isFinite(v) && v > 0) ? km / v * 60 : NaN;
   }
+  // Funnel analytics only: tells the site counter whether the plan is real.
+  function report(ok){ try { const F = window.SpecAvtoFunnel; if (F && typeof F.result === 'function') F.result('rto', ok === true); } catch (e) {} }
   function calc(){
     const drive = driveMinutes();
     const start = new Date($('#rto-start').value).getTime();
     const out = $('#rto-plan'), v = $('#rto-verdict');
-    if (!isFinite(drive) || drive <= 0 || !isFinite(start)) { out.innerHTML = ''; v.className = 'calc-verdict warn'; v.textContent = 'Укажите время за рулём (или расстояние и среднюю скорость) и время выезда.'; ['#sum-arr','#sum-total','#sum-days'].forEach(s => $(s).textContent = '—'); return; }
+    if (!isFinite(drive) || drive <= 0 || !isFinite(start)) { out.innerHTML = ''; v.className = 'calc-verdict warn'; v.textContent = 'Укажите время за рулём (или расстояние и среднюю скорость) и время выезда.'; ['#sum-arr','#sum-total','#sum-days'].forEach(s => $(s).textContent = '—'); report(false); return; }
     const p = planTrip({driveMin: drive, startMs: start, extDays: $('#rto-ext').checked ? 2 : 0, reducedRest: $('#rto-reduced').checked}, L);
+    report(!!p && isFinite(drive) && drive > 0 && isFinite(start) && isFinite(p.arrival) && p.arrival > start && p.days > 0);
     $('#sum-arr').textContent = dt(p.arrival);
     $('#sum-total').textContent = hm(p.totalMin);
     $('#sum-days').textContent = p.days;
@@ -288,7 +291,7 @@ def render_rto_calculator_page(base_url: str, telegram_cta: str) -> str:
 
     <section class="container regulation-layout">
       <article class="regulation-main">
-        <section class="calc-card" id="calculator">
+        <section class="calc-card" id="calculator" data-specavto-calc="rto">
           <p class="section-kicker">Расчёт</p>
           <h2>Ваш рейс</h2>
           <form id="rto-form" onsubmit="return false">
