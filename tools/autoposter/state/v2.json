@@ -159,7 +159,8 @@
     "d022c3622696",
     "testdrive:why#3",
     "a4759ceaddf1",
-    "53ac55ef617a"
+    "53ac55ef617a",
+    "b628f875be97"
   ],
   "renders": [
     {
@@ -1266,6 +1267,13 @@
       "slug": "partiya-iz-20-avtomobiley-kamaz-54901-postavlena-v-lizing-kompanii-milar-53ac55ef",
       "title": "20 КАМАЗ-54901 переданы «Миларин» в лизинг",
       "created_at": "2026-12-18T08:14:08.206843+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "b628f875be97",
+      "slug": "mini-obzor-atz-15-5-na-shassi-kamaz-65658-b628f875",
+      "title": "АТЗ-15,5 на КАМАЗ-65658: главное за полминуты",
+      "created_at": "2026-12-18T16:15:40.292050+00:00",
       "format": "social-v2"
     }
   ]
