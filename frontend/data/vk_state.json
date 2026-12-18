@@ -4110,6 +4110,27 @@
       "sent_at": "2026-12-17T13:41:56+00:00",
       "title": "В Самарской области 59 новых автобусов пополнили автопарк 56 образовательных учреждений",
       "slug": "v-samarskoy-oblasti-59-novyh-avtobusov-popolnili-avtopark-56-obrazovatel-516e8d35"
+    },
+    "https://www.globaltrailermag.com/kuehnenagel-to-acquire-danish-logistics-group-freja/": {
+      "digest_id": "2026-12-18:am",
+      "post_id": 404,
+      "sent_at": "2026-12-18T09:14:08+00:00",
+      "title": "Kuehne+Nagel to acquire Danish logistics group FREJA",
+      "slug": "kuehne-nagel-to-acquire-danish-logistics-group-freja-c3a3acf9"
+    },
+    "https://sdelanounas.ru/blogs/180200/": {
+      "digest_id": "2026-12-18:am",
+      "post_id": 404,
+      "sent_at": "2026-12-18T09:14:08+00:00",
+      "title": "В Пензу поступил 41 новый автобус большого класса",
+      "slug": "v-penzu-postupil-41-novyy-avtobus-bolshogo-klassa-94ba4eab"
+    },
+    "https://sdelanounas.ru/blogs/180197/": {
+      "digest_id": "2026-12-18:am",
+      "post_id": 404,
+      "sent_at": "2026-12-18T09:14:08+00:00",
+      "title": "В Ульяновскую область поступила крупная партия из 33 новых школьных автобусов",
+      "slug": "v-ulyanovskuyu-oblast-postupila-krupnaya-partiya-iz-33-novyh-shkolnyh-av-65fbaee7"
     }
   },
   "digests": {
@@ -5317,6 +5338,17 @@
         "https://sdelanounas.ru/blogs/180147/",
         "https://sdelanounas.ru/blogs/180199/",
         "https://sdelanounas.ru/blogs/180196/"
+      ]
+    },
+    "2026-12-18:am": {
+      "post_id": 404,
+      "sent_at": "2026-12-18T09:14:08+00:00",
+      "slot": "am",
+      "visual": "link_preview",
+      "items": [
+        "https://www.globaltrailermag.com/kuehnenagel-to-acquire-danish-logistics-group-freja/",
+        "https://sdelanounas.ru/blogs/180200/",
+        "https://sdelanounas.ru/blogs/180197/"
       ]
     }
   }
