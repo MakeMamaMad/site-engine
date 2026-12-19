@@ -4148,18 +4148,25 @@
       "slug": "ceva-logistics-expands-vehicle-transport-operations-in-chile-c7d40fee"
     },
     "https://www.globaltrailermag.com/digital-backbone/": {
-      "digest_id": "2026-12-18:pm",
-      "post_id": 405,
-      "sent_at": "2026-12-18T13:15:58+00:00",
+      "digest_id": "2026-12-19:am",
+      "post_id": 407,
+      "sent_at": "2026-12-19T11:53:06+00:00",
       "title": "Digital backbone",
       "slug": "digital-backbone-ef2d49f1"
     },
     "https://sdelanounas.ru/blogs/180222/": {
-      "digest_id": "2026-12-18:pm",
-      "post_id": 405,
-      "sent_at": "2026-12-18T13:15:58+00:00",
+      "digest_id": "2026-12-19:am",
+      "post_id": 407,
+      "sent_at": "2026-12-19T11:53:06+00:00",
       "title": "Партия из 20 автомобилей КАМАЗ-54901 поставлена в лизинг компании «Миларин»",
       "slug": "partiya-iz-20-avtomobiley-kamaz-54901-postavlena-v-lizing-kompanii-milar-53ac55ef"
+    },
+    "https://sdelanounas.ru/blogs/180234/": {
+      "digest_id": "2026-12-19:am",
+      "post_id": 407,
+      "sent_at": "2026-12-19T11:53:06+00:00",
+      "title": "Мини-обзор АТЗ 15,5 на шасси КАМАЗ-65658",
+      "slug": "mini-obzor-atz-15-5-na-shassi-kamaz-65658-b628f875"
     }
   },
   "digests": {
@@ -5389,6 +5396,17 @@
         "https://www.globaltrailermag.com/ceva-logistics-expands-vehicle-transport-operations-in-chile/",
         "https://www.globaltrailermag.com/digital-backbone/",
         "https://sdelanounas.ru/blogs/180222/"
+      ]
+    },
+    "2026-12-19:am": {
+      "post_id": 407,
+      "sent_at": "2026-12-19T11:53:06+00:00",
+      "slot": "am",
+      "visual": "link_preview",
+      "items": [
+        "https://sdelanounas.ru/blogs/180234/",
+        "https://sdelanounas.ru/blogs/180222/",
+        "https://www.globaltrailermag.com/digital-backbone/"
       ]
     }
   }
