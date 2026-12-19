@@ -5083,16 +5083,16 @@
       "slug": "v-ulyanovskuyu-oblast-postupila-krupnaya-partiya-iz-33-novyh-shkolnyh-av-65fbaee7"
     },
     "https://sdelanounas.ru/blogs/180222/": {
-      "digest_id": "2026-12-18:pm",
-      "message_id": 1962,
-      "sent_at": "2026-12-18T13:08:54+00:00",
+      "digest_id": "2026-12-19:am",
+      "message_id": 1964,
+      "sent_at": "2026-12-19T11:53:03+00:00",
       "title": "Партия из 20 автомобилей КАМАЗ-54901 поставлена в лизинг компании «Миларин»",
       "slug": "partiya-iz-20-avtomobiley-kamaz-54901-postavlena-v-lizing-kompanii-milar-53ac55ef"
     },
     "https://www.globaltrailermag.com/kuehnenagel-to-acquire-danish-logistics-group-freja/": {
-      "digest_id": "2026-12-18:pm",
-      "message_id": 1962,
-      "sent_at": "2026-12-18T13:08:54+00:00",
+      "digest_id": "2026-12-19:am",
+      "message_id": 1964,
+      "sent_at": "2026-12-19T11:53:03+00:00",
       "title": "Kuehne+Nagel to acquire Danish logistics group FREJA",
       "slug": "kuehne-nagel-to-acquire-danish-logistics-group-freja-c3a3acf9"
     },
@@ -5102,20 +5102,16 @@
       "sent_at": "2026-12-18T13:08:54+00:00",
       "title": "В Пензу поступил 41 новый автобус большого класса",
       "slug": "v-penzu-postupil-41-novyy-avtobus-bolshogo-klassa-94ba4eab"
+    },
+    "https://sdelanounas.ru/blogs/180234/": {
+      "digest_id": "2026-12-19:am",
+      "message_id": 1964,
+      "sent_at": "2026-12-19T11:53:03+00:00",
+      "title": "Мини-обзор АТЗ 15,5 на шасси КАМАЗ-65658",
+      "slug": "mini-obzor-atz-15-5-na-shassi-kamaz-65658-b628f875"
     }
   },
   "digests": {
-    "2026-11-26:pm": {
-      "message_id": 1847,
-      "sent_at": "2026-11-26T16:48:38+00:00",
-      "slot": "pm",
-      "items": [
-        "https://www.globaltrailermag.com/trailer-led-electrification/",
-        "https://www.globaltrailermag.com/msc-expands-saudi-road-logistics-network/",
-        "http://gruzovoy.ru/news/industry/3451_v_rossii_razrabotali_ynikalnii_germetik_dlya_avtomobilnoi_promishlennosti.html"
-      ],
-      "visual": "visual"
-    },
     "2026-11-27:am": {
       "message_id": 1849,
       "sent_at": "2026-11-27T00:45:12+00:00",
@@ -5432,6 +5428,17 @@
         "https://sdelanounas.ru/blogs/180222/",
         "https://www.globaltrailermag.com/kuehnenagel-to-acquire-danish-logistics-group-freja/",
         "https://sdelanounas.ru/blogs/180200/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-19:am": {
+      "message_id": 1964,
+      "sent_at": "2026-12-19T11:53:03+00:00",
+      "slot": "am",
+      "items": [
+        "https://sdelanounas.ru/blogs/180234/",
+        "https://www.globaltrailermag.com/kuehnenagel-to-acquire-danish-logistics-group-freja/",
+        "https://sdelanounas.ru/blogs/180222/"
       ],
       "visual": "visual"
     }
