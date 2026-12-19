@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T21:14:56+00:00",
+  "updated_at": "2026-12-19T20:24:08+00:00",
   "counter_id": "106240080",
   "metrika": {
     "status": "ok",
     "period_days": 7,
-    "visits": 58,
-    "users": 52,
+    "visits": 61,
+    "users": 54,
     "sources": [
       {
         "id": "direct",
         "name": "Прямые заходы",
-        "visits": 28,
-        "users": 28,
-        "bounce_rate": 82.1,
-        "page_depth": 1.04
+        "visits": 29,
+        "users": 29,
+        "bounce_rate": 82.8,
+        "page_depth": 1.03
       },
       {
         "id": "organic",
         "name": "Переходы из поисковых систем",
-        "visits": 25,
-        "users": 21,
-        "bounce_rate": 12.0,
+        "visits": 27,
+        "users": 22,
+        "bounce_rate": 14.8,
         "page_depth": 1.04
       },
       {
