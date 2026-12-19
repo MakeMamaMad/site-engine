@@ -5062,16 +5062,16 @@
       "slug": "v-omsk-postupili-24-novyh-avtobusa-osobo-bolshogo-klassa-iz-belarusi-fda0de86"
     },
     "https://www.globaltrailermag.com/digital-backbone/": {
-      "digest_id": "2026-12-18:am",
-      "message_id": 1961,
-      "sent_at": "2026-12-18T09:08:44+00:00",
+      "digest_id": "2026-12-19:pm",
+      "message_id": 1965,
+      "sent_at": "2026-12-19T12:38:19+00:00",
       "title": "Digital backbone",
       "slug": "digital-backbone-ef2d49f1"
     },
     "https://www.globaltrailermag.com/ceva-logistics-expands-vehicle-transport-operations-in-chile/": {
-      "digest_id": "2026-12-18:am",
-      "message_id": 1961,
-      "sent_at": "2026-12-18T09:08:44+00:00",
+      "digest_id": "2026-12-19:pm",
+      "message_id": 1965,
+      "sent_at": "2026-12-19T12:38:19+00:00",
       "title": "CEVA Logistics expands vehicle transport operations in Chile",
       "slug": "ceva-logistics-expands-vehicle-transport-operations-in-chile-c7d40fee"
     },
@@ -5104,25 +5104,14 @@
       "slug": "v-penzu-postupil-41-novyy-avtobus-bolshogo-klassa-94ba4eab"
     },
     "https://sdelanounas.ru/blogs/180234/": {
-      "digest_id": "2026-12-19:am",
-      "message_id": 1964,
-      "sent_at": "2026-12-19T11:53:03+00:00",
+      "digest_id": "2026-12-19:pm",
+      "message_id": 1965,
+      "sent_at": "2026-12-19T12:38:19+00:00",
       "title": "Мини-обзор АТЗ 15,5 на шасси КАМАЗ-65658",
       "slug": "mini-obzor-atz-15-5-na-shassi-kamaz-65658-b628f875"
     }
   },
   "digests": {
-    "2026-11-27:am": {
-      "message_id": 1849,
-      "sent_at": "2026-11-27T00:45:12+00:00",
-      "slot": "am",
-      "items": [
-        "https://truckmix.ru/news/sintec-luxe-g12-stal-samim-prodavaemim-antifrizom-na-rossiiskom-rinke",
-        "https://www.globaltrailermag.com/bendix-acquired-in-takeover/",
-        "https://www.globaltrailermag.com/ecooltec-appoints-ceo/"
-      ],
-      "visual": "visual"
-    },
     "2026-11-27:pm": {
       "message_id": 1854,
       "sent_at": "2026-11-27T16:52:59+00:00",
@@ -5439,6 +5428,17 @@
         "https://sdelanounas.ru/blogs/180234/",
         "https://www.globaltrailermag.com/kuehnenagel-to-acquire-danish-logistics-group-freja/",
         "https://sdelanounas.ru/blogs/180222/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-19:pm": {
+      "message_id": 1965,
+      "sent_at": "2026-12-19T12:38:19+00:00",
+      "slot": "pm",
+      "items": [
+        "https://www.globaltrailermag.com/digital-backbone/",
+        "https://www.globaltrailermag.com/ceva-logistics-expands-vehicle-transport-operations-in-chile/",
+        "https://sdelanounas.ru/blogs/180234/"
       ],
       "visual": "visual"
     }
