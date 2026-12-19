@@ -160,7 +160,8 @@
     "testdrive:why#3",
     "a4759ceaddf1",
     "53ac55ef617a",
-    "b628f875be97"
+    "b628f875be97",
+    "ef2d49f17dd0"
   ],
   "renders": [
     {
@@ -1274,6 +1275,13 @@
       "slug": "mini-obzor-atz-15-5-na-shassi-kamaz-65658-b628f875",
       "title": "АТЗ-15,5 на КАМАЗ-65658: главное за полминуты",
       "created_at": "2026-12-18T16:15:40.292050+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "ef2d49f17dd0",
+      "slug": "digital-backbone-ef2d49f1",
+      "title": "KRONE перестраивает цифровую основу телематики",
+      "created_at": "2026-12-19T08:14:27.596066+00:00",
       "format": "social-v2"
     }
   ]

@@ -4944,6 +4944,36 @@
         }
       },
       "updated_at": "2026-12-18T16:15:40.288449+00:00"
+    },
+    "ef2d49f17dd0": {
+      "title": "KRONE перестраивает цифровую основу телематики",
+      "created_at": "2026-12-19T08:11:37.740431+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "IUjqSwDRjqc",
+          "url": "https://www.youtube.com/shorts/IUjqSwDRjqc",
+          "updated_at": "2026-12-19T08:11:37.740448+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b263c3aa35e6e409dad4795",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-19T08:13:25.560035+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b263ca6a35e6e409dad6d0e",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-19T08:14:27.590939+00:00"
+        }
+      },
+      "updated_at": "2026-12-19T08:14:27.590936+00:00"
     }
   }
 }
