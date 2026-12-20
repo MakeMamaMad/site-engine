@@ -5034,6 +5034,36 @@
         }
       },
       "updated_at": "2026-12-20T08:15:29.779282+00:00"
+    },
+    "c3a3acf9a650": {
+      "title": "Kuehne+Nagel договорилась о покупке FREJA",
+      "created_at": "2026-12-20T16:10:51.643397+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "Cso70cZkGy0",
+          "url": "https://www.youtube.com/shorts/Cso70cZkGy0",
+          "updated_at": "2026-12-20T16:10:51.643418+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b27fe0c0a2e7b2b427cee40",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-20T16:12:40.330290+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b27fe79ba690c34a159e6d4",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-20T16:13:42.239531+00:00"
+        }
+      },
+      "updated_at": "2026-12-20T16:13:42.239529+00:00"
     }
   }
 }
