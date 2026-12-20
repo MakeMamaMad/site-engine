@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T20:24:09+00:00",
+  "updated_at": "2026-12-20T20:37:48+00:00",
   "counter_id": "106240080",
   "last_7_days": {
     "sources": {
       "rows": [
         {
           "key": "Direct traffic / —",
-          "visits": 34,
-          "users": 34,
-          "bounce": 85.3,
+          "visits": 31,
+          "users": 31,
+          "bounce": 83.9,
           "depth": 1.03,
-          "duration_s": 2
+          "duration_s": 3
         },
         {
           "key": "Search engine traffic / Yandex",
@@ -23,19 +23,19 @@
         },
         {
           "key": "Search engine traffic / Google",
-          "visits": 8,
-          "users": 8,
-          "bounce": 50.0,
+          "visits": 7,
+          "users": 7,
+          "bounce": 42.9,
           "depth": 1.0,
-          "duration_s": 8
+          "duration_s": 9
         },
         {
           "key": "Search engine traffic / Bing",
-          "visits": 4,
+          "visits": 3,
           "users": 1,
-          "bounce": 25.0,
-          "depth": 1.25,
-          "duration_s": 43
+          "bounce": 33.3,
+          "depth": 1.33,
+          "duration_s": 53
         },
         {
           "key": "Ad traffic / Instagram",
@@ -54,14 +54,6 @@
           "duration_s": 0
         },
         {
-          "key": "Link traffic / scriblihelp.com",
-          "visits": 1,
-          "users": 1,
-          "bounce": 100.0,
-          "depth": 1.0,
-          "duration_s": 0
-        },
-        {
           "key": "Social network traffic / Facebook",
           "visits": 1,
           "users": 1,
@@ -71,29 +63,20 @@
         }
       ],
       "totals": [
-        69.0,
-        61.0,
-        53.62,
+        63.0,
+        56.0,
+        50.79,
         1.03,
-        10.43
+        11.19
       ]
     },
     "referrers": {
-      "rows": [
-        {
-          "key": "scriblihelp.com",
-          "visits": 1,
-          "users": 1,
-          "bounce": 100.0,
-          "depth": 1.0,
-          "duration_s": 0
-        }
-      ],
+      "rows": [],
       "totals": [
-        1.0,
-        1.0,
-        100.0,
-        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0
       ]
     },
@@ -227,9 +210,9 @@
       "rows": [
         {
           "key": "/",
-          "visits": 29,
-          "users": 29,
-          "bounce": 93.1,
+          "visits": 25,
+          "users": 25,
+          "bounce": 92.0,
           "depth": 1.0,
           "duration_s": 1
         },
@@ -266,20 +249,20 @@
           "duration_s": 7
         },
         {
-          "key": "/knowledge/shtraf-za-peregruz/",
-          "visits": 4,
-          "users": 1,
-          "bounce": 25.0,
-          "depth": 1.25,
-          "duration_s": 43
-        },
-        {
           "key": "/regulations/mintrans-212-2026/",
           "visits": 4,
           "users": 1,
           "bounce": 0.0,
           "depth": 1.0,
           "duration_s": 11
+        },
+        {
+          "key": "/knowledge/shtraf-za-peregruz/",
+          "visits": 3,
+          "users": 1,
+          "bounce": 33.3,
+          "depth": 1.33,
+          "duration_s": 53
         },
         {
           "key": "/knowledge/platon-2026/",
@@ -338,14 +321,6 @@
           "duration_s": 0
         },
         {
-          "key": "/regulations/gost-r-70472-2023/",
-          "visits": 1,
-          "users": 1,
-          "bounce": 100.0,
-          "depth": 1.0,
-          "duration_s": 0
-        },
-        {
           "key": "/tools/rashod-topliva/",
           "visits": 1,
           "users": 1,
@@ -355,11 +330,11 @@
         }
       ],
       "totals": [
-        69.0,
-        61.0,
-        53.62,
+        63.0,
+        56.0,
+        50.79,
         1.03,
-        10.43
+        11.19
       ]
     },
     "cities": {
@@ -382,24 +357,16 @@
         },
         {
           "key": "Russia / Moscow",
-          "visits": 7,
+          "visits": 6,
           "users": 6,
-          "bounce": 14.3,
+          "bounce": 16.7,
           "depth": 1.0,
           "duration_s": 13
         },
         {
           "key": "China / Hong Kong",
-          "visits": 6,
-          "users": 6,
-          "bounce": 100.0,
-          "depth": 1.0,
-          "duration_s": 0
-        },
-        {
-          "key": "Singapore / Singapore",
-          "visits": 4,
-          "users": 4,
+          "visits": 5,
+          "users": 5,
           "bounce": 100.0,
           "depth": 1.0,
           "duration_s": 0
@@ -429,12 +396,12 @@
           "duration_s": 44
         },
         {
-          "key": "Brazil / —",
-          "visits": 2,
-          "users": 2,
-          "bounce": 50.0,
+          "key": "Singapore / Singapore",
+          "visits": 3,
+          "users": 3,
+          "bounce": 100.0,
           "depth": 1.0,
-          "duration_s": 1
+          "duration_s": 0
         },
         {
           "key": "Netherlands / —",
@@ -477,6 +444,14 @@
           "duration_s": 0
         },
         {
+          "key": "Brazil / —",
+          "visits": 1,
+          "users": 1,
+          "bounce": 0.0,
+          "depth": 1.0,
+          "duration_s": 2
+        },
+        {
           "key": "Brazil / João Pessoa",
           "visits": 1,
           "users": 1,
@@ -501,15 +476,7 @@
           "duration_s": 0
         },
         {
-          "key": "Germany / —",
-          "visits": 1,
-          "users": 1,
-          "bounce": 100.0,
-          "depth": 1.0,
-          "duration_s": 0
-        },
-        {
-          "key": "Germany / Frankfurt am Main",
+          "key": "France / Puteaux",
           "visits": 1,
           "users": 1,
           "bounce": 100.0,
@@ -563,33 +530,41 @@
           "bounce": 0.0,
           "depth": 1.0,
           "duration_s": 28
+        },
+        {
+          "key": "Russia / Omsk",
+          "visits": 1,
+          "users": 1,
+          "bounce": 100.0,
+          "depth": 1.0,
+          "duration_s": 0
         }
       ],
       "totals": [
-        69.0,
-        61.0,
-        53.62,
+        63.0,
+        56.0,
+        50.79,
         1.03,
-        10.43
+        11.19
       ]
     },
     "devices": {
       "rows": [
         {
           "key": "PC",
-          "visits": 54,
-          "users": 47,
-          "bounce": 63.0,
+          "visits": 49,
+          "users": 43,
+          "bounce": 61.2,
           "depth": 1.04,
-          "duration_s": 8
+          "duration_s": 9
         },
         {
           "key": "Smartphones",
-          "visits": 14,
-          "users": 13,
-          "bounce": 14.3,
+          "visits": 13,
+          "users": 12,
+          "bounce": 7.7,
           "depth": 1.0,
-          "duration_s": 19
+          "duration_s": 21
         },
         {
           "key": "Tablets",
@@ -601,20 +576,20 @@
         }
       ],
       "totals": [
-        69.0,
-        61.0,
-        53.62,
+        63.0,
+        56.0,
+        50.79,
         1.03,
-        10.43
+        11.19
       ]
     },
     "browsers": {
       "rows": [
         {
           "key": "Google Chrome",
-          "visits": 37,
-          "users": 37,
-          "bounce": 86.5,
+          "visits": 34,
+          "users": 34,
+          "bounce": 85.3,
           "depth": 1.03,
           "duration_s": 2
         },
@@ -627,14 +602,6 @@
           "duration_s": 15
         },
         {
-          "key": "Chrome Mobile",
-          "visits": 5,
-          "users": 5,
-          "bounce": 40.0,
-          "depth": 1.0,
-          "duration_s": 10
-        },
-        {
           "key": "Mobile Safari",
           "visits": 4,
           "users": 3,
@@ -643,12 +610,20 @@
           "duration_s": 32
         },
         {
-          "key": "Edge",
+          "key": "Chrome Mobile",
           "visits": 4,
-          "users": 1,
+          "users": 4,
           "bounce": 25.0,
-          "depth": 1.25,
-          "duration_s": 43
+          "depth": 1.0,
+          "duration_s": 12
+        },
+        {
+          "key": "Edge",
+          "visits": 3,
+          "users": 1,
+          "bounce": 33.3,
+          "depth": 1.33,
+          "duration_s": 53
         },
         {
           "key": "YandexBrowserCorp",
@@ -675,14 +650,6 @@
           "duration_s": 15
         },
         {
-          "key": "HeadlessChrome",
-          "visits": 1,
-          "users": 1,
-          "bounce": 100.0,
-          "depth": 1.0,
-          "duration_s": 0
-        },
-        {
           "key": "Яндекс с Алисой: мобильное приложение",
           "visits": 1,
           "users": 1,
@@ -692,46 +659,46 @@
         }
       ],
       "totals": [
-        69.0,
-        61.0,
-        53.62,
+        63.0,
+        56.0,
+        50.79,
         1.03,
-        10.43
+        11.19
       ]
     },
     "new_vs_returning": {
       "rows": [
         {
           "key": "New users",
-          "visits": 55,
-          "users": 55,
-          "bounce": 60.0,
+          "visits": 50,
+          "users": 50,
+          "bounce": 58.0,
           "depth": 1.02,
-          "duration_s": 8
+          "duration_s": 9
         },
         {
           "key": "Returning users",
-          "visits": 14,
-          "users": 9,
-          "bounce": 28.6,
-          "depth": 1.07,
-          "duration_s": 20
+          "visits": 13,
+          "users": 8,
+          "bounce": 23.1,
+          "depth": 1.08,
+          "duration_s": 21
         }
       ],
       "totals": [
-        69.0,
-        61.0,
-        53.62,
+        63.0,
+        56.0,
+        50.79,
         1.03,
-        10.43
+        11.19
       ]
     },
     "direct_landing": {
       "rows": [
         {
           "key": "/",
-          "visits": 25,
-          "users": 25,
+          "visits": 22,
+          "users": 22,
           "bounce": 100.0,
           "depth": 1.0,
           "duration_s": 0
@@ -794,11 +761,11 @@
         }
       ],
       "totals": [
-        34.0,
-        34.0,
-        85.29,
+        31.0,
+        31.0,
+        83.87,
         1.03,
-        2.44
+        2.68
       ]
     },
     "direct_cities": {
@@ -813,27 +780,19 @@
         },
         {
           "key": "China / Hong Kong",
-          "visits": 6,
-          "users": 6,
+          "visits": 5,
+          "users": 5,
           "bounce": 100.0,
           "depth": 1.0,
           "duration_s": 0
         },
         {
           "key": "Singapore / Singapore",
-          "visits": 4,
-          "users": 4,
+          "visits": 3,
+          "users": 3,
           "bounce": 100.0,
           "depth": 1.0,
           "duration_s": 0
-        },
-        {
-          "key": "Brazil / —",
-          "visits": 2,
-          "users": 2,
-          "bounce": 50.0,
-          "depth": 1.0,
-          "duration_s": 1
         },
         {
           "key": "Russia / —",
@@ -868,6 +827,14 @@
           "duration_s": 0
         },
         {
+          "key": "Brazil / —",
+          "visits": 1,
+          "users": 1,
+          "bounce": 0.0,
+          "depth": 1.0,
+          "duration_s": 2
+        },
+        {
           "key": "Brazil / João Pessoa",
           "visits": 1,
           "users": 1,
@@ -892,7 +859,7 @@
           "duration_s": 0
         },
         {
-          "key": "Germany / Frankfurt am Main",
+          "key": "France / Puteaux",
           "visits": 1,
           "users": 1,
           "bounce": 100.0,
@@ -933,21 +900,21 @@
         }
       ],
       "totals": [
-        34.0,
-        34.0,
-        85.29,
+        31.0,
+        31.0,
+        83.87,
         1.03,
-        2.44
+        2.68
       ]
     },
     "direct_browsers": {
       "rows": [
         {
           "key": "Google Chrome",
-          "visits": 31,
-          "users": 31,
-          "bounce": 90.3,
-          "depth": 1.03,
+          "visits": 28,
+          "users": 28,
+          "bounce": 89.3,
+          "depth": 1.04,
           "duration_s": 2
         },
         {
@@ -968,20 +935,20 @@
         }
       ],
       "totals": [
-        34.0,
-        34.0,
-        85.29,
+        31.0,
+        31.0,
+        83.87,
         1.03,
-        2.44
+        2.68
       ]
     },
     "direct_devices": {
       "rows": [
         {
           "key": "PC",
-          "visits": 33,
-          "users": 33,
-          "bounce": 84.8,
+          "visits": 30,
+          "users": 30,
+          "bounce": 83.3,
           "depth": 1.03,
           "duration_s": 3
         },
@@ -995,21 +962,21 @@
         }
       ],
       "totals": [
-        34.0,
-        34.0,
-        85.29,
+        31.0,
+        31.0,
+        83.87,
         1.03,
-        2.44
+        2.68
       ]
     },
     "direct_new_vs_returning": {
       "rows": [
         {
           "key": "New users",
-          "visits": 30,
-          "users": 30,
-          "bounce": 93.3,
-          "depth": 1.03,
+          "visits": 27,
+          "users": 27,
+          "bounce": 92.6,
+          "depth": 1.04,
           "duration_s": 1
         },
         {
@@ -1022,11 +989,11 @@
         }
       ],
       "totals": [
-        34.0,
-        34.0,
-        85.29,
+        31.0,
+        31.0,
+        83.87,
         1.03,
-        2.44
+        2.68
       ]
     }
   },
@@ -1035,27 +1002,27 @@
       "rows": [
         {
           "key": "Direct traffic / —",
-          "visits": 206,
-          "users": 204,
-          "bounce": 92.2,
+          "visits": 205,
+          "users": 203,
+          "bounce": 93.2,
           "depth": 1.03,
-          "duration_s": 4
+          "duration_s": 3
         },
         {
           "key": "Search engine traffic / Yandex",
-          "visits": 97,
-          "users": 67,
-          "bounce": 12.4,
-          "depth": 1.07,
-          "duration_s": 31
+          "visits": 93,
+          "users": 65,
+          "bounce": 12.9,
+          "depth": 1.08,
+          "duration_s": 32
         },
         {
           "key": "Search engine traffic / Google",
-          "visits": 30,
-          "users": 26,
-          "bounce": 30.0,
-          "depth": 1.4,
-          "duration_s": 139
+          "visits": 27,
+          "users": 23,
+          "bounce": 33.3,
+          "depth": 1.41,
+          "duration_s": 133
         },
         {
           "key": "Internal traffic / spec-avtoportal.ru",
@@ -1115,11 +1082,11 @@
         }
       ],
       "totals": [
-        391.0,
-        327.0,
-        60.1,
+        383.0,
+        321.0,
+        61.62,
         1.08,
-        27.06
+        25.84
       ]
     },
     "referrers": {
@@ -1204,14 +1171,6 @@
         },
         {
           "key": "где посмотреть расстояние между осями на тягаче и прицепе схема",
-          "visits": 1,
-          "users": 1,
-          "bounce": 0.0,
-          "depth": 1.0,
-          "duration_s": 15
-        },
-        {
-          "key": "еврофура нагрузка на оси",
           "visits": 1,
           "users": 1,
           "bounce": 0.0,
@@ -1361,41 +1320,49 @@
           "bounce": 0.0,
           "depth": 1.0,
           "duration_s": 23
+        },
+        {
+          "key": "калькулятор распределения груза по осям полуприцепа",
+          "visits": 1,
+          "users": 1,
+          "bounce": 0.0,
+          "depth": 1.0,
+          "duration_s": 15
         }
       ],
       "totals": [
-        60.0,
-        58.0,
-        8.33,
+        57.0,
+        55.0,
+        8.77,
         1.07,
-        22.7
+        23.0
       ]
     },
     "landing": {
       "rows": [
         {
           "key": "/",
-          "visits": 113,
-          "users": 112,
-          "bounce": 88.5,
+          "visits": 115,
+          "users": 114,
+          "bounce": 88.7,
           "depth": 1.1,
           "duration_s": 17
         },
         {
           "key": "/tools/raspredelenie-gruza-po-osyam/",
-          "visits": 53,
-          "users": 35,
-          "bounce": 24.5,
+          "visits": 51,
+          "users": 34,
+          "bounce": 23.5,
           "depth": 1.06,
-          "duration_s": 24
+          "duration_s": 25
         },
         {
           "key": "/tools/nagruzka-na-os/",
-          "visits": 36,
-          "users": 23,
-          "bounce": 25.0,
+          "visits": 34,
+          "users": 21,
+          "bounce": 26.5,
           "depth": 1.06,
-          "duration_s": 42
+          "duration_s": 43
         },
         {
           "key": "/regulations/mintrans-212-2026/",
@@ -1406,20 +1373,20 @@
           "duration_s": 24
         },
         {
-          "key": "/tools/rashod-topliva/",
-          "visits": 12,
-          "users": 10,
-          "bounce": 41.7,
-          "depth": 1.0,
-          "duration_s": 10
-        },
-        {
           "key": "/tools/rezhim-truda-i-otdyha/",
           "visits": 12,
           "users": 9,
           "bounce": 25.0,
           "depth": 1.5,
           "duration_s": 276
+        },
+        {
+          "key": "/tools/rashod-topliva/",
+          "visits": 10,
+          "users": 8,
+          "bounce": 50.0,
+          "depth": 1.0,
+          "duration_s": 8
         },
         {
           "key": "/knowledge/kak-razmestit-gruz-v-evrofure/",
@@ -1438,19 +1405,19 @@
           "duration_s": 8
         },
         {
-          "key": "/knowledge/karta-voditelya-dlya-tahografa/",
-          "visits": 7,
-          "users": 7,
-          "bounce": 28.6,
-          "depth": 1.29,
-          "duration_s": 12
-        },
-        {
           "key": "/knowledge/gabarity-i-massy/",
           "visits": 5,
           "users": 2,
           "bounce": 40.0,
           "depth": 1.0,
+          "duration_s": 9
+        },
+        {
+          "key": "/knowledge/karta-voditelya-dlya-tahografa/",
+          "visits": 5,
+          "users": 5,
+          "bounce": 40.0,
+          "depth": 1.2,
           "duration_s": 9
         },
         {
@@ -1478,14 +1445,6 @@
           "duration_s": 43
         },
         {
-          "key": "/knowledge/nagruzka-na-osi-evrofury/",
-          "visits": 3,
-          "users": 2,
-          "bounce": 0.0,
-          "depth": 1.33,
-          "duration_s": 35
-        },
-        {
           "key": "/regulations/gost-r-70472-2023/",
           "visits": 3,
           "users": 2,
@@ -1502,20 +1461,20 @@
           "duration_s": 8
         },
         {
+          "key": "/knowledge/nagruzka-na-osi-evrofury/",
+          "visits": 2,
+          "users": 2,
+          "bounce": 0.0,
+          "depth": 1.5,
+          "duration_s": 46
+        },
+        {
           "key": "/knowledge/platon-2026/",
           "visits": 2,
           "users": 2,
           "bounce": 50.0,
           "depth": 1.0,
           "duration_s": 1
-        },
-        {
-          "key": "/knowledge/vynesennaya-os-polupricepa/",
-          "visits": 2,
-          "users": 2,
-          "bounce": 0.0,
-          "depth": 1.5,
-          "duration_s": 282
         },
         {
           "key": "/news/belgee-raskryla-srok-starta-prodazh-novogo-gibridnogo-krossovera-8a5c5a70/",
@@ -1582,6 +1541,14 @@
           "duration_s": 0
         },
         {
+          "key": "/knowledge/vynesennaya-os-polupricepa/",
+          "visits": 1,
+          "users": 1,
+          "bounce": 0.0,
+          "depth": 1.0,
+          "duration_s": 15
+        },
+        {
           "key": "/law.html",
           "visits": 1,
           "users": 1,
@@ -1615,11 +1582,11 @@
         }
       ],
       "totals": [
-        391.0,
-        327.0,
-        60.1,
+        383.0,
+        321.0,
+        61.62,
         1.08,
-        27.06
+        25.84
       ]
     },
     "cities": {
@@ -1634,41 +1601,41 @@
         },
         {
           "key": "Russia / —",
-          "visits": 30,
-          "users": 23,
-          "bounce": 26.7,
-          "depth": 1.2,
-          "duration_s": 81
+          "visits": 29,
+          "users": 22,
+          "bounce": 24.1,
+          "depth": 1.21,
+          "duration_s": 84
         },
         {
           "key": "Russia / Moscow",
-          "visits": 23,
-          "users": 18,
-          "bounce": 39.1,
-          "depth": 1.13,
+          "visits": 22,
+          "users": 17,
+          "bounce": 40.9,
+          "depth": 1.14,
           "duration_s": 20
         },
         {
           "key": "Japan / Tokyo",
-          "visits": 16,
-          "users": 16,
+          "visits": 17,
+          "users": 17,
           "bounce": 100.0,
           "depth": 1.0,
           "duration_s": 0
-        },
-        {
-          "key": "Russia / Krasnodar",
-          "visits": 14,
-          "users": 5,
-          "bounce": 7.1,
-          "depth": 1.0,
-          "duration_s": 14
         },
         {
           "key": "Russia / Saint Petersburg",
           "visits": 14,
           "users": 10,
           "bounce": 57.1,
+          "depth": 1.0,
+          "duration_s": 14
+        },
+        {
+          "key": "Russia / Krasnodar",
+          "visits": 13,
+          "users": 5,
+          "bounce": 7.7,
           "depth": 1.0,
           "duration_s": 14
         },
@@ -1761,22 +1728,6 @@
           "duration_s": 0
         },
         {
-          "key": "Russia / Rostov-na-Donu",
-          "visits": 4,
-          "users": 2,
-          "bounce": 0.0,
-          "depth": 1.0,
-          "duration_s": 11
-        },
-        {
-          "key": "Belarus / Minsk",
-          "visits": 3,
-          "users": 3,
-          "bounce": 0.0,
-          "depth": 1.33,
-          "duration_s": 17
-        },
-        {
           "key": "Belarus / Mogilev",
           "visits": 3,
           "users": 2,
@@ -1823,33 +1774,49 @@
           "bounce": 33.3,
           "depth": 1.67,
           "duration_s": 48
+        },
+        {
+          "key": "Russia / Omsk",
+          "visits": 3,
+          "users": 3,
+          "bounce": 33.3,
+          "depth": 1.0,
+          "duration_s": 12
+        },
+        {
+          "key": "Russia / Rostov-na-Donu",
+          "visits": 3,
+          "users": 2,
+          "bounce": 0.0,
+          "depth": 1.0,
+          "duration_s": 10
         }
       ],
       "totals": [
-        386.0,
-        325.0,
-        60.62,
+        378.0,
+        319.0,
+        62.17,
         1.08,
-        27.26
+        26.02
       ]
     },
     "devices": {
       "rows": [
         {
           "key": "PC",
-          "visits": 305,
-          "users": 266,
-          "bounce": 67.5,
-          "depth": 1.08,
-          "duration_s": 19
+          "visits": 300,
+          "users": 263,
+          "bounce": 69.3,
+          "depth": 1.07,
+          "duration_s": 17
         },
         {
           "key": "Smartphones",
-          "visits": 85,
-          "users": 60,
+          "visits": 82,
+          "users": 57,
           "bounce": 32.9,
           "depth": 1.11,
-          "duration_s": 57
+          "duration_s": 58
         },
         {
           "key": "Tablets",
@@ -1861,38 +1828,38 @@
         }
       ],
       "totals": [
-        391.0,
-        327.0,
-        60.1,
+        383.0,
+        321.0,
+        61.62,
         1.08,
-        27.06
+        25.84
       ]
     },
     "browsers": {
       "rows": [
         {
           "key": "Google Chrome",
-          "visits": 218,
-          "users": 211,
-          "bounce": 87.2,
-          "depth": 1.06,
-          "duration_s": 14
+          "visits": 217,
+          "users": 210,
+          "bounce": 88.5,
+          "depth": 1.05,
+          "duration_s": 12
         },
         {
           "key": "Yandex Browser",
-          "visits": 72,
-          "users": 38,
-          "bounce": 16.7,
-          "depth": 1.11,
-          "duration_s": 34
+          "visits": 69,
+          "users": 36,
+          "bounce": 15.9,
+          "depth": 1.12,
+          "duration_s": 35
         },
         {
           "key": "Chrome Mobile",
-          "visits": 37,
-          "users": 25,
-          "bounce": 32.4,
+          "visits": 35,
+          "users": 23,
+          "bounce": 34.3,
           "depth": 1.11,
-          "duration_s": 67
+          "duration_s": 70
         },
         {
           "key": "Edge",
@@ -1920,11 +1887,11 @@
         },
         {
           "key": "YandexBrowserCorp",
-          "visits": 7,
+          "visits": 6,
           "users": 6,
           "bounce": 0.0,
           "depth": 1.0,
-          "duration_s": 17
+          "duration_s": 18
         },
         {
           "key": "Яндекс Старт: мобильное приложение",
@@ -1944,11 +1911,11 @@
         },
         {
           "key": "Opera",
-          "visits": 2,
-          "users": 2,
+          "visits": 1,
+          "users": 1,
           "bounce": 0.0,
-          "depth": 2.0,
-          "duration_s": 61
+          "depth": 3.0,
+          "duration_s": 100
         },
         {
           "key": "MIUI",
@@ -1968,65 +1935,57 @@
         }
       ],
       "totals": [
-        391.0,
-        327.0,
-        60.1,
+        383.0,
+        321.0,
+        61.62,
         1.08,
-        27.06
+        25.84
       ]
     },
     "new_vs_returning": {
       "rows": [
         {
           "key": "New users",
-          "visits": 318,
-          "users": 318,
-          "bounce": 65.7,
-          "depth": 1.08,
-          "duration_s": 22
+          "visits": 312,
+          "users": 312,
+          "bounce": 67.3,
+          "depth": 1.07,
+          "duration_s": 21
         },
         {
           "key": "Returning users",
-          "visits": 73,
-          "users": 31,
-          "bounce": 35.6,
+          "visits": 71,
+          "users": 30,
+          "bounce": 36.6,
           "depth": 1.11,
-          "duration_s": 47
+          "duration_s": 48
         }
       ],
       "totals": [
-        391.0,
-        327.0,
-        60.1,
+        383.0,
+        321.0,
+        61.62,
         1.08,
-        27.06
+        25.84
       ]
     },
     "direct_landing": {
       "rows": [
         {
           "key": "/",
-          "visits": 101,
-          "users": 101,
-          "bounce": 97.0,
+          "visits": 103,
+          "users": 103,
+          "bounce": 97.1,
           "depth": 1.02,
           "duration_s": 1
         },
         {
           "key": "/tools/raspredelenie-gruza-po-osyam/",
-          "visits": 6,
-          "users": 6,
-          "bounce": 50.0,
-          "depth": 1.33,
-          "duration_s": 70
-        },
-        {
-          "key": "/knowledge/karta-voditelya-dlya-tahografa/",
-          "visits": 3,
-          "users": 3,
-          "bounce": 0.0,
-          "depth": 1.67,
-          "duration_s": 17
+          "visits": 5,
+          "users": 5,
+          "bounce": 40.0,
+          "depth": 1.4,
+          "duration_s": 84
         },
         {
           "key": "/knowledge/kak-razmestit-gruz-v-evrofure/",
@@ -2099,6 +2058,14 @@
           "bounce": 100.0,
           "depth": 1.0,
           "duration_s": 0
+        },
+        {
+          "key": "/knowledge/karta-voditelya-dlya-tahografa/",
+          "visits": 1,
+          "users": 1,
+          "bounce": 0.0,
+          "depth": 2.0,
+          "duration_s": 16
         },
         {
           "key": "/knowledge/kreplenie-gruzov/",
@@ -2206,11 +2173,11 @@
         }
       ],
       "totals": [
-        206.0,
-        204.0,
-        92.23,
+        205.0,
+        203.0,
+        93.17,
         1.03,
-        3.52
+        3.37
       ]
     },
     "direct_cities": {
@@ -2225,8 +2192,8 @@
         },
         {
           "key": "Japan / Tokyo",
-          "visits": 16,
-          "users": 16,
+          "visits": 17,
+          "users": 17,
           "bounce": 100.0,
           "depth": 1.0,
           "duration_s": 0
@@ -2265,11 +2232,11 @@
         },
         {
           "key": "Russia / —",
-          "visits": 7,
-          "users": 7,
-          "bounce": 57.1,
-          "depth": 1.29,
-          "duration_s": 60
+          "visits": 6,
+          "users": 6,
+          "bounce": 50.0,
+          "depth": 1.33,
+          "duration_s": 70
         },
         {
           "key": "Mexico / —",
@@ -2320,14 +2287,6 @@
           "duration_s": 0
         },
         {
-          "key": "Belarus / Minsk",
-          "visits": 2,
-          "users": 2,
-          "bounce": 0.0,
-          "depth": 1.5,
-          "duration_s": 18
-        },
-        {
           "key": "Brazil / Sao Paulo",
           "visits": 2,
           "users": 2,
@@ -2374,14 +2333,22 @@
           "bounce": 100.0,
           "depth": 1.0,
           "duration_s": 0
+        },
+        {
+          "key": "Malaysia / Kuala Lumpur",
+          "visits": 2,
+          "users": 2,
+          "bounce": 100.0,
+          "depth": 1.0,
+          "duration_s": 0
         }
       ],
       "totals": [
-        205.0,
-        203.0,
-        92.2,
+        204.0,
+        202.0,
+        93.14,
         1.03,
-        3.54
+        3.39
       ]
     },
     "direct_browsers": {
@@ -2390,7 +2357,7 @@
           "key": "Google Chrome",
           "visits": 186,
           "users": 184,
-          "bounce": 95.2,
+          "bounce": 96.2,
           "depth": 1.02,
           "duration_s": 3
         },
@@ -2404,11 +2371,11 @@
         },
         {
           "key": "Yandex Browser",
-          "visits": 5,
-          "users": 5,
-          "bounce": 40.0,
-          "depth": 1.2,
-          "duration_s": 9
+          "visits": 4,
+          "users": 4,
+          "bounce": 25.0,
+          "depth": 1.25,
+          "duration_s": 11
         },
         {
           "key": "Mobile Safari",
@@ -2444,11 +2411,11 @@
         }
       ],
       "totals": [
-        206.0,
-        204.0,
-        92.23,
+        205.0,
+        203.0,
+        93.17,
         1.03,
-        3.52
+        3.37
       ]
     },
     "direct_devices": {
@@ -2457,35 +2424,35 @@
           "key": "PC",
           "visits": 200,
           "users": 198,
-          "bounce": 92.5,
+          "bounce": 93.5,
           "depth": 1.03,
-          "duration_s": 4
+          "duration_s": 3
         },
         {
           "key": "Smartphones",
-          "visits": 6,
-          "users": 6,
-          "bounce": 83.3,
+          "visits": 5,
+          "users": 5,
+          "bounce": 80.0,
           "depth": 1.0,
-          "duration_s": 2
+          "duration_s": 3
         }
       ],
       "totals": [
-        206.0,
-        204.0,
-        92.23,
+        205.0,
+        203.0,
+        93.17,
         1.03,
-        3.52
+        3.37
       ]
     },
     "direct_new_vs_returning": {
       "rows": [
         {
           "key": "New users",
-          "visits": 198,
-          "users": 198,
-          "bounce": 93.9,
-          "depth": 1.04,
+          "visits": 197,
+          "users": 197,
+          "bounce": 94.9,
+          "depth": 1.03,
           "duration_s": 3
         },
         {
@@ -2498,32 +2465,16 @@
         }
       ],
       "totals": [
-        206.0,
-        204.0,
-        92.23,
+        205.0,
+        203.0,
+        93.17,
         1.03,
-        3.52
+        3.37
       ]
     }
   },
   "daily_30": {
     "rows": [
-      {
-        "key": "2026-11-19 / Direct traffic",
-        "visits": 3,
-        "users": 3,
-        "bounce": 33.3,
-        "depth": 1.33,
-        "duration_s": 12
-      },
-      {
-        "key": "2026-11-19 / Search engine traffic",
-        "visits": 7,
-        "users": 7,
-        "bounce": 0.0,
-        "depth": 1.14,
-        "duration_s": 93
-      },
       {
         "key": "2026-11-20 / Internal traffic",
         "visits": 1,
@@ -3163,14 +3114,22 @@
         "bounce": 50.0,
         "depth": 1.0,
         "duration_s": 8
+      },
+      {
+        "key": "2026-12-20 / Direct traffic",
+        "visits": 2,
+        "users": 2,
+        "bounce": 100.0,
+        "depth": 1.0,
+        "duration_s": 0
       }
     ],
     "totals": [
-      391.0,
-      327.0,
-      60.1,
+      383.0,
+      321.0,
+      61.62,
       1.08,
-      27.06
+      25.84
     ]
   }
 }
