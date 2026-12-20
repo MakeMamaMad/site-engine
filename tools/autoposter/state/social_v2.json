@@ -5004,6 +5004,36 @@
         }
       },
       "updated_at": "2026-12-19T16:16:21.897313+00:00"
+    },
+    "c7d40fee1969": {
+      "title": "CEVA Logistics расширила автомобильную логистику в Чили",
+      "created_at": "2026-12-20T08:11:26.475159+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "8eHL20Fno-I",
+          "url": "https://www.youtube.com/shorts/8eHL20Fno-I",
+          "updated_at": "2026-12-20T08:11:26.475181+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b278dafba690c34a12de2ee",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-20T08:13:15.164093+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "submitted",
+          "provider": "buffer",
+          "post_id": "6b278e1cc7a6e541bd1e0ced",
+          "buffer_status": "sending",
+          "updated_at": "2026-12-20T08:15:29.779284+00:00"
+        }
+      },
+      "updated_at": "2026-12-20T08:15:29.779282+00:00"
     }
   }
 }
