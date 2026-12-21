@@ -165,7 +165,8 @@
     "a067383c9f41",
     "c7d40fee1969",
     "c3a3acf9a650",
-    "10a6fe2da376"
+    "10a6fe2da376",
+    "guide:gabarity-i-massy"
   ],
   "renders": [
     {
@@ -1314,6 +1315,13 @@
       "slug": "us-trailer-orders-surge-as-backlogs-recover-10a6fe2d",
       "title": "Заказы на полуприцепы в США восстановили рынок",
       "created_at": "2026-12-21T08:14:37.587586+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "guide:gabarity-i-massy",
+      "slug": "",
+      "title": "Габариты и масса автопоезда: главные пределы",
+      "created_at": "2026-12-21T15:04:55.658061+00:00",
       "format": "social-v2"
     }
   ]

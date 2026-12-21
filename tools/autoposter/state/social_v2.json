@@ -5094,6 +5094,36 @@
         }
       },
       "updated_at": "2026-12-21T08:14:37.583087+00:00"
+    },
+    "guide:gabarity-i-massy": {
+      "title": "Габариты и масса автопоезда: главные пределы",
+      "created_at": "2026-12-21T15:00:35.036873+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "d0MfvdshdoA",
+          "url": "https://www.youtube.com/shorts/d0MfvdshdoA",
+          "updated_at": "2026-12-21T15:00:35.036895+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b293f1c1d0c0faecdb6bcf5",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-21T15:02:39.087907+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "submitted",
+          "provider": "buffer",
+          "post_id": "6b293f90295b5bb7a66cb9b1",
+          "buffer_status": "sending",
+          "updated_at": "2026-12-21T15:04:55.652704+00:00"
+        }
+      },
+      "updated_at": "2026-12-21T15:04:55.652701+00:00"
     }
   }
 }
