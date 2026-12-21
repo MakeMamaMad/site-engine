@@ -5147,9 +5147,9 @@
       "slug": "mini-obzor-atz-15-5-na-shassi-kamaz-65658-b628f875"
     },
     "https://www.globaltrailermag.com/id-logistics-strengthens-romanian-leadership/": {
-      "digest_id": "2026-12-21:am",
-      "message_id": 1970,
-      "sent_at": "2026-12-21T10:33:20+00:00",
+      "digest_id": "2026-12-21:pm",
+      "message_id": 1971,
+      "sent_at": "2026-12-21T15:55:20+00:00",
       "title": "ID Logistics strengthens Romanian leadership",
       "slug": "id-logistics-strengthens-romanian-leadership-8521c412"
     },
@@ -5161,25 +5161,21 @@
       "slug": "chemodany-vozyat-russkie-roboty-v-aeroportu-k-samoletam-pustili-gruzovik-a067383c"
     },
     "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/": {
-      "digest_id": "2026-12-21:am",
-      "message_id": 1970,
-      "sent_at": "2026-12-21T10:33:20+00:00",
+      "digest_id": "2026-12-21:pm",
+      "message_id": 1971,
+      "sent_at": "2026-12-21T15:55:20+00:00",
       "title": "US trailer orders surge as backlogs recover",
       "slug": "us-trailer-orders-surge-as-backlogs-recover-10a6fe2d"
+    },
+    "https://truckmix.ru/news/gryppa-kompanii-umg-podvela-itogi-goda-2026": {
+      "digest_id": "2026-12-21:pm",
+      "message_id": 1971,
+      "sent_at": "2026-12-21T15:55:20+00:00",
+      "title": "Группа компаний UMG подвела итоги года 2026",
+      "slug": "gruppa-kompaniy-umg-podvela-itogi-goda-2026-4f492bf5"
     }
   },
   "digests": {
-    "2026-11-28:am": {
-      "message_id": 1856,
-      "sent_at": "2026-11-28T00:11:46+00:00",
-      "slot": "am",
-      "items": [
-        "http://gruzovoy.ru/news/industry/3452_mintrans_sozdast_sistemy_vesogabaritnogo_kontrolya_s_raspoznavaniem_skritih_nomerov.html",
-        "http://gruzovoy.ru/news/industry/3456_v_regionah_sozdadyt_centri_ypravleniya_dorojnim_dvijeniem_i_obshestvennim_transportom.html",
-        "https://www.globaltrailermag.com/ecooltec-appoints-ceo/"
-      ],
-      "visual": "visual"
-    },
     "2026-11-28:pm": {
       "message_id": 1857,
       "sent_at": "2026-11-28T15:44:21+00:00",
@@ -5496,6 +5492,17 @@
         "https://www.globaltrailermag.com/id-logistics-strengthens-romanian-leadership/",
         "https://sdelanounas.ru/blogs/180291/",
         "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-21:pm": {
+      "message_id": 1971,
+      "sent_at": "2026-12-21T15:55:20+00:00",
+      "slot": "pm",
+      "items": [
+        "https://truckmix.ru/news/gryppa-kompanii-umg-podvela-itogi-goda-2026",
+        "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/",
+        "https://www.globaltrailermag.com/id-logistics-strengthens-romanian-leadership/"
       ],
       "visual": "visual"
     }
