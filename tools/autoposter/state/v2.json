@@ -164,7 +164,8 @@
     "ef2d49f17dd0",
     "a067383c9f41",
     "c7d40fee1969",
-    "c3a3acf9a650"
+    "c3a3acf9a650",
+    "10a6fe2da376"
   ],
   "renders": [
     {
@@ -1306,6 +1307,13 @@
       "slug": "kuehne-nagel-to-acquire-danish-logistics-group-freja-c3a3acf9",
       "title": "Kuehne+Nagel договорилась о покупке FREJA",
       "created_at": "2026-12-20T16:13:42.242942+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "10a6fe2da376",
+      "slug": "us-trailer-orders-surge-as-backlogs-recover-10a6fe2d",
+      "title": "Заказы на полуприцепы в США восстановили рынок",
+      "created_at": "2026-12-21T08:14:37.587586+00:00",
       "format": "social-v2"
     }
   ]
