@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T20:37:39+00:00",
+  "updated_at": "2026-12-21T23:43:26+00:00",
   "counter_id": "106240080",
   "period": "7daysAgo..today",
   "status": "ok",
   "sources": [
     {
-      "source": "logistics360-editorial",
+      "source": "trans-ru",
       "medium": "editorial",
       "campaign": "industry_editorial",
       "visits": 1,
