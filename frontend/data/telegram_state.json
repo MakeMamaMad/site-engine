@@ -5145,20 +5145,30 @@
       "sent_at": "2026-12-19T12:38:19+00:00",
       "title": "Мини-обзор АТЗ 15,5 на шасси КАМАЗ-65658",
       "slug": "mini-obzor-atz-15-5-na-shassi-kamaz-65658-b628f875"
+    },
+    "https://www.globaltrailermag.com/id-logistics-strengthens-romanian-leadership/": {
+      "digest_id": "2026-12-21:am",
+      "message_id": 1970,
+      "sent_at": "2026-12-21T10:33:20+00:00",
+      "title": "ID Logistics strengthens Romanian leadership",
+      "slug": "id-logistics-strengthens-romanian-leadership-8521c412"
+    },
+    "https://sdelanounas.ru/blogs/180291/": {
+      "digest_id": "2026-12-21:am",
+      "message_id": 1970,
+      "sent_at": "2026-12-21T10:33:20+00:00",
+      "title": "Чемоданы возят русские роботы: в аэропорту к самолётам пустили грузовики без кабины",
+      "slug": "chemodany-vozyat-russkie-roboty-v-aeroportu-k-samoletam-pustili-gruzovik-a067383c"
+    },
+    "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/": {
+      "digest_id": "2026-12-21:am",
+      "message_id": 1970,
+      "sent_at": "2026-12-21T10:33:20+00:00",
+      "title": "US trailer orders surge as backlogs recover",
+      "slug": "us-trailer-orders-surge-as-backlogs-recover-10a6fe2d"
     }
   },
   "digests": {
-    "2026-11-27:pm": {
-      "message_id": 1854,
-      "sent_at": "2026-11-27T16:52:59+00:00",
-      "slot": "pm",
-      "items": [
-        "https://truckmix.ru/news/trasko-obnovlyaet-avtopark-v-kompaniu-postypili-25-novih-tyagachei-i-25-polypricepov",
-        "http://gruzovoy.ru/news/industry/3454_kitaiskie_proizvoditeli_ysilivaut_pozicii_na_rinke_inostrannih_avtobysov_v_rossii.html",
-        "https://truckmix.ru/news/sinotruk-stal-liderom-po-prodajam-tyajelih-gryzovikov-2026-goda-vipyska-v-rossii-sredi-kitaiskih-proizvoditelei"
-      ],
-      "visual": "visual"
-    },
     "2026-11-28:am": {
       "message_id": 1856,
       "sent_at": "2026-11-28T00:11:46+00:00",
@@ -5475,6 +5485,17 @@
         "https://www.globaltrailermag.com/digital-backbone/",
         "https://www.globaltrailermag.com/ceva-logistics-expands-vehicle-transport-operations-in-chile/",
         "https://sdelanounas.ru/blogs/180234/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-21:am": {
+      "message_id": 1970,
+      "sent_at": "2026-12-21T10:33:20+00:00",
+      "slot": "am",
+      "items": [
+        "https://www.globaltrailermag.com/id-logistics-strengthens-romanian-leadership/",
+        "https://sdelanounas.ru/blogs/180291/",
+        "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/"
       ],
       "visual": "visual"
     }
