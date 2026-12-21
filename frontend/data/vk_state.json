@@ -4191,6 +4191,27 @@
       "sent_at": "2026-12-19T12:42:04+00:00",
       "title": "Мини-обзор АТЗ 15,5 на шасси КАМАЗ-65658",
       "slug": "mini-obzor-atz-15-5-na-shassi-kamaz-65658-b628f875"
+    },
+    "https://sdelanounas.ru/blogs/180291/": {
+      "digest_id": "2026-12-21:am",
+      "post_id": 412,
+      "sent_at": "2026-12-21T10:30:32+00:00",
+      "title": "Чемоданы возят русские роботы: в аэропорту к самолётам пустили грузовики без кабины",
+      "slug": "chemodany-vozyat-russkie-roboty-v-aeroportu-k-samoletam-pustili-gruzovik-a067383c"
+    },
+    "https://www.globaltrailermag.com/id-logistics-strengthens-romanian-leadership/": {
+      "digest_id": "2026-12-21:am",
+      "post_id": 412,
+      "sent_at": "2026-12-21T10:30:32+00:00",
+      "title": "ID Logistics strengthens Romanian leadership",
+      "slug": "id-logistics-strengthens-romanian-leadership-8521c412"
+    },
+    "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/": {
+      "digest_id": "2026-12-21:am",
+      "post_id": 412,
+      "sent_at": "2026-12-21T10:30:32+00:00",
+      "title": "US trailer orders surge as backlogs recover",
+      "slug": "us-trailer-orders-surge-as-backlogs-recover-10a6fe2d"
     }
   },
   "digests": {
@@ -5442,6 +5463,17 @@
         "https://sdelanounas.ru/blogs/180234/",
         "https://www.globaltrailermag.com/digital-backbone/",
         "https://sdelanounas.ru/blogs/180222/"
+      ]
+    },
+    "2026-12-21:am": {
+      "post_id": 412,
+      "sent_at": "2026-12-21T10:30:32+00:00",
+      "slot": "am",
+      "visual": "link_preview",
+      "items": [
+        "https://sdelanounas.ru/blogs/180291/",
+        "https://www.globaltrailermag.com/id-logistics-strengthens-romanian-leadership/",
+        "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/"
       ]
     }
   }
