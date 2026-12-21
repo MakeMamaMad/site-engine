@@ -4208,18 +4208,25 @@
       "slug": "chemodany-vozyat-russkie-roboty-v-aeroportu-k-samoletam-pustili-gruzovik-a067383c"
     },
     "https://www.globaltrailermag.com/id-logistics-strengthens-romanian-leadership/": {
-      "digest_id": "2026-12-21:am",
-      "post_id": 412,
-      "sent_at": "2026-12-21T10:30:32+00:00",
+      "digest_id": "2026-12-21:pm",
+      "post_id": 414,
+      "sent_at": "2026-12-21T16:03:38+00:00",
       "title": "ID Logistics strengthens Romanian leadership",
       "slug": "id-logistics-strengthens-romanian-leadership-8521c412"
     },
     "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/": {
-      "digest_id": "2026-12-21:am",
-      "post_id": 412,
-      "sent_at": "2026-12-21T10:30:32+00:00",
+      "digest_id": "2026-12-21:pm",
+      "post_id": 414,
+      "sent_at": "2026-12-21T16:03:38+00:00",
       "title": "US trailer orders surge as backlogs recover",
       "slug": "us-trailer-orders-surge-as-backlogs-recover-10a6fe2d"
+    },
+    "https://truckmix.ru/news/gryppa-kompanii-umg-podvela-itogi-goda-2026": {
+      "digest_id": "2026-12-21:pm",
+      "post_id": 414,
+      "sent_at": "2026-12-21T16:03:38+00:00",
+      "title": "Группа компаний UMG подвела итоги года 2026",
+      "slug": "gruppa-kompaniy-umg-podvela-itogi-goda-2026-4f492bf5"
     }
   },
   "digests": {
@@ -5480,6 +5487,17 @@
       "visual": "link_preview",
       "items": [
         "https://sdelanounas.ru/blogs/180291/",
+        "https://www.globaltrailermag.com/id-logistics-strengthens-romanian-leadership/",
+        "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/"
+      ]
+    },
+    "2026-12-21:pm": {
+      "post_id": 414,
+      "sent_at": "2026-12-21T16:03:38+00:00",
+      "slot": "pm",
+      "visual": "link_preview",
+      "items": [
+        "https://truckmix.ru/news/gryppa-kompanii-umg-podvela-itogi-goda-2026",
         "https://www.globaltrailermag.com/id-logistics-strengthens-romanian-leadership/",
         "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/"
       ]
