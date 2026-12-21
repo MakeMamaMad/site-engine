@@ -166,7 +166,8 @@
     "c7d40fee1969",
     "c3a3acf9a650",
     "10a6fe2da376",
-    "guide:gabarity-i-massy"
+    "guide:gabarity-i-massy",
+    "testdrive:compare#3"
   ],
   "renders": [
     {
@@ -1322,6 +1323,13 @@
       "slug": "",
       "title": "Габариты и масса автопоезда: главные пределы",
       "created_at": "2026-12-21T15:04:55.658061+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "testdrive:compare#3",
+      "slug": "",
+      "title": "SAT-500 или SAT-545: что выбрать",
+      "created_at": "2026-12-21T22:49:53.528294+00:00",
       "format": "social-v2"
     }
   ]
