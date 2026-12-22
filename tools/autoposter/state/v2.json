@@ -167,7 +167,8 @@
     "c3a3acf9a650",
     "10a6fe2da376",
     "guide:gabarity-i-massy",
-    "testdrive:compare#3"
+    "testdrive:compare#3",
+    "916d9385ebb5"
   ],
   "renders": [
     {
@@ -1330,6 +1331,13 @@
       "slug": "",
       "title": "SAT-500 или SAT-545: что выбрать",
       "created_at": "2026-12-21T22:49:53.528294+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "916d9385ebb5",
+      "slug": "141-novyy-rossiyskiy-avtobus-dlya-rastuschego-yuzhnogo-megapolisa-916d9385",
+      "title": "141 новый российский автобус для южного мегаполиса",
+      "created_at": "2026-12-22T06:40:01.264753+00:00",
       "format": "social-v2"
     }
   ]
