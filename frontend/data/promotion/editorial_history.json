@@ -1301,9 +1301,22 @@
       "category_id": "149",
       "submitted_at": "2026-12-21T19:01:27+00:00",
       "status": "submitted",
-      "last_public_check_at": "2026-12-22T16:12:09+00:00",
+      "last_public_check_at": "2026-12-22T16:50:14+00:00",
       "public_status": "pending",
       "public_check_detail": "HTTPError"
+    },
+    {
+      "target_id": "sdelanounas",
+      "target_name": "Сделано у нас",
+      "item_key": "news:e1fb45209923",
+      "title": "750 седельных тягачей Dongfeng GX поставлено группе компаний «Трак Радар» для программы партнерского лизинга",
+      "source_url": "https://spec-avtoportal.ru/news/750-sedelnyh-tyagachey-dongfeng-gx-postavleno-gruppe-kompaniy-trak-radar-e1fb4520/?utm_source=sdelanounas&utm_medium=editorial&utm_campaign=industry_promotion&utm_content=750-sedelnyh-tyagachey-dongfeng-gx-postavleno-gruppe-kompaniy-trak-radar-e1fb4520",
+      "result_url": "https://sdelanounas.ru/blogs/add/?BlogAdd=3121514353",
+      "category_id": "149",
+      "submitted_at": "2026-12-22T16:50:14+00:00",
+      "status": "published",
+      "public_url": "https://sdelanounas.ru/blogs/add/?BlogAdd=3121514353",
+      "published_at": "2026-12-22T16:50:14+00:00"
     }
   ]
 }
