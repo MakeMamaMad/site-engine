@@ -4231,9 +4231,9 @@
       "slug": "id-logistics-strengthens-romanian-leadership-8521c412"
     },
     "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/": {
-      "digest_id": "2026-12-21:pm",
-      "post_id": 414,
-      "sent_at": "2026-12-21T16:03:38+00:00",
+      "digest_id": "2026-12-22:am",
+      "post_id": 417,
+      "sent_at": "2026-12-22T10:08:46+00:00",
       "title": "US trailer orders surge as backlogs recover",
       "slug": "us-trailer-orders-surge-as-backlogs-recover-10a6fe2d"
     },
@@ -4243,6 +4243,20 @@
       "sent_at": "2026-12-21T16:03:38+00:00",
       "title": "Группа компаний UMG подвела итоги года 2026",
       "slug": "gruppa-kompaniy-umg-podvela-itogi-goda-2026-4f492bf5"
+    },
+    "https://www.globaltrailermag.com/dhl-jg-summit-expand-philippines-logistics-partnership/": {
+      "digest_id": "2026-12-22:am",
+      "post_id": 417,
+      "sent_at": "2026-12-22T10:08:46+00:00",
+      "title": "DHL, JG Summit expand Philippines logistics partnership",
+      "slug": "dhl-jg-summit-expand-philippines-logistics-partnership-3001feef"
+    },
+    "https://sdelanounas.ru/blogs/180318/": {
+      "digest_id": "2026-12-22:am",
+      "post_id": 417,
+      "sent_at": "2026-12-22T10:08:46+00:00",
+      "title": "141 новый российский автобус для растущего южного мегаполиса",
+      "slug": "141-novyy-rossiyskiy-avtobus-dlya-rastuschego-yuzhnogo-megapolisa-916d9385"
     }
   },
   "digests": {
@@ -5515,6 +5529,17 @@
       "items": [
         "https://truckmix.ru/news/gryppa-kompanii-umg-podvela-itogi-goda-2026",
         "https://www.globaltrailermag.com/id-logistics-strengthens-romanian-leadership/",
+        "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/"
+      ]
+    },
+    "2026-12-22:am": {
+      "post_id": 417,
+      "sent_at": "2026-12-22T10:08:46+00:00",
+      "slot": "am",
+      "visual": "link_preview",
+      "items": [
+        "https://www.globaltrailermag.com/dhl-jg-summit-expand-philippines-logistics-partnership/",
+        "https://sdelanounas.ru/blogs/180318/",
         "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/"
       ]
     }
