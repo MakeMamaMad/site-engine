@@ -4326,6 +4326,27 @@
       "sent_at": "2026-12-23T09:55:55+00:00",
       "title": "В Нижнекамске начали выпускать карданные валы для КАМАЗа и Урала",
       "slug": "v-nizhnekamske-nachali-vypuskat-kardannye-valy-dlya-kamaza-i-urala-79a4328a"
+    },
+    "https://sdelanounas.ru/blogs/180344/": {
+      "digest_id": "2026-12-23:pm",
+      "post_id": 426,
+      "sent_at": "2026-12-23T14:14:52+00:00",
+      "title": "В Еврейской автономии Дед Мороз досрочно построил мост в Китай",
+      "slug": "v-evreyskoy-avtonomii-ded-moroz-dosrochno-postroil-most-v-kitay-1963e097"
+    },
+    "https://nefaz.ru/news/ne-tol-ko-pravila-no-i-tvorchestvo": {
+      "digest_id": "2026-12-23:pm",
+      "post_id": 426,
+      "sent_at": "2026-12-23T14:14:52+00:00",
+      "title": "Не только правила, но и творчество",
+      "slug": "ne-tolko-pravila-no-i-tvorchestvo-aa174fe7"
+    },
+    "https://truckmix.ru/news/750-sedelnih-tyagachei-dongfeng-gx-postavleno-gryppe-kompanii-trak-radar-dlya-programmi-partnerskogo-lizinga": {
+      "digest_id": "2026-12-23:pm",
+      "post_id": 426,
+      "sent_at": "2026-12-23T14:14:52+00:00",
+      "title": "750 седельных тягачей Dongfeng GX поставлено группе компаний «Трак Радар» для программы партнерского лизинга",
+      "slug": "750-sedelnyh-tyagachey-dongfeng-gx-postavleno-gruppe-kompaniy-trak-radar-e1fb4520"
     }
   },
   "digests": {
@@ -5632,6 +5653,17 @@
         "https://sdelanounas.ru/blogs/180346/",
         "https://sdelanounas.ru/blogs/180345/",
         "https://sdelanounas.ru/blogs/180342/"
+      ]
+    },
+    "2026-12-23:pm": {
+      "post_id": 426,
+      "sent_at": "2026-12-23T14:14:52+00:00",
+      "slot": "pm",
+      "visual": "link_preview",
+      "items": [
+        "https://sdelanounas.ru/blogs/180344/",
+        "https://nefaz.ru/news/ne-tol-ko-pravila-no-i-tvorchestvo",
+        "https://truckmix.ru/news/750-sedelnih-tyagachei-dongfeng-gx-postavleno-gryppe-kompanii-trak-radar-dlya-programmi-partnerskogo-lizinga"
       ]
     }
   }
