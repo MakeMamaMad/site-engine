@@ -5259,20 +5259,30 @@
       "sent_at": "2026-12-22T14:28:05+00:00",
       "title": "141 новый российский автобус для растущего южного мегаполиса",
       "slug": "141-novyy-rossiyskiy-avtobus-dlya-rastuschego-yuzhnogo-megapolisa-916d9385"
+    },
+    "https://sdelanounas.ru/blogs/180345/": {
+      "digest_id": "2026-12-23:am",
+      "message_id": 1983,
+      "sent_at": "2026-12-23T10:00:01+00:00",
+      "title": "На Дальнем Востоке выполнили мечту Советского Союза",
+      "slug": "na-dalnem-vostoke-vypolnili-mechtu-sovetskogo-soyuza-d592a368"
+    },
+    "https://sdelanounas.ru/blogs/180346/": {
+      "digest_id": "2026-12-23:am",
+      "message_id": 1983,
+      "sent_at": "2026-12-23T10:00:01+00:00",
+      "title": "«Уральские локомотивы» сертифицировали скоростной поезд «Финист-Премиум»",
+      "slug": "uralskie-lokomotivy-sertifitsirovali-skorostnoy-poezd-finist-premium-c56849e8"
+    },
+    "https://truckmix.ru/news/750-sedelnih-tyagachei-dongfeng-gx-postavleno-gryppe-kompanii-trak-radar-dlya-programmi-partnerskogo-lizinga": {
+      "digest_id": "2026-12-23:am",
+      "message_id": 1983,
+      "sent_at": "2026-12-23T10:00:01+00:00",
+      "title": "750 седельных тягачей Dongfeng GX поставлено группе компаний «Трак Радар» для программы партнерского лизинга",
+      "slug": "750-sedelnyh-tyagachey-dongfeng-gx-postavleno-gruppe-kompaniy-trak-radar-e1fb4520"
     }
   },
   "digests": {
-    "2026-11-30:am": {
-      "message_id": 1867,
-      "sent_at": "2026-11-30T06:45:50+00:00",
-      "slot": "am",
-      "items": [
-        "https://www.globaltrailermag.com/intelligent-cold-chains/",
-        "https://www.globaltrailermag.com/value-engineered/",
-        "https://nefaz.ru/news/nefaz-dosrochno-vypolnil-plan-proizvodstva-elektrobusov"
-      ],
-      "visual": "visual"
-    },
     "2026-11-30:pm": {
       "message_id": 1869,
       "sent_at": "2026-11-30T19:35:37+00:00",
@@ -5589,6 +5599,17 @@
         "https://sdelanounas.ru/blogs/180318/",
         "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/",
         "https://www.globaltrailermag.com/id-logistics-strengthens-romanian-leadership/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-23:am": {
+      "message_id": 1983,
+      "sent_at": "2026-12-23T10:00:01+00:00",
+      "slot": "am",
+      "items": [
+        "https://sdelanounas.ru/blogs/180345/",
+        "https://sdelanounas.ru/blogs/180346/",
+        "https://truckmix.ru/news/750-sedelnih-tyagachei-dongfeng-gx-postavleno-gryppe-kompanii-trak-radar-dlya-programmi-partnerskogo-lizinga"
       ],
       "visual": "visual"
     }
