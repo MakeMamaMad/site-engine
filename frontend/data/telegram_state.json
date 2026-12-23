@@ -5280,20 +5280,30 @@
       "sent_at": "2026-12-23T10:00:01+00:00",
       "title": "750 седельных тягачей Dongfeng GX поставлено группе компаний «Трак Радар» для программы партнерского лизинга",
       "slug": "750-sedelnyh-tyagachey-dongfeng-gx-postavleno-gruppe-kompaniy-trak-radar-e1fb4520"
+    },
+    "https://sdelanounas.ru/blogs/180344/": {
+      "digest_id": "2026-12-23:pm",
+      "message_id": 1984,
+      "sent_at": "2026-12-23T14:10:00+00:00",
+      "title": "В Еврейской автономии Дед Мороз досрочно построил мост в Китай",
+      "slug": "v-evreyskoy-avtonomii-ded-moroz-dosrochno-postroil-most-v-kitay-1963e097"
+    },
+    "https://sdelanounas.ru/blogs/180342/": {
+      "digest_id": "2026-12-23:pm",
+      "message_id": 1984,
+      "sent_at": "2026-12-23T14:10:00+00:00",
+      "title": "В Нижнекамске начали выпускать карданные валы для КАМАЗа и Урала",
+      "slug": "v-nizhnekamske-nachali-vypuskat-kardannye-valy-dlya-kamaza-i-urala-79a4328a"
+    },
+    "https://nefaz.ru/news/ne-tol-ko-pravila-no-i-tvorchestvo": {
+      "digest_id": "2026-12-23:pm",
+      "message_id": 1984,
+      "sent_at": "2026-12-23T14:10:00+00:00",
+      "title": "Не только правила, но и творчество",
+      "slug": "ne-tolko-pravila-no-i-tvorchestvo-aa174fe7"
     }
   },
   "digests": {
-    "2026-11-30:pm": {
-      "message_id": 1869,
-      "sent_at": "2026-11-30T19:35:37+00:00",
-      "slot": "pm",
-      "items": [
-        "https://www.globaltrailermag.com/mammoet-ferry-transport-invests-in-100-trailers/",
-        "https://tonar.info/news/mashinostroitelnomu-zavodu-tonar-36-let",
-        "https://www.globaltrailermag.com/linfox-expands-new-zealand-dairy-freight-operations/"
-      ],
-      "visual": "visual"
-    },
     "2026-12-01:am": {
       "message_id": 1872,
       "sent_at": "2026-12-01T07:12:28+00:00",
@@ -5610,6 +5620,17 @@
         "https://sdelanounas.ru/blogs/180345/",
         "https://sdelanounas.ru/blogs/180346/",
         "https://truckmix.ru/news/750-sedelnih-tyagachei-dongfeng-gx-postavleno-gryppe-kompanii-trak-radar-dlya-programmi-partnerskogo-lizinga"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-23:pm": {
+      "message_id": 1984,
+      "sent_at": "2026-12-23T14:10:00+00:00",
+      "slot": "pm",
+      "items": [
+        "https://sdelanounas.ru/blogs/180344/",
+        "https://sdelanounas.ru/blogs/180342/",
+        "https://nefaz.ru/news/ne-tol-ko-pravila-no-i-tvorchestvo"
       ],
       "visual": "visual"
     }
