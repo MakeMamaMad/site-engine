@@ -169,7 +169,8 @@
     "guide:gabarity-i-massy",
     "testdrive:compare#3",
     "916d9385ebb5",
-    "e1fb45209923"
+    "e1fb45209923",
+    "79a4328aafbf"
   ],
   "renders": [
     {
@@ -1346,6 +1347,13 @@
       "slug": "750-sedelnyh-tyagachey-dongfeng-gx-postavleno-gruppe-kompaniy-trak-radar-e1fb4520",
       "title": "750 седельных тягачей Dongfeng GX поставили для программы «Трак Радар»",
       "created_at": "2026-12-23T08:15:04.452952+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "79a4328aafbf",
+      "slug": "v-nizhnekamske-nachali-vypuskat-kardannye-valy-dlya-kamaza-i-urala-79a4328a",
+      "title": "В Нижнекамске начали выпускать карданные валы для КАМАЗа и Урала",
+      "created_at": "2026-12-23T16:15:41.904403+00:00",
       "format": "social-v2"
     }
   ]

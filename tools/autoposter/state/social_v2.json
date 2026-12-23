@@ -5214,6 +5214,36 @@
         }
       },
       "updated_at": "2026-12-23T08:15:04.449263+00:00"
+    },
+    "79a4328aafbf": {
+      "title": "В Нижнекамске начали выпускать карданные валы для КАМАЗа и Урала",
+      "created_at": "2026-12-23T16:11:37.580137+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "iQO6XTztbf4",
+          "url": "https://www.youtube.com/shorts/iQO6XTztbf4",
+          "updated_at": "2026-12-23T16:11:37.580156+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "published",
+          "provider": "buffer",
+          "post_id": "6b2bf2babbe26e5de0669264",
+          "buffer_status": "sent",
+          "updated_at": "2026-12-23T16:13:26.419939+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "submitted",
+          "provider": "buffer",
+          "post_id": "6b2bf327fed5c115685f0c37",
+          "buffer_status": "sending",
+          "updated_at": "2026-12-23T16:15:41.899778+00:00"
+        }
+      },
+      "updated_at": "2026-12-23T16:15:41.899775+00:00"
     }
   }
 }
