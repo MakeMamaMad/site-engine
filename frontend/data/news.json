@@ -1,5 +1,40 @@
 [
   {
+    "source": "НЕФАЗ — новости",
+    "title": "Не только правила, но и творчество",
+    "link": "https://nefaz.ru/news/ne-tol-ko-pravila-no-i-tvorchestvo",
+    "summary": "Подведены итоги антикоррупционного диктанта и конкурса «Сказ о комплаенс», прошедших среди работников ПАО «НЕФАЗ».",
+    "content": "",
+    "image": "https://nefaz.ru/api/images?key=news-cover-draft-6aab69b7_b5ed_4c35_b1ec_5e1bf35a64c0&amp;v=72f0491c-3db2-4310-95ee-a1a964e36874",
+    "published_at": "2026-12-23T09:09:00.330000+00:00",
+    "domain": "nefaz.ru",
+    "tags": [
+      "нефаз",
+      "российское производство",
+      "прицепы"
+    ],
+    "partner": false,
+    "id": "aa174fe7fde3",
+    "slug": "ne-tolko-pravila-no-i-tvorchestvo-aa174fe7"
+  },
+  {
+    "source": "Сделано у нас — российское производство техники",
+    "title": "В Еврейской автономии Дед Мороз досрочно построил мост в Китай",
+    "link": "https://sdelanounas.ru/blogs/180344/",
+    "summary": "На неделю раньше срока открылось автомобильное движение по ледовому грузовому переходу через реку Амур в пограничном пункте пропуска Амурзет — Лобэй \n <source srcset=\"https:/...",
+    "content": "",
+    "image": "https://sdelanounas.ru/i/1/8/0/x500_180344.jpeg",
+    "published_at": "2026-12-23T07:34:17+00:00",
+    "domain": "sdelanounas.ru",
+    "tags": [
+      "российское производство",
+      "грузовики",
+      "спецтехника"
+    ],
+    "id": "1963e0974589",
+    "slug": "v-evreyskoy-avtonomii-ded-moroz-dosrochno-postroil-most-v-kitay-1963e097"
+  },
+  {
     "source": "Сделано у нас — российское производство техники",
     "title": "В Нижнекамске начали выпускать карданные валы для КАМАЗа и Урала",
     "link": "https://sdelanounas.ru/blogs/180342/",
