@@ -4289,6 +4289,27 @@
       "sent_at": "2026-12-22T14:31:57+00:00",
       "title": "141 новый российский автобус для растущего южного мегаполиса",
       "slug": "141-novyy-rossiyskiy-avtobus-dlya-rastuschego-yuzhnogo-megapolisa-916d9385"
+    },
+    "https://sdelanounas.ru/blogs/180346/": {
+      "digest_id": "2026-12-23:am",
+      "post_id": 423,
+      "sent_at": "2026-12-23T09:55:55+00:00",
+      "title": "«Уральские локомотивы» сертифицировали скоростной поезд «Финист-Премиум»",
+      "slug": "uralskie-lokomotivy-sertifitsirovali-skorostnoy-poezd-finist-premium-c56849e8"
+    },
+    "https://sdelanounas.ru/blogs/180345/": {
+      "digest_id": "2026-12-23:am",
+      "post_id": 423,
+      "sent_at": "2026-12-23T09:55:55+00:00",
+      "title": "На Дальнем Востоке выполнили мечту Советского Союза",
+      "slug": "na-dalnem-vostoke-vypolnili-mechtu-sovetskogo-soyuza-d592a368"
+    },
+    "https://sdelanounas.ru/blogs/180342/": {
+      "digest_id": "2026-12-23:am",
+      "post_id": 423,
+      "sent_at": "2026-12-23T09:55:55+00:00",
+      "title": "В Нижнекамске начали выпускать карданные валы для КАМАЗа и Урала",
+      "slug": "v-nizhnekamske-nachali-vypuskat-kardannye-valy-dlya-kamaza-i-urala-79a4328a"
     }
   },
   "digests": {
@@ -5584,6 +5605,17 @@
         "https://www.globaltrailermag.com/us-trailer-orders-surge-as-backlogs-recover/",
         "https://sdelanounas.ru/blogs/180318/",
         "https://www.globaltrailermag.com/dhl-jg-summit-expand-philippines-logistics-partnership/"
+      ]
+    },
+    "2026-12-23:am": {
+      "post_id": 423,
+      "sent_at": "2026-12-23T09:55:55+00:00",
+      "slot": "am",
+      "visual": "link_preview",
+      "items": [
+        "https://sdelanounas.ru/blogs/180346/",
+        "https://sdelanounas.ru/blogs/180345/",
+        "https://sdelanounas.ru/blogs/180342/"
       ]
     }
   }
