@@ -5244,6 +5244,32 @@
         }
       },
       "updated_at": "2026-12-23T16:15:41.899775+00:00"
+    },
+    "a50aed0eebd6": {
+      "title": "КУМЗ освоил полный цикл производства кованых алюминиевых дисков для грузовиков",
+      "created_at": "2026-12-24T08:11:57.163956+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "Wsp2YAeotB4",
+          "url": "https://www.youtube.com/shorts/Wsp2YAeotB4",
+          "updated_at": "2026-12-24T08:11:57.163982+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "error",
+          "error": "Buffer API HTTP 429: {'errors': [{'message': \"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade You've hit your plan limit, but your project doesn't have to stop here. Top up with API credits and keep building: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy\", 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d', 'credits': {'balance': 0, 'purchaseLink': 'https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy'}}}]}",
+          "updated_at": "2026-12-24T08:11:57.593949+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "error",
+          "error": "Buffer API HTTP 429: {'errors': [{'message': \"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade You've hit your plan limit, but your project doesn't have to stop here. Top up with API credits and keep building: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy\", 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d', 'credits': {'balance': 0, 'purchaseLink': 'https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy'}}}]}",
+          "updated_at": "2026-12-24T08:11:57.690472+00:00"
+        }
+      },
+      "updated_at": "2026-12-24T08:11:57.690470+00:00"
     }
   }
 }
