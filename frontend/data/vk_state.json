@@ -4403,11 +4403,25 @@
       "slug": "predstavte-svoyu-kompaniyu-na-comautotrans-2027-vygodno-1d2ce643"
     },
     "https://sdelanounas.ru/blogs/180367/": {
-      "digest_id": "2026-12-24:am",
-      "post_id": 431,
-      "sent_at": "2026-12-24T10:07:19+00:00",
+      "digest_id": "2026-12-24:pm",
+      "post_id": 433,
+      "sent_at": "2026-12-24T14:17:05+00:00",
       "title": "300 л.с. и 18 метров: Спустя 30 лет в российский миллионник вернулись автобусы-«гармошки»",
       "slug": "300-l-s-i-18-metrov-spustya-30-let-v-rossiyskiy-millionnik-vernulis-avto-7d113eae"
+    },
+    "https://sdelanounas.ru/blogs/180358/": {
+      "digest_id": "2026-12-24:pm",
+      "post_id": 433,
+      "sent_at": "2026-12-24T14:17:05+00:00",
+      "title": "«Кордиант» выпустил шины для грузовиков, самосвалов и бетоносмесителей",
+      "slug": "kordiant-vypustil-shiny-dlya-gruzovikov-samosvalov-i-betonosmesiteley-7d0b2be7"
+    },
+    "https://tonar.info/news/tonar-sl4-23---otvet-na-novye-pravila": {
+      "digest_id": "2026-12-24:pm",
+      "post_id": 433,
+      "sent_at": "2026-12-24T14:17:05+00:00",
+      "title": "Тонар SL4-23 - ответ на новые правила",
+      "slug": "tonar-sl4-23-otvet-na-novye-pravila-29cc248e"
     }
   },
   "digests": {
@@ -5735,6 +5749,17 @@
       "items": [
         "https://sdelanounas.ru/blogs/180369/",
         "https://comautotrans.moscow/tpost/x5jegcunn1-predstavte-svoyu-kompaniyu-na-comautotra",
+        "https://sdelanounas.ru/blogs/180367/"
+      ]
+    },
+    "2026-12-24:pm": {
+      "post_id": 433,
+      "sent_at": "2026-12-24T14:17:05+00:00",
+      "slot": "pm",
+      "visual": "link_preview",
+      "items": [
+        "https://sdelanounas.ru/blogs/180358/",
+        "https://tonar.info/news/tonar-sl4-23---otvet-na-novye-pravila",
         "https://sdelanounas.ru/blogs/180367/"
       ]
     }
