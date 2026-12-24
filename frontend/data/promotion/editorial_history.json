@@ -1317,6 +1317,16 @@
       "status": "published",
       "public_url": "https://sdelanounas.ru/blogs/add/?BlogAdd=3121514353",
       "published_at": "2026-12-22T16:50:14+00:00"
+    },
+    {
+      "target_id": "truckmix-publishing",
+      "target_name": "TRUCKmix.ru",
+      "item_key": "knowledge:shtraf-za-peregruz",
+      "title": "Штраф за перегруз грузовика в 2026 году: суммы по статье 12.21.1 КоАП",
+      "source_url": "https://spec-avtoportal.ru/knowledge/shtraf-za-peregruz/?utm_source=truckmix-publishing&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=shtraf-za-peregruz",
+      "result_url": "https://truckmix.ru/publication/update/30750",
+      "submitted_at": "2026-12-24T16:43:47+00:00",
+      "status": "verified_in_author_cabinet"
     }
   ]
 }
