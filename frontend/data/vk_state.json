@@ -4379,6 +4379,27 @@
       "sent_at": "2026-12-23T14:14:52+00:00",
       "title": "750 седельных тягачей Dongfeng GX поставлено группе компаний «Трак Радар» для программы партнерского лизинга",
       "slug": "750-sedelnyh-tyagachey-dongfeng-gx-postavleno-gruppe-kompaniy-trak-radar-e1fb4520"
+    },
+    "https://sdelanounas.ru/blogs/180369/": {
+      "digest_id": "2026-12-24:am",
+      "post_id": 431,
+      "sent_at": "2026-12-24T10:07:19+00:00",
+      "title": "КУМЗ освоил полный цикл производства кованых алюминиевых дисков 22,5×11,75″ для грузовиков",
+      "slug": "kumz-osvoil-polnyy-tsikl-proizvodstva-kovanyh-alyuminievyh-diskov-22-511-a50aed0e"
+    },
+    "https://comautotrans.moscow/tpost/x5jegcunn1-predstavte-svoyu-kompaniyu-na-comautotra": {
+      "digest_id": "2026-12-24:am",
+      "post_id": 431,
+      "sent_at": "2026-12-24T10:07:19+00:00",
+      "title": "Представьте свою компанию на ComAutoTrans 2027 выгодно",
+      "slug": "predstavte-svoyu-kompaniyu-na-comautotrans-2027-vygodno-1d2ce643"
+    },
+    "https://sdelanounas.ru/blogs/180367/": {
+      "digest_id": "2026-12-24:am",
+      "post_id": 431,
+      "sent_at": "2026-12-24T10:07:19+00:00",
+      "title": "300 л.с. и 18 метров: Спустя 30 лет в российский миллионник вернулись автобусы-«гармошки»",
+      "slug": "300-l-s-i-18-metrov-spustya-30-let-v-rossiyskiy-millionnik-vernulis-avto-7d113eae"
     }
   },
   "digests": {
@@ -5696,6 +5717,17 @@
         "https://sdelanounas.ru/blogs/180344/",
         "https://nefaz.ru/news/ne-tol-ko-pravila-no-i-tvorchestvo",
         "https://truckmix.ru/news/750-sedelnih-tyagachei-dongfeng-gx-postavleno-gryppe-kompanii-trak-radar-dlya-programmi-partnerskogo-lizinga"
+      ]
+    },
+    "2026-12-24:am": {
+      "post_id": 431,
+      "sent_at": "2026-12-24T10:07:19+00:00",
+      "slot": "am",
+      "visual": "link_preview",
+      "items": [
+        "https://sdelanounas.ru/blogs/180369/",
+        "https://comautotrans.moscow/tpost/x5jegcunn1-predstavte-svoyu-kompaniyu-na-comautotra",
+        "https://sdelanounas.ru/blogs/180367/"
       ]
     }
   }
