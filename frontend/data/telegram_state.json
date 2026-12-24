@@ -5346,20 +5346,30 @@
       "sent_at": "2026-12-23T14:10:00+00:00",
       "title": "Не только правила, но и творчество",
       "slug": "ne-tolko-pravila-no-i-tvorchestvo-aa174fe7"
+    },
+    "https://sdelanounas.ru/blogs/180367/": {
+      "digest_id": "2026-12-24:am",
+      "message_id": 1990,
+      "sent_at": "2026-12-24T10:07:11+00:00",
+      "title": "300 л.с. и 18 метров: Спустя 30 лет в российский миллионник вернулись автобусы-«гармошки»",
+      "slug": "300-l-s-i-18-metrov-spustya-30-let-v-rossiyskiy-millionnik-vernulis-avto-7d113eae"
+    },
+    "https://comautotrans.moscow/tpost/x5jegcunn1-predstavte-svoyu-kompaniyu-na-comautotra": {
+      "digest_id": "2026-12-24:am",
+      "message_id": 1990,
+      "sent_at": "2026-12-24T10:07:11+00:00",
+      "title": "Представьте свою компанию на ComAutoTrans 2027 выгодно",
+      "slug": "predstavte-svoyu-kompaniyu-na-comautotrans-2027-vygodno-1d2ce643"
+    },
+    "https://sdelanounas.ru/blogs/180369/": {
+      "digest_id": "2026-12-24:am",
+      "message_id": 1990,
+      "sent_at": "2026-12-24T10:07:11+00:00",
+      "title": "КУМЗ освоил полный цикл производства кованых алюминиевых дисков 22,5×11,75″ для грузовиков",
+      "slug": "kumz-osvoil-polnyy-tsikl-proizvodstva-kovanyh-alyuminievyh-diskov-22-511-a50aed0e"
     }
   },
   "digests": {
-    "2026-12-01:am": {
-      "message_id": 1872,
-      "sent_at": "2026-12-01T07:12:28+00:00",
-      "slot": "am",
-      "items": [
-        "https://sdelanounas.ru/blogs/179745/",
-        "https://www.globaltrailermag.com/scully-rsv-adds-battery-electric-refrigeration/",
-        "https://www.globaltrailermag.com/value-engineered/"
-      ],
-      "visual": "visual"
-    },
     "2026-12-03:am": {
       "message_id": 1882,
       "sent_at": "2026-12-03T07:58:33+00:00",
@@ -5676,6 +5686,17 @@
         "https://sdelanounas.ru/blogs/180344/",
         "https://sdelanounas.ru/blogs/180342/",
         "https://nefaz.ru/news/ne-tol-ko-pravila-no-i-tvorchestvo"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-24:am": {
+      "message_id": 1990,
+      "sent_at": "2026-12-24T10:07:11+00:00",
+      "slot": "am",
+      "items": [
+        "https://sdelanounas.ru/blogs/180367/",
+        "https://comautotrans.moscow/tpost/x5jegcunn1-predstavte-svoyu-kompaniyu-na-comautotra",
+        "https://sdelanounas.ru/blogs/180369/"
       ],
       "visual": "visual"
     }
