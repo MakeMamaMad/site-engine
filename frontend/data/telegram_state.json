@@ -5348,9 +5348,9 @@
       "slug": "ne-tolko-pravila-no-i-tvorchestvo-aa174fe7"
     },
     "https://sdelanounas.ru/blogs/180367/": {
-      "digest_id": "2026-12-24:am",
-      "message_id": 1990,
-      "sent_at": "2026-12-24T10:07:11+00:00",
+      "digest_id": "2026-12-24:pm",
+      "message_id": 1991,
+      "sent_at": "2026-12-24T14:11:33+00:00",
       "title": "300 л.с. и 18 метров: Спустя 30 лет в российский миллионник вернулись автобусы-«гармошки»",
       "slug": "300-l-s-i-18-metrov-spustya-30-let-v-rossiyskiy-millionnik-vernulis-avto-7d113eae"
     },
@@ -5367,20 +5367,23 @@
       "sent_at": "2026-12-24T10:07:11+00:00",
       "title": "КУМЗ освоил полный цикл производства кованых алюминиевых дисков 22,5×11,75″ для грузовиков",
       "slug": "kumz-osvoil-polnyy-tsikl-proizvodstva-kovanyh-alyuminievyh-diskov-22-511-a50aed0e"
+    },
+    "https://tonar.info/news/tonar-sl4-23---otvet-na-novye-pravila": {
+      "digest_id": "2026-12-24:pm",
+      "message_id": 1991,
+      "sent_at": "2026-12-24T14:11:33+00:00",
+      "title": "Тонар SL4-23 - ответ на новые правила",
+      "slug": "tonar-sl4-23-otvet-na-novye-pravila-29cc248e"
+    },
+    "https://sdelanounas.ru/blogs/180358/": {
+      "digest_id": "2026-12-24:pm",
+      "message_id": 1991,
+      "sent_at": "2026-12-24T14:11:33+00:00",
+      "title": "«Кордиант» выпустил шины для грузовиков, самосвалов и бетоносмесителей",
+      "slug": "kordiant-vypustil-shiny-dlya-gruzovikov-samosvalov-i-betonosmesiteley-7d0b2be7"
     }
   },
   "digests": {
-    "2026-12-03:am": {
-      "message_id": 1882,
-      "sent_at": "2026-12-03T07:58:33+00:00",
-      "slot": "am",
-      "items": [
-        "https://nefaz.ru/news/ot-praktiki-k-professii",
-        "https://www.globaltrailermag.com/bailey-international-appoints-ceo/",
-        "https://sdelanounas.ru/blogs/179770/"
-      ],
-      "visual": "visual"
-    },
     "2026-12-03:pm": {
       "message_id": 1886,
       "sent_at": "2026-12-03T17:18:31+00:00",
@@ -5697,6 +5700,17 @@
         "https://sdelanounas.ru/blogs/180367/",
         "https://comautotrans.moscow/tpost/x5jegcunn1-predstavte-svoyu-kompaniyu-na-comautotra",
         "https://sdelanounas.ru/blogs/180369/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-24:pm": {
+      "message_id": 1991,
+      "sent_at": "2026-12-24T14:11:33+00:00",
+      "slot": "pm",
+      "items": [
+        "https://tonar.info/news/tonar-sl4-23---otvet-na-novye-pravila",
+        "https://sdelanounas.ru/blogs/180358/",
+        "https://sdelanounas.ru/blogs/180367/"
       ],
       "visual": "visual"
     }
