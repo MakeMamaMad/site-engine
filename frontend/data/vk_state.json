@@ -4467,6 +4467,27 @@
       "sent_at": "2026-12-25T10:16:36+00:00",
       "title": "Генеральный директор ПАО «НЕФАЗ» оценил итоги модернизации Нефтекамского машиностроительного колледжа",
       "slug": "generalnyy-direktor-pao-nefaz-otsenil-itogi-modernizatsii-neftekamskogo-206e8b11"
+    },
+    "https://nefaz.ru/news/10-let-so-dnya-vypuska-pervogo-shassi": {
+      "digest_id": "2026-12-25:pm",
+      "post_id": 439,
+      "sent_at": "2026-12-25T14:13:57+00:00",
+      "title": "10 лет со дня выпуска первого шасси",
+      "slug": "10-let-so-dnya-vypuska-pervogo-shassi-53d9c36e"
+    },
+    "https://sdelanounas.ru/blogs/180430/": {
+      "digest_id": "2026-12-25:pm",
+      "post_id": 439,
+      "sent_at": "2026-12-25T14:13:57+00:00",
+      "title": "420-сильный мотор из России: новый 30-тонный самосвал МоАЗ-75070 прошёл испытания в карьере",
+      "slug": "420-silnyy-motor-iz-rossii-novyy-30-tonnyy-samosval-moaz-75070-proshel-i-be3fac49"
+    },
+    "https://truckmix.ru/news/wagnermaier-podvel-itogi-sotrydnichestva-s-asmap-perevozchikam-postavlen-751-polypricep": {
+      "digest_id": "2026-12-25:pm",
+      "post_id": 439,
+      "sent_at": "2026-12-25T14:13:57+00:00",
+      "title": "Wagnermaier подвел итоги сотрудничества с АСМАП:  перевозчикам поставлен 751 полуприцеп",
+      "slug": "wagnermaier-podvel-itogi-sotrudnichestva-s-asmap-perevozchikam-postavlen-296469e9"
     }
   },
   "digests": {
@@ -5817,6 +5838,17 @@
         "https://nefaz.ru/news/nefaz-v-muzee-goroda-novaya-ekspozitsiya",
         "https://sdelanounas.ru/blogs/180382/",
         "https://nefaz.ru/news/general-nyy-direktor-pao-nefaz-otsenil-itogi-modernizatsii-neftekamskogo-mashinostroitel-nogo-kolled"
+      ]
+    },
+    "2026-12-25:pm": {
+      "post_id": 439,
+      "sent_at": "2026-12-25T14:13:57+00:00",
+      "slot": "pm",
+      "visual": "link_preview",
+      "items": [
+        "https://nefaz.ru/news/10-let-so-dnya-vypuska-pervogo-shassi",
+        "https://sdelanounas.ru/blogs/180430/",
+        "https://truckmix.ru/news/wagnermaier-podvel-itogi-sotrydnichestva-s-asmap-perevozchikam-postavlen-751-polypricep"
       ]
     }
   }
