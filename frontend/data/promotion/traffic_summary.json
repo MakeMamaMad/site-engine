@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T22:04:30+00:00",
+  "updated_at": "2026-12-25T22:00:18+00:00",
   "counter_id": "106240080",
   "period": "7daysAgo..today",
   "status": "ok",
   "sources": [
+    {
+      "source": "telegram",
+      "medium": "social",
+      "campaign": "news",
+      "visits": 1,
+      "users": 1,
+      "bounce_rate": 0.0,
+      "page_depth": 1.0,
+      "avg_visit_duration_seconds": 25
+    },
     {
       "source": "trans-ru",
       "medium": "editorial",
@@ -17,8 +27,8 @@
     }
   ],
   "totals": {
-    "visits": 1,
-    "users": 1
+    "visits": 2,
+    "users": 2
   },
   "sampled": false,
   "sample_share": 1.0
