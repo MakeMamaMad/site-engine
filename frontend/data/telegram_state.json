@@ -3173,6 +3173,33 @@
       "slug": "nefaz-v-muzee-goroda-novaya-ekspozitsiya-a587b2e4",
       "kind": "news",
       "visual": "visual"
+    },
+    "https://sdelanounas.ru/blogs/180430/": {
+      "message_id": 1997,
+      "sent_at": "2026-12-25T14:12:53+00:00",
+      "site_url": "https://spec-avtoportal.ru/news/420-silnyy-motor-iz-rossii-novyy-30-tonnyy-samosval-moaz-75070-proshel-i-be3fac49/?utm_source=telegram&utm_medium=social&utm_campaign=news&utm_content=420-silnyy-motor-iz-rossii-novyy-30-tonnyy-samosval-moaz-75070-proshel-i-be3fac49",
+      "title": "420-сильный мотор из России: новый 30-тонный самосвал МоАЗ-75070 прошёл испытания в карьере",
+      "slug": "420-silnyy-motor-iz-rossii-novyy-30-tonnyy-samosval-moaz-75070-proshel-i-be3fac49",
+      "kind": "news",
+      "visual": "visual"
+    },
+    "https://nefaz.ru/news/10-let-so-dnya-vypuska-pervogo-shassi": {
+      "message_id": 1998,
+      "sent_at": "2026-12-25T14:12:54+00:00",
+      "site_url": "https://spec-avtoportal.ru/news/10-let-so-dnya-vypuska-pervogo-shassi-53d9c36e/?utm_source=telegram&utm_medium=social&utm_campaign=news&utm_content=10-let-so-dnya-vypuska-pervogo-shassi-53d9c36e",
+      "title": "10 лет со дня выпуска первого шасси",
+      "slug": "10-let-so-dnya-vypuska-pervogo-shassi-53d9c36e",
+      "kind": "news",
+      "visual": "visual"
+    },
+    "https://truckmix.ru/news/wagnermaier-podvel-itogi-sotrydnichestva-s-asmap-perevozchikam-postavlen-751-polypricep": {
+      "message_id": 1999,
+      "sent_at": "2026-12-25T14:12:55+00:00",
+      "site_url": "https://spec-avtoportal.ru/news/wagnermaier-podvel-itogi-sotrudnichestva-s-asmap-perevozchikam-postavlen-296469e9/?utm_source=telegram&utm_medium=social&utm_campaign=news&utm_content=wagnermaier-podvel-itogi-sotrudnichestva-s-asmap-perevozchikam-postavlen-296469e9",
+      "title": "Wagnermaier подвел итоги сотрудничества с АСМАП:  перевозчикам поставлен 751 полуприцеп",
+      "slug": "wagnermaier-podvel-itogi-sotrudnichestva-s-asmap-perevozchikam-postavlen-296469e9",
+      "kind": "news",
+      "visual": "visual"
     }
   },
   "digested": {

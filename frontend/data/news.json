@@ -1,6 +1,60 @@
 [
   {
     "source": "Сделано у нас — российское производство техники",
+    "title": "420-сильный мотор из России: новый 30-тонный самосвал МоАЗ-75070 прошёл испытания в карьере",
+    "link": "https://sdelanounas.ru/blogs/180430/",
+    "summary": "В карьерах со сложным рельефом, где обычные дорожные самосвалы вязнут по ступицы, а гигантским карьерным попросту не развернуться, работают специальные",
+    "content": "",
+    "image": "https://sdelanounas.ru/i/1/8/0/x1200_180430.jpeg",
+    "published_at": "2026-12-25T13:18:26+00:00",
+    "domain": "sdelanounas.ru",
+    "tags": [
+      "российское производство",
+      "грузовики",
+      "спецтехника"
+    ],
+    "category": "Производители грузовиков/моторов",
+    "id": "be3fac4994c3",
+    "slug": "420-silnyy-motor-iz-rossii-novyy-30-tonnyy-samosval-moaz-75070-proshel-i-be3fac49"
+  },
+  {
+    "source": "НЕФАЗ — новости",
+    "title": "10 лет со дня выпуска первого шасси",
+    "link": "https://nefaz.ru/news/10-let-so-dnya-vypuska-pervogo-shassi",
+    "summary": "25 декабря в цехе сборки автобусных шасси № 29 звучали аплодисменты: в канун Нового года на «НЕФАЗе» отпраздновали 10 летие со дня выпуска первого автобусного",
+    "content": "",
+    "image": "https://nefaz.ru/api/images?key=news-cover-draft-262c6bbb_3c3a_43de_88b4_e43ecddb7813&amp;v=74d21291-b851-4e18-8a13-c84b79e716af",
+    "published_at": "2026-12-25T12:20:35.615000+00:00",
+    "domain": "nefaz.ru",
+    "tags": [
+      "нефаз",
+      "российское производство",
+      "прицепы"
+    ],
+    "partner": false,
+    "id": "53d9c36ecd6f",
+    "slug": "10-let-so-dnya-vypuska-pervogo-shassi-53d9c36e"
+  },
+  {
+    "source": "TRUCKMIX — новости спецтехники и грузового транспорта",
+    "title": "Wagnermaier подвел итоги сотрудничества с АСМАП:  перевозчикам поставлен 751 полуприцеп",
+    "link": "https://truckmix.ru/news/wagnermaier-podvel-itogi-sotrydnichestva-s-asmap-perevozchikam-postavlen-751-polypricep",
+    "summary": "За прошедший год 28 компаний — членов Ассоциации международных автомобильных перевозчиков (АСМАП) приобрели 751 шторный полуприцеп Wagnermaier. Поставки осуществил эксклюзивный дистрибьютор производителя — Торговый дом «Каргономика»...",
+    "content": "",
+    "image": "https://truckmix.ru/images/publications/6/0/5/6b2e5c381a9a9.jpg",
+    "published_at": "2026-12-25T12:06:16+00:00",
+    "domain": "truckmix.ru",
+    "tags": [
+      "спецтехника",
+      "грузовики",
+      "прицепы",
+      "полуприцепы"
+    ],
+    "id": "296469e90df1",
+    "slug": "wagnermaier-podvel-itogi-sotrudnichestva-s-asmap-perevozchikam-postavlen-296469e9"
+  },
+  {
+    "source": "Сделано у нас — российское производство техники",
     "title": "41 манипулятор ИНМАН на шасси КАМАЗ от Мега Драйв для обслуживания дорог Москвы и области",
     "link": "https://sdelanounas.ru/blogs/180382/",
     "summary": "Компания «Мега Драйв» поставила крупную партию из 41 бортового автомобиля с крано-манипуляторной установкой ИНМАН ИМ 320 на шасси КАМАЗ-65115 московской компании, специализирующейся на содержании и обслуживании автомобильных дорог. \n <source srcset=\"https://sdelanounas.ru/i/c/2/r/d_c2RlbGFub3VuYXMucnUvdXBsb2Fkcy80LzEvNDEyMTE2MTc5ODEwNDQwMl9iaWcuanBlZz9fX2lkPTE4MDM4Mg==.webp 800w,https://sdelanounas.ru/i/c/2/r/m1_c2RlbGFub3VuYXMucnUvdXBsb2Fkcy80LzEvNDEyMTE2MTc5ODEwNDQwMl9iaWcuanBlZz9fX2lkPTE4MDM4Mg==.webp 600w,https://sdelanounas.ru/i/c/...",
@@ -49,9 +103,9 @@
       "прицепы"
     ],
     "partner": false,
-    "category": "Выставки",
     "id": "a587b2e4c122",
-    "slug": "nefaz-v-muzee-goroda-novaya-ekspozitsiya-a587b2e4"
+    "slug": "nefaz-v-muzee-goroda-novaya-ekspozitsiya-a587b2e4",
+    "category": "Выставки"
   },
   {
     "source": "ТОНАР — новости завода",
@@ -598,7 +652,7 @@
     "link": "https://uralaz.ru/media/news/az-ural-zavershaet-tretiy-etap-proekta-tsifrovoe-proizvodstvo-ural/",
     "summary": "Для АЗ «УРАЛ» цифровизация остаётся стратегическим приоритетом — предприятие последовательно переходит от ручного управления к управлению на основе данных.",
     "content": "",
-    "image": "https://uralaz.ru/upload/resize_cache/webp/iblock/565/yq3gvwckmqgmdhu30in9fvi536ccqt3y/news-photo-2026-12-16-(2).webp",
+    "image": "https://uralaz.ru/upload/iblock/565/yq3gvwckmqgmdhu30in9fvi536ccqt3y/news-photo-2026-12-16-(2).jpg",
     "published_at": "2026-12-16T05:52:34+00:00",
     "domain": "uralaz.ru",
     "tags": [
@@ -3296,7 +3350,7 @@
     "link": "https://uralaz.ru/media/news/avtomobilnyy-zavod-ural-novyy-etap-v-proizvodstve-klyuchevykh-uzlov-ot-fundamenta-do-opytnykh-obrazts/",
     "summary": "На Автомобильном заводе «УРАЛ» реализуется масштабный проект по созданию собственного производства ведущих мостов и передних осей для тяжёлых грузовиков и спецтехники.",
     "content": "",
-    "image": "https://uralaz.ru/upload/resize_cache/webp/iblock/cf8/05qjammmk2y9i127frh1hs021aqe6gef/photo_neews_2026_11_12-_4_.webp",
+    "image": "https://uralaz.ru/upload/resize_cache/webp/upload/iblock/cf8/05qjammmk2y9i127frh1hs021aqe6gef/photo_neews_2026_11_12-_4_.webp",
     "published_at": "2026-11-13T06:42:49+00:00",
     "domain": "uralaz.ru",
     "tags": [
@@ -3861,7 +3915,7 @@
     "link": "https://uralaz.ru/media/news/legenda-bezdorozhya-v-muzeyno-vystavochnom-tsentre-ural-poyavilsya-unikalnyy-snegobolotokhod-ural-59/",
     "summary": "Музейно-выставочный центр Автомобильного завода «УРАЛ» пополнился уникальным экспонатом — гусеничным снегоболотоходным транспортёром «Урал-5920».",
     "content": "",
-    "image": "https://uralaz.ru/upload/resize_cache/webp/iblock/aa5/oyyjjcoqhmvwrz2fgegcjhr3in32jfor/photo_news_2026_11_11.webp",
+    "image": "https://uralaz.ru/upload/resize_cache/webp/upload/iblock/aa5/oyyjjcoqhmvwrz2fgegcjhr3in32jfor/photo_news_2026_11_11.webp",
     "published_at": "2026-11-09T09:00:00+00:00",
     "domain": "uralaz.ru",
     "tags": [
@@ -4975,7 +5029,7 @@
     "link": "https://uralaz.ru/media/news/komanda-ural-motorsport-zavershila-sezon-trak-triala-/",
     "summary": "Команда URAL MOTORSPORT завершила сезон трак-триала тремя призовыми местами \nна финальном соревновании в Твери",
     "content": "",
-    "image": "https://uralaz.ru/upload/resize_cache/webp/iblock/ece/1byyo2zts2e2f3yof00vy43afeot3uks/photo_news_2026_10_27-_4_.webp",
+    "image": "https://uralaz.ru/upload/resize_cache/webp/upload/iblock/ece/1byyo2zts2e2f3yof00vy43afeot3uks/photo_news_2026_10_27-_4_.webp",
     "published_at": "2026-10-27T08:52:31+00:00",
     "domain": "uralaz.ru",
     "tags": [
@@ -5467,7 +5521,7 @@
     "link": "https://uralaz.ru/media/news/ural-motorsport-finishiroval-v-chisle-shesti-silneyshikh-na-bakhe-velikaya-step/",
     "summary": "Автоспортивная команда АЗ «УРАЛ» URAL MOTORSPORT успешно завершила финальный этап Чемпионата России по ралли-рейдам 2026 года – баху «Великая степь».",
     "content": "",
-    "image": "https://uralaz.ru/upload/resize_cache/webp/iblock/df7/4ms1ka9shd5sz47q0la8o12qk1lksl4n/photo_news_2026_10_19-_9_.webp",
+    "image": "https://uralaz.ru/upload/resize_cache/webp/upload/iblock/df7/4ms1ka9shd5sz47q0la8o12qk1lksl4n/photo_news_2026_10_19-_9_.webp",
     "published_at": "2026-10-19T16:21:08+00:00",
     "domain": "uralaz.ru",
     "tags": [
@@ -5985,7 +6039,7 @@
     "link": "https://uralaz.ru/media/news/ural-motorsport-poboretsya-za-titul-tsar-gory-2026/",
     "summary": "24–25 октября в Твери команда URAL MOTORSPORT выступит на межрегиональных соревнованиях по трак-триалу и джип-триалу «Царь горы — 2026»",
     "content": "",
-    "image": "https://uralaz.ru/upload/resize_cache/webp/iblock/fd1/6nl90rcvcv4icia5wltqrlu8zofvdg96/TSar-gory_gorizont-2.webp",
+    "image": "https://uralaz.ru/upload/resize_cache/webp/upload/iblock/fd1/6nl90rcvcv4icia5wltqrlu8zofvdg96/TSar-gory_gorizont-2.webp",
     "published_at": "2026-10-14T11:17:57+00:00",
     "domain": "uralaz.ru",
     "tags": [
@@ -32370,7 +32424,7 @@
     "link": "https://uralaz.ru/media/news/uralpozhzashchita-5-let-na-strazhe-bezopasnosti/",
     "summary": "ООО «УралПожЗащита» отмечает свой первый юбилей — 5 лет со дня основания",
     "content": "",
-    "image": "https://uralaz.ru/upload/resize_cache/webp/iblock/ea2/0g7nnwxg4chcaexrar551h5ermqic398/b200K4244.webp",
+    "image": "https://uralaz.ru/upload/resize_cache/webp/upload/iblock/ea2/0g7nnwxg4chcaexrar551h5ermqic398/b200K4244.webp",
     "published_at": "2015-07-17T09:00:00+00:00",
     "domain": "uralaz.ru",
     "tags": [
