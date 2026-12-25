@@ -4446,6 +4446,27 @@
       "sent_at": "2026-12-24T14:17:05+00:00",
       "title": "Тонар SL4-23 - ответ на новые правила",
       "slug": "tonar-sl4-23-otvet-na-novye-pravila-29cc248e"
+    },
+    "https://nefaz.ru/news/nefaz-v-muzee-goroda-novaya-ekspozitsiya": {
+      "digest_id": "2026-12-25:am",
+      "post_id": 438,
+      "sent_at": "2026-12-25T10:16:36+00:00",
+      "title": "«НЕФАЗ» в музее города: новая экспозиция",
+      "slug": "nefaz-v-muzee-goroda-novaya-ekspozitsiya-a587b2e4"
+    },
+    "https://sdelanounas.ru/blogs/180382/": {
+      "digest_id": "2026-12-25:am",
+      "post_id": 438,
+      "sent_at": "2026-12-25T10:16:36+00:00",
+      "title": "41 манипулятор ИНМАН на шасси КАМАЗ от Мега Драйв для обслуживания дорог Москвы и области",
+      "slug": "41-manipulyator-inman-na-shassi-kamaz-ot-mega-drayv-dlya-obsluzhivaniya-d191c1f1"
+    },
+    "https://nefaz.ru/news/general-nyy-direktor-pao-nefaz-otsenil-itogi-modernizatsii-neftekamskogo-mashinostroitel-nogo-kolled": {
+      "digest_id": "2026-12-25:am",
+      "post_id": 438,
+      "sent_at": "2026-12-25T10:16:36+00:00",
+      "title": "Генеральный директор ПАО «НЕФАЗ» оценил итоги модернизации Нефтекамского машиностроительного колледжа",
+      "slug": "generalnyy-direktor-pao-nefaz-otsenil-itogi-modernizatsii-neftekamskogo-206e8b11"
     }
   },
   "digests": {
@@ -5785,6 +5806,17 @@
         "https://sdelanounas.ru/blogs/180358/",
         "https://tonar.info/news/tonar-sl4-23---otvet-na-novye-pravila",
         "https://sdelanounas.ru/blogs/180367/"
+      ]
+    },
+    "2026-12-25:am": {
+      "post_id": 438,
+      "sent_at": "2026-12-25T10:16:36+00:00",
+      "slot": "am",
+      "visual": "link_preview",
+      "items": [
+        "https://nefaz.ru/news/nefaz-v-muzee-goroda-novaya-ekspozitsiya",
+        "https://sdelanounas.ru/blogs/180382/",
+        "https://nefaz.ru/news/general-nyy-direktor-pao-nefaz-otsenil-itogi-modernizatsii-neftekamskogo-mashinostroitel-nogo-kolled"
       ]
     }
   }
