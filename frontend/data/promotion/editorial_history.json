@@ -1301,7 +1301,7 @@
       "category_id": "149",
       "submitted_at": "2026-12-21T19:01:27+00:00",
       "status": "submitted",
-      "last_public_check_at": "2026-12-25T15:59:26+00:00",
+      "last_public_check_at": "2026-12-25T16:38:06+00:00",
       "public_status": "pending",
       "public_check_detail": "HTTPError"
     },
@@ -1329,6 +1329,21 @@
       "status": "verified_in_author_cabinet",
       "last_public_check_at": "2026-12-25T15:59:26+00:00",
       "public_status": "pending"
+    },
+    {
+      "target_id": "sdelanounas",
+      "target_name": "Сделано у нас",
+      "item_key": "news:53d9c36ecd6f",
+      "title": "10 лет со дня выпуска первого шасси",
+      "source_url": "https://spec-avtoportal.ru/news/10-let-so-dnya-vypuska-pervogo-shassi-53d9c36e/?utm_source=sdelanounas&utm_medium=editorial&utm_campaign=industry_promotion&utm_content=10-let-so-dnya-vypuska-pervogo-shassi-53d9c36e",
+      "result_url": "https://sdelanounas.ru/yandexmaps/addPoint/?id=180443",
+      "category_id": "149",
+      "submitted_at": "2026-12-25T16:38:06+00:00",
+      "status": "published",
+      "last_public_check_at": "2026-12-25T16:38:06+00:00",
+      "public_status": "published",
+      "public_url": "https://sdelanounas.ru/blogs/180443/",
+      "published_at": "2026-12-25T16:38:08+00:00"
     }
   ]
 }
