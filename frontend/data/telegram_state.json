@@ -5408,20 +5408,30 @@
       "sent_at": "2026-12-24T14:11:33+00:00",
       "title": "«Кордиант» выпустил шины для грузовиков, самосвалов и бетоносмесителей",
       "slug": "kordiant-vypustil-shiny-dlya-gruzovikov-samosvalov-i-betonosmesiteley-7d0b2be7"
+    },
+    "https://nefaz.ru/news/general-nyy-direktor-pao-nefaz-otsenil-itogi-modernizatsii-neftekamskogo-mashinostroitel-nogo-kolled": {
+      "digest_id": "2026-12-25:am",
+      "message_id": 1995,
+      "sent_at": "2026-12-25T10:13:37+00:00",
+      "title": "Генеральный директор ПАО «НЕФАЗ» оценил итоги модернизации Нефтекамского машиностроительного колледжа",
+      "slug": "generalnyy-direktor-pao-nefaz-otsenil-itogi-modernizatsii-neftekamskogo-206e8b11"
+    },
+    "https://nefaz.ru/news/nefaz-v-muzee-goroda-novaya-ekspozitsiya": {
+      "digest_id": "2026-12-25:am",
+      "message_id": 1995,
+      "sent_at": "2026-12-25T10:13:37+00:00",
+      "title": "«НЕФАЗ» в музее города: новая экспозиция",
+      "slug": "nefaz-v-muzee-goroda-novaya-ekspozitsiya-a587b2e4"
+    },
+    "https://sdelanounas.ru/blogs/180382/": {
+      "digest_id": "2026-12-25:am",
+      "message_id": 1995,
+      "sent_at": "2026-12-25T10:13:37+00:00",
+      "title": "41 манипулятор ИНМАН на шасси КАМАЗ от Мега Драйв для обслуживания дорог Москвы и области",
+      "slug": "41-manipulyator-inman-na-shassi-kamaz-ot-mega-drayv-dlya-obsluzhivaniya-d191c1f1"
     }
   },
   "digests": {
-    "2026-12-03:pm": {
-      "message_id": 1886,
-      "sent_at": "2026-12-03T17:18:31+00:00",
-      "slot": "pm",
-      "items": [
-        "https://sdelanounas.ru/blogs/179833/",
-        "https://www.globaltrailermag.com/cargobull-north-america-appoints-vp/",
-        "https://sdelanounas.ru/blogs/179839/"
-      ],
-      "visual": "visual"
-    },
     "2026-12-04:pm": {
       "message_id": 1888,
       "sent_at": "2026-12-04T22:34:19+00:00",
@@ -5738,6 +5748,17 @@
         "https://tonar.info/news/tonar-sl4-23---otvet-na-novye-pravila",
         "https://sdelanounas.ru/blogs/180358/",
         "https://sdelanounas.ru/blogs/180367/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-25:am": {
+      "message_id": 1995,
+      "sent_at": "2026-12-25T10:13:37+00:00",
+      "slot": "am",
+      "items": [
+        "https://nefaz.ru/news/general-nyy-direktor-pao-nefaz-otsenil-itogi-modernizatsii-neftekamskogo-mashinostroitel-nogo-kolled",
+        "https://nefaz.ru/news/nefaz-v-muzee-goroda-novaya-ekspozitsiya",
+        "https://sdelanounas.ru/blogs/180382/"
       ],
       "visual": "visual"
     }
