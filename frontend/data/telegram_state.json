@@ -5465,20 +5465,30 @@
       "sent_at": "2026-12-25T10:13:37+00:00",
       "title": "41 манипулятор ИНМАН на шасси КАМАЗ от Мега Драйв для обслуживания дорог Москвы и области",
       "slug": "41-manipulyator-inman-na-shassi-kamaz-ot-mega-drayv-dlya-obsluzhivaniya-d191c1f1"
+    },
+    "https://nefaz.ru/news/10-let-so-dnya-vypuska-pervogo-shassi": {
+      "digest_id": "2026-12-26:am",
+      "message_id": 2001,
+      "sent_at": "2026-12-26T09:44:53+00:00",
+      "title": "10 лет со дня выпуска первого шасси",
+      "slug": "10-let-so-dnya-vypuska-pervogo-shassi-53d9c36e"
+    },
+    "https://sdelanounas.ru/blogs/180430/": {
+      "digest_id": "2026-12-26:am",
+      "message_id": 2001,
+      "sent_at": "2026-12-26T09:44:53+00:00",
+      "title": "420-сильный мотор из России: новый 30-тонный самосвал МоАЗ-75070 прошёл испытания в карьере",
+      "slug": "420-silnyy-motor-iz-rossii-novyy-30-tonnyy-samosval-moaz-75070-proshel-i-be3fac49"
+    },
+    "https://truckmix.ru/news/wagnermaier-podvel-itogi-sotrydnichestva-s-asmap-perevozchikam-postavlen-751-polypricep": {
+      "digest_id": "2026-12-26:am",
+      "message_id": 2001,
+      "sent_at": "2026-12-26T09:44:53+00:00",
+      "title": "Wagnermaier подвел итоги сотрудничества с АСМАП:  перевозчикам поставлен 751 полуприцеп",
+      "slug": "wagnermaier-podvel-itogi-sotrudnichestva-s-asmap-perevozchikam-postavlen-296469e9"
     }
   },
   "digests": {
-    "2026-12-05:am": {
-      "message_id": 1889,
-      "sent_at": "2026-12-05T07:44:15+00:00",
-      "slot": "am",
-      "items": [
-        "https://sdelanounas.ru/blogs/179839/",
-        "https://nefaz.ru/news/nagrady-ko-dnyu-rabotnika-promyshlennosti-respubliki-bashkortostan",
-        "https://sdelanounas.ru/blogs/179833/"
-      ],
-      "visual": "visual"
-    },
     "2026-12-07:pm": {
       "message_id": 1894,
       "sent_at": "2026-12-07T22:13:49+00:00",
@@ -5795,6 +5805,17 @@
         "https://nefaz.ru/news/nefaz-v-muzee-goroda-novaya-ekspozitsiya",
         "https://comautotrans.moscow/tpost/x5jegcunn1-predstavte-svoyu-kompaniyu-na-comautotra",
         "https://sdelanounas.ru/blogs/180358/"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-26:am": {
+      "message_id": 2001,
+      "sent_at": "2026-12-26T09:44:53+00:00",
+      "slot": "am",
+      "items": [
+        "https://nefaz.ru/news/10-let-so-dnya-vypuska-pervogo-shassi",
+        "https://sdelanounas.ru/blogs/180430/",
+        "https://truckmix.ru/news/wagnermaier-podvel-itogi-sotrydnichestva-s-asmap-perevozchikam-postavlen-751-polypricep"
       ],
       "visual": "visual"
     }
