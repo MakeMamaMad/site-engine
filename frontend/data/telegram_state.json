@@ -5467,9 +5467,9 @@
       "slug": "41-manipulyator-inman-na-shassi-kamaz-ot-mega-drayv-dlya-obsluzhivaniya-d191c1f1"
     },
     "https://nefaz.ru/news/10-let-so-dnya-vypuska-pervogo-shassi": {
-      "digest_id": "2026-12-26:am",
-      "message_id": 2001,
-      "sent_at": "2026-12-26T09:44:53+00:00",
+      "digest_id": "2026-12-26:pm",
+      "message_id": 2002,
+      "sent_at": "2026-12-26T13:33:42+00:00",
       "title": "10 лет со дня выпуска первого шасси",
       "slug": "10-let-so-dnya-vypuska-pervogo-shassi-53d9c36e"
     },
@@ -5481,25 +5481,21 @@
       "slug": "420-silnyy-motor-iz-rossii-novyy-30-tonnyy-samosval-moaz-75070-proshel-i-be3fac49"
     },
     "https://truckmix.ru/news/wagnermaier-podvel-itogi-sotrydnichestva-s-asmap-perevozchikam-postavlen-751-polypricep": {
-      "digest_id": "2026-12-26:am",
-      "message_id": 2001,
-      "sent_at": "2026-12-26T09:44:53+00:00",
+      "digest_id": "2026-12-26:pm",
+      "message_id": 2002,
+      "sent_at": "2026-12-26T13:33:42+00:00",
       "title": "Wagnermaier подвел итоги сотрудничества с АСМАП:  перевозчикам поставлен 751 полуприцеп",
       "slug": "wagnermaier-podvel-itogi-sotrudnichestva-s-asmap-perevozchikam-postavlen-296469e9"
+    },
+    "https://sdelanounas.ru/blogs/180442/": {
+      "digest_id": "2026-12-26:pm",
+      "message_id": 2002,
+      "sent_at": "2026-12-26T13:33:42+00:00",
+      "title": "ПАО \"КАМАЗ\"",
+      "slug": "pao-kamaz-2e941049"
     }
   },
   "digests": {
-    "2026-12-07:pm": {
-      "message_id": 1894,
-      "sent_at": "2026-12-07T22:13:49+00:00",
-      "slot": "pm",
-      "items": [
-        "https://www.globaltrailermag.com/bernard-krone-on-the-future-of-trailer-technology/",
-        "https://sdelanounas.ru/blogs/179922/",
-        "https://sdelanounas.ru/blogs/179921/"
-      ],
-      "visual": "visual"
-    },
     "2026-12-08:am": {
       "message_id": 1897,
       "sent_at": "2026-12-08T05:22:25+00:00",
@@ -5816,6 +5812,17 @@
         "https://nefaz.ru/news/10-let-so-dnya-vypuska-pervogo-shassi",
         "https://sdelanounas.ru/blogs/180430/",
         "https://truckmix.ru/news/wagnermaier-podvel-itogi-sotrydnichestva-s-asmap-perevozchikam-postavlen-751-polypricep"
+      ],
+      "visual": "visual"
+    },
+    "2026-12-26:pm": {
+      "message_id": 2002,
+      "sent_at": "2026-12-26T13:33:42+00:00",
+      "slot": "pm",
+      "items": [
+        "https://sdelanounas.ru/blogs/180442/",
+        "https://truckmix.ru/news/wagnermaier-podvel-itogi-sotrydnichestva-s-asmap-perevozchikam-postavlen-751-polypricep",
+        "https://nefaz.ru/news/10-let-so-dnya-vypuska-pervogo-shassi"
       ],
       "visual": "visual"
     }
