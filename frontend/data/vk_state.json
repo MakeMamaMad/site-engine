@@ -4487,9 +4487,9 @@
       "slug": "nefaz-v-muzee-goroda-novaya-ekspozitsiya-a587b2e4"
     },
     "https://sdelanounas.ru/blogs/180382/": {
-      "digest_id": "2026-12-25:am",
-      "post_id": 438,
-      "sent_at": "2026-12-25T10:16:36+00:00",
+      "digest_id": "2026-12-26:pm",
+      "post_id": 445,
+      "sent_at": "2026-12-26T13:38:55+00:00",
       "title": "41 манипулятор ИНМАН на шасси КАМАЗ от Мега Драйв для обслуживания дорог Москвы и области",
       "slug": "41-manipulyator-inman-na-shassi-kamaz-ot-mega-drayv-dlya-obsluzhivaniya-d191c1f1"
     },
@@ -4501,16 +4501,16 @@
       "slug": "generalnyy-direktor-pao-nefaz-otsenil-itogi-modernizatsii-neftekamskogo-206e8b11"
     },
     "https://nefaz.ru/news/10-let-so-dnya-vypuska-pervogo-shassi": {
-      "digest_id": "2026-12-26:am",
-      "post_id": 443,
-      "sent_at": "2026-12-26T09:44:43+00:00",
+      "digest_id": "2026-12-26:pm",
+      "post_id": 445,
+      "sent_at": "2026-12-26T13:38:55+00:00",
       "title": "10 лет со дня выпуска первого шасси",
       "slug": "10-let-so-dnya-vypuska-pervogo-shassi-53d9c36e"
     },
     "https://sdelanounas.ru/blogs/180430/": {
-      "digest_id": "2026-12-25:pm",
-      "post_id": 439,
-      "sent_at": "2026-12-25T14:13:57+00:00",
+      "digest_id": "2026-12-26:pm",
+      "post_id": 445,
+      "sent_at": "2026-12-26T13:38:55+00:00",
       "title": "420-сильный мотор из России: новый 30-тонный самосвал МоАЗ-75070 прошёл испытания в карьере",
       "slug": "420-silnyy-motor-iz-rossii-novyy-30-tonnyy-samosval-moaz-75070-proshel-i-be3fac49"
     },
@@ -5899,6 +5899,17 @@
         "https://sdelanounas.ru/blogs/180442/",
         "https://nefaz.ru/news/10-let-so-dnya-vypuska-pervogo-shassi",
         "https://nefaz.ru/news/nefaz-v-muzee-goroda-novaya-ekspozitsiya"
+      ]
+    },
+    "2026-12-26:pm": {
+      "post_id": 445,
+      "sent_at": "2026-12-26T13:38:55+00:00",
+      "slot": "pm",
+      "visual": "link_preview",
+      "items": [
+        "https://nefaz.ru/news/10-let-so-dnya-vypuska-pervogo-shassi",
+        "https://sdelanounas.ru/blogs/180430/",
+        "https://sdelanounas.ru/blogs/180382/"
       ]
     }
   }
