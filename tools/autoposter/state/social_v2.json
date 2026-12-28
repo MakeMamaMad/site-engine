@@ -5348,6 +5348,32 @@
         }
       },
       "updated_at": "2026-12-28T11:14:42.860032+00:00"
+    },
+    "guide:specrazreshenie": {
+      "title": "Спецразрешение на тяжеловес: когда нужно и как получить",
+      "created_at": "2026-12-28T16:09:43.439512+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "AeZKO8etBGQ",
+          "url": "https://www.youtube.com/shorts/AeZKO8etBGQ",
+          "updated_at": "2026-12-28T16:09:43.439532+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "error",
+          "error": "Buffer API HTTP 429: {'errors': [{'message': \"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade You've hit your plan limit, but your project doesn't have to stop here. Top up with API credits and keep building: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy\", 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d', 'credits': {'balance': 0, 'purchaseLink': 'https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy'}}}]}",
+          "updated_at": "2026-12-28T16:10:07.356851+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "error",
+          "error": "Buffer API HTTP 429: {'errors': [{'message': \"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade You've hit your plan limit, but your project doesn't have to stop here. Top up with API credits and keep building: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy\", 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d', 'credits': {'balance': 0, 'purchaseLink': 'https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy'}}}]}",
+          "updated_at": "2026-12-28T16:10:15.748018+00:00"
+        }
+      },
+      "updated_at": "2026-12-28T16:10:15.748014+00:00"
     }
   }
 }
