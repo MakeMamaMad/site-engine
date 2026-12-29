@@ -5286,16 +5286,16 @@
           "platform": "tiktok",
           "status": "error",
           "error": "Buffer API HTTP 429: {'errors': [{'message': \"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade You've hit your plan limit, but your project doesn't have to stop here. Top up with API credits and keep building: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy\", 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d', 'credits': {'balance': 0, 'purchaseLink': 'https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy'}}}]}",
-          "updated_at": "2026-12-29T15:46:39.542185+00:00"
+          "updated_at": "2026-12-29T17:09:36.003237+00:00"
         },
         "instagram": {
           "platform": "instagram",
           "status": "error",
           "error": "Buffer API HTTP 429: {'errors': [{'message': \"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade You've hit your plan limit, but your project doesn't have to stop here. Top up with API credits and keep building: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy\", 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '30d', 'credits': {'balance': 0, 'purchaseLink': 'https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy'}}}]}",
-          "updated_at": "2026-12-29T15:46:39.668639+00:00"
+          "updated_at": "2026-12-29T17:09:36.069170+00:00"
         }
       },
-      "updated_at": "2026-12-29T15:46:39.668637+00:00"
+      "updated_at": "2026-12-29T17:09:36.069168+00:00"
     },
     "d191c1f1a6aa": {
       "title": "41 манипулятор ИНМАН на шасси КАМАЗ поставили для обслуживания дорог Москвы и области",
