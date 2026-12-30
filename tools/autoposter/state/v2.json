@@ -171,7 +171,8 @@
     "916d9385ebb5",
     "e1fb45209923",
     "79a4328aafbf",
-    "5c41b5c59d01"
+    "5c41b5c59d01",
+    "f773ace104bd"
   ],
   "renders": [
     {
@@ -1362,6 +1363,13 @@
       "slug": "sinotruk-planiruet-uvelichit-prodazhi-avtomobiley-do-560-tys-edinits-v-2-5c41b5c5",
       "title": "SINOTRUK планирует продажи свыше 560 тысяч автомобилей в 2027 году",
       "created_at": "2026-12-30T08:12:15.683077+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "f773ace104bd",
+      "slug": "god-bolshih-obeschaniy-chto-realno-zapustili-v-promyshlennosti-rossii-v-f773ace1",
+      "title": "Год больших обещаний: что реально запустили в промышленности России в 2026 году",
+      "created_at": "2026-12-30T14:06:34.173616+00:00",
       "format": "social-v2"
     }
   ]
