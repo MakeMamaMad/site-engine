@@ -1379,6 +1379,19 @@
       "status": "email_sent",
       "sent_at": "2026-12-29T15:24:02+00:00",
       "gmail_message_id": "1a2c266bcc7fb2ea"
+    },
+    {
+      "target_id": "logirus-editorial",
+      "target_name": "Logirus — новости логистики",
+      "slug": "gabarity-i-massy",
+      "title": "Габариты и массы автопоезда: основные пределы",
+      "site_url": "https://spec-avtoportal.ru/knowledge/gabarity-i-massy/?utm_source=logirus-editorial&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=gabarity-i-massy",
+      "contact": "news@logirus.ru",
+      "item_key": "knowledge:gabarity-i-massy",
+      "created_at": "2026-12-30T14:06:46+00:00",
+      "status": "email_sent",
+      "sent_at": "2026-12-30T14:06:47+00:00",
+      "gmail_message_id": "1a2c7465de27e4fc"
     }
   ]
 }
