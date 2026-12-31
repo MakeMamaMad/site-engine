@@ -5452,6 +5452,32 @@
         }
       },
       "updated_at": "2026-12-31T08:11:20.362004+00:00"
+    },
+    "8d5f17a76625": {
+      "title": "АЗ «УРАЛ» представил четыре модели на COMTRANS 2026",
+      "created_at": "2026-12-31T21:34:23.565670+00:00",
+      "platforms": {
+        "youtube": {
+          "platform": "youtube",
+          "status": "published",
+          "video_id": "7VC47qQzPV4",
+          "url": "https://www.youtube.com/shorts/7VC47qQzPV4",
+          "updated_at": "2026-12-31T21:34:23.565691+00:00"
+        },
+        "tiktok": {
+          "platform": "tiktok",
+          "status": "error",
+          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
+          "updated_at": "2026-12-31T21:34:23.737422+00:00"
+        },
+        "instagram": {
+          "platform": "instagram",
+          "status": "error",
+          "error": "Buffer API HTTP 401: {'errors': [{'message': 'Access token is not valid', 'extensions': {'code': 'UNAUTHENTICATED'}}]}",
+          "updated_at": "2026-12-31T21:34:23.857969+00:00"
+        }
+      },
+      "updated_at": "2026-12-31T21:34:23.857967+00:00"
     }
   }
 }
