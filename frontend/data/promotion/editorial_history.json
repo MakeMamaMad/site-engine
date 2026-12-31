@@ -1392,6 +1392,16 @@
       "status": "email_sent",
       "sent_at": "2026-12-30T14:06:47+00:00",
       "gmail_message_id": "1a2c7465de27e4fc"
+    },
+    {
+      "target_id": "truckmix-publishing",
+      "target_name": "TRUCKmix.ru",
+      "item_key": "knowledge:specrazreshenie-tyazhelovesnoe-ts",
+      "title": "Спецразрешение на тяжеловесный и крупногабаритный транспорт: когда нужно и как получить",
+      "source_url": "https://spec-avtoportal.ru/knowledge/specrazreshenie-tyazhelovesnoe-ts/?utm_source=truckmix-publishing&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=specrazreshenie-tyazhelovesnoe-ts",
+      "result_url": "https://truckmix.ru/publication/update/30759",
+      "submitted_at": "2026-12-31T17:27:57+00:00",
+      "status": "verified_in_author_cabinet"
     }
   ]
 }
