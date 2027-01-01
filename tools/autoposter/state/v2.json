@@ -176,7 +176,8 @@
     "testdrive:intro#4",
     "35f9c1609d10",
     "8d5f17a76625",
-    "f83704b1b5df"
+    "f83704b1b5df",
+    "cf688d1ebe4f"
   ],
   "renders": [
     {
@@ -1402,6 +1403,13 @@
       "slug": "comtrans-2026-resheniya-kotorye-ekonomyat-vashi-dengi-f83704b1",
       "title": "Comtrans 2026: решения, которые экономят ваши деньги",
       "created_at": "2027-01-01T06:32:35.206411+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "cf688d1ebe4f",
+      "slug": "den-mashinostroitelya-v-belarusi-v-2025-cf688d1e",
+      "title": "День машиностроителя в Беларуси: поздравление от завода «Спецавтотехника»",
+      "created_at": "2027-01-01T21:52:01.418641+00:00",
       "format": "social-v2"
     }
   ]
