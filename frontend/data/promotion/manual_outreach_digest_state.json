@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "date_moscow": "2027-01-02",
-  "sent_at": "2027-01-02T13:31:42+00:00",
-  "task_count": 13,
+  "sent_at": "2027-01-02T17:18:01+00:00",
+  "task_count": 14,
   "action_ids": [
     "editorial:mexzona:gabarity-i-massy",
     "editorial:mexzona:kak-razmestit-gruz-v-evrofure",
@@ -16,6 +16,7 @@
     "editorial:mexzona:registraciya-polupricepa",
     "editorial:mexzona:rezhim-truda-i-otdyha-voditelya",
     "editorial:mexzona:shtraf-apvgk-kak-obzhalovat",
+    "editorial:mexzona:shtraf-za-peregruz",
     "editorial:mexzona:tehnicheskoe-obsluzhivanie-polupricepa"
   ]
 }
