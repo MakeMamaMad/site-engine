@@ -177,7 +177,8 @@
     "35f9c1609d10",
     "8d5f17a76625",
     "f83704b1b5df",
-    "cf688d1ebe4f"
+    "cf688d1ebe4f",
+    "cf69a93dc596"
   ],
   "renders": [
     {
@@ -1410,6 +1411,13 @@
       "slug": "den-mashinostroitelya-v-belarusi-v-2025-cf688d1e",
       "title": "День машиностроителя в Беларуси: поздравление от завода «Спецавтотехника»",
       "created_at": "2027-01-01T21:52:01.418641+00:00",
+      "format": "social-v2"
+    },
+    {
+      "content_key": "cf69a93dc596",
+      "slug": "avtomobilnyy-zavod-ural-predstavil-novinki-na-vystavke-spetsmashekspo-20-cf69a93d",
+      "title": "АЗ «Урал» представил новинки на «СпецМашЭкспо-2026»",
+      "created_at": "2027-01-02T08:11:36.270942+00:00",
       "format": "social-v2"
     }
   ]
