@@ -1417,7 +1417,24 @@
       "updated_at": "2027-01-01T15:19:11+00:00",
       "sent_at": "2027-01-01T15:19:11+00:00",
       "gmail_message_id": "1a2d1d55df778a31"
+    },
+    {
+      "action_id": "editorial:rosacademtrans-ati:kreplenie-gruzov",
+      "channel": "email",
+      "target_id": "rosacademtrans-ati",
+      "target_name": "Агентство транспортной информации (Российская академия транспорта)",
+      "action": "send_editorial_email",
+      "contact": "ati@rosacademtrans.ru",
+      "status": "completed",
+      "reason": "Нужно отправить подготовленное редакционное предложение по email.",
+      "email_subject": "Материал для Агентство транспортной информации (Российская академия транспорта): Крепление грузов в полуприцепе: практический чек-лист",
+      "message": "Здравствуйте!\n\nМы развиваем СпецАвтоПортал — отраслевое медиа о грузовой и прицепной технике, эксплуатации, рынке и нормативных требованиях.\n\nПредлагаем редакции «Агентство транспортной информации (Российская академия транспорта)» рассмотреть оригинальный практический материал: «Крепление грузов в полуприцепе: практический чек-лист».\nХорошее крепление груза — это не просто «достаточно ремней». Надёжная схема учитывает массу и форму груза, направление возможного смещения, характеристики ремней, прочность точек крепления и саму структуру кузова.\n\nМатериал: https://spec-avtoportal.ru/knowledge/kreplenie-gruzov/?utm_source=rosacademtrans-ati&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=kreplenie-gruzov\n\nЕсли тема подходит вашей аудитории, готовы предоставить текст целиком и адаптировать его под требования редакции. Просим сохранить ссылку на СпецАвтоПортал как на источник материала.\n\nС уважением,\nРедакция SpecAvtoPortal\nОтраслевое медиа о грузовой и прицепной технике\nhttps://spec-avtoportal.ru/ · https://t.me/specavtoportal",
+      "tracking_url": "https://spec-avtoportal.ru/knowledge/kreplenie-gruzov/?utm_source=rosacademtrans-ati&utm_medium=editorial&utm_campaign=industry_editorial&utm_content=kreplenie-gruzov",
+      "created_at": "2027-01-02T13:34:53+00:00",
+      "updated_at": "2027-01-02T13:34:55+00:00",
+      "sent_at": "2027-01-02T13:34:55+00:00",
+      "gmail_message_id": "1a2d69c432ec7294"
     }
   ],
-  "updated_at": "2027-01-01T18:12:55+00:00"
+  "updated_at": "2027-01-02T13:34:55+00:00"
 }
